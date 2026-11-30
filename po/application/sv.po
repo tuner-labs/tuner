@@ -13,9 +13,9 @@ msgstr ""
 "Project-Id-Version: application\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-11 02:51+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-"
-"autotranslate@weblate.org>\n"
+"PO-Revision-Date: 2026-11-30 08:51+0000\n"
+"Last-Translator: bittin1ddc447d824349b2 "
+"<bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "sv/>\n"
 "Language: sv\n"
@@ -23,17 +23,15 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 #: src/Application.vala:541
-#, fuzzy
 msgid "Playing radio"
-msgstr "Playing radio"
+msgstr "Spelar radio"
 
 #: src/Coordinators/StartupCoordinator.vala:129
-#, fuzzy
 msgid "Error while trying to autoplay, aborting…"
-msgstr "Error while trying to autoplay, aborting…"
+msgstr "Fel vid försök till automatisk uppspelning, avbryter…"
 
 #. listen
 #. Count once per day
@@ -213,9 +211,8 @@ msgid "Comment"
 msgstr "Kommentar"
 
 #: src/Models/StreamMetadata.vala:60
-#, fuzzy
 msgid "Language Code"
-msgstr "Language Code"
+msgstr "Språkkod"
 
 #.
 #. Create and configure play button
@@ -297,9 +294,8 @@ msgid "Popular"
 msgstr "Populärt"
 
 #: src/Widgets/Display.vala:546
-#, fuzzy
 msgid "Most listened to Stations"
-msgstr "Most listened to Stations"
+msgstr "Mest lyssnade på stationer"
 
 #: src/Widgets/Display.vala:584 src/Widgets/Display.vala:585
 msgid "Starred by You"
@@ -347,103 +343,84 @@ msgid "Heart current track in history"
 msgstr "Hjärt aktuellt spår i historien"
 
 #: src/Widgets/HistoryButton.vala:161
-#, fuzzy
 msgid "Tracks"
-msgstr "Tracks"
+msgstr "Spår"
 
 #: src/Widgets/HistoryButton.vala:162 src/Widgets/base/AnimatedIcons.vala:517
 msgid "Stations"
 msgstr "Stationer"
 
 #: src/Widgets/HistoryButton.vala:163
-#, fuzzy
 msgid "Hearted"
-msgstr "Hearted"
+msgstr "Hjärtad"
 
 #: src/Widgets/HistoryButton.vala:168
-#, fuzzy
 msgid "Hearted tracks saved for All Time"
-msgstr "Hearted tracks saved for All Time"
+msgstr "Hjärtade låtar sparade för all tid"
 
 #: src/Widgets/HistoryButton.vala:169
-#, fuzzy
 msgid "All Time ♥"
-msgstr "All Time ♥"
+msgstr "All tid♥"
 
 #: src/Widgets/HistoryButton.vala:180 src/Widgets/HistoryButton.vala:339
-#, fuzzy
 msgid "Copy history to clipboard"
-msgstr "Copy history to clipboard"
+msgstr "Kopiera historik till urklipp"
 
 #: src/Widgets/HistoryButton.vala:187 src/Widgets/HistoryButton.vala:340
-#, fuzzy
 msgid "Clear history"
-msgstr "Clear history"
+msgstr "Rensa historik"
 
 #: src/Widgets/HistoryButton.vala:202 src/Widgets/HistoryButton.vala:341
-#, fuzzy
 msgid "Total play time"
-msgstr "Total play time"
+msgstr "Total speltid"
 
 #: src/Widgets/HistoryButton.vala:310
-#, fuzzy
 msgid "Clear the All Time list?"
-msgstr "Clear the All Time list?"
+msgstr "Rensa listan över alla tider?"
 
 #: src/Widgets/HistoryButton.vala:311
-#, fuzzy
 msgid "This permanently removes all hearted tracks saved for All Time."
-msgstr "This permanently removes all hearted tracks saved for All Time."
+msgstr "Detta tar permanent bort alla spår med hjärta som sparats för all tid."
 
 #: src/Widgets/HistoryButton.vala:312 src/Widgets/StationNoteWindow.vala:82
-#, fuzzy
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "Avbryt"
 
 #: src/Widgets/HistoryButton.vala:313
-#, fuzzy
 msgid "Clear"
-msgstr "Clear"
+msgstr "Rensa"
 
 #: src/Widgets/HistoryButton.vala:339
-#, fuzzy
 msgid "Copy All Time list to clipboard"
-msgstr "Copy All Time list to clipboard"
+msgstr "Kopiera listan över all tid till urklipp"
 
 #: src/Widgets/HistoryButton.vala:340
-#, fuzzy
 msgid "Clear All Time list"
-msgstr "Clear All Time list"
+msgstr "Rensa all tid lista"
 
 #: src/Widgets/HistoryButton.vala:341
-#, fuzzy
 msgid "Total All Time play time"
-msgstr "Total All Time play time"
+msgstr "Total all tid speltid"
 
 #: src/Widgets/HistoryButton.vala:627
-#, fuzzy
 msgid "Search for track on MusicBrainz"
-msgstr "Search for track on MusicBrainz"
+msgstr "Sök efter spår på MusicBrainz"
 
 #: src/Widgets/HistoryButton.vala:638
-#, fuzzy
 msgid "Remove from All Time"
-msgstr "Remove from All Time"
+msgstr "Ta bort från all tid"
 
 #: src/Widgets/HistoryButton.vala:806
-#, fuzzy
 msgid "Unknown Track"
-msgstr "Unknown Track"
+msgstr "Okänt spår"
 
 #: src/Widgets/PlayingStationInfo.vala:34
-#, fuzzy
 msgid "Stream Metadata"
 msgstr "Stream Metadata"
 
 #: src/Widgets/PlayingStationInfo.vala:487
-#, fuzzy
 msgid "Copied to clipboard"
-msgstr "Copied to clipboard"
+msgstr "Kopierat till urklipp"
 
 #: src/Widgets/PreferencesPopover.vala:28
 msgid "About"
@@ -508,50 +485,45 @@ msgstr ""
 
 #. Keep playing when the window is closed
 #: src/Widgets/PreferencesPopover.vala:72
-#, fuzzy
 msgid "Keep playing when the window is closed"
-msgstr "Keep playing when the window is closed"
+msgstr "Fortsätt spela när fönstret är stängt"
 
 #: src/Widgets/PreferencesPopover.vala:74
-#, fuzzy
 msgid ""
 "If disabled, closing the window quits Tuner and stops playback instead of "
 "continuing to play in the background"
 msgstr ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
+"Om detta är inaktiverat avslutas Tuner när fönstret stängs, och "
+"uppspelningen stoppas istället för att fortsätta i bakgrunden."
 
 #. Keep the computer awake while playing
 #: src/Widgets/PreferencesPopover.vala:80
-#, fuzzy
 msgid "Keep the computer awake while playing"
-msgstr "Keep the computer awake while playing"
+msgstr "Håll datorn vaken medan du spelar"
 
 #: src/Widgets/PreferencesPopover.vala:82
-#, fuzzy
 msgid ""
 "If enabled, Tuner stops the computer suspending while a station plays, so it "
 "keeps playing with the screen locked. If disabled, the computer may suspend "
 "when idle and playback will stop"
 msgstr ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
+"Om det är aktiverat stoppar Tuner datorn från att pausa medan en station "
+"spelar, så att den fortsätter att spela med skärmen låst. Om det är "
+"inaktiverat kan datorn pausa när den är i viloläge och uppspelningen stoppas."
 
 #. Keep every hearted track for All Time
 #: src/Widgets/PreferencesPopover.vala:88
-#, fuzzy
 msgid "Save all Hearted tracks for All Time"
-msgstr "Save all Hearted tracks for All Time"
+msgstr "Spara alla hjärtmarkerade låtar för all tid"
 
 #: src/Widgets/PreferencesPopover.vala:90
-#, fuzzy
 msgid ""
 "If enabled, hearted tracks are also kept in the All Time list in History, "
 "which survives restarts and clearing the history"
 msgstr ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
+"Om funktionen är aktiverad sparas även låtar som markerats med hjärta i "
+"listan ”All tid” under Historik – en lista som finns kvar även efter "
+"omstarter och rensning av historiken."
 
 #. Start on Starred
 #: src/Widgets/PreferencesPopover.vala:96
@@ -661,34 +633,28 @@ msgid "Error reading file"
 msgstr "Fel vid läsning av fil"
 
 #: src/Widgets/ShareStreamWindow.vala:62 src/Widgets/StationContextMenu.vala:97
-#, fuzzy
 msgid "Share stream URI"
-msgstr "Share stream URI"
+msgstr "Dela ström URI"
 
 #: src/Widgets/ShareStreamWindow.vala:91
-#, fuzzy
 msgid "Click to copy the QR code image to the clipboard"
-msgstr "Click to copy the QR code image to the clipboard"
+msgstr "Klicka för att kopiera QR-kodbilden till urklipp"
 
 #: src/Widgets/ShareStreamWindow.vala:110
-#, fuzzy
 msgid "The stream URI is too long for a QR code"
-msgstr "The stream URI is too long for a QR code"
+msgstr "Strömmens URI är för lång för en QR-kod"
 
 #: src/Widgets/ShareStreamWindow.vala:125
-#, fuzzy
 msgid "Click to copy the stream URI to the clipboard"
-msgstr "Click to copy the stream URI to the clipboard"
+msgstr "Klicka för att kopiera strömmens URI till urklipp"
 
 #: src/Widgets/ShareStreamWindow.vala:423
-#, fuzzy
 msgid "QR code copied to clipboard"
-msgstr "QR code copied to clipboard"
+msgstr "QR-kod kopierad till urklipp"
 
 #: src/Widgets/ShareStreamWindow.vala:433
-#, fuzzy
 msgid "Stream URI copied to clipboard"
-msgstr "Stream URI copied to clipboard"
+msgstr "Ström URI kopierad till urklipp"
 
 #. ----------------------------------------------
 #: src/Widgets/StationContextMenu.vala:81
@@ -706,9 +672,8 @@ msgstr "Besök hemsida"
 #. Note: the user's own text on a starred station
 #: src/Widgets/StationContextMenu.vala:104
 #: src/Widgets/StationContextMenu.vala:169
-#, fuzzy
 msgid "Add Note"
-msgstr "Add Note"
+msgstr "Lägg till anteckning"
 
 #. warning (@"Unable to open website: $(e.message)");
 #: src/Widgets/StationContextMenu.vala:146
@@ -716,9 +681,8 @@ msgid "Unable to open website"
 msgstr "Kan inte öppna webbplatsen"
 
 #: src/Widgets/StationContextMenu.vala:169
-#, fuzzy
 msgid "Edit Note"
-msgstr "Edit Note"
+msgstr "Redigera anteckning"
 
 #. item.label = _station.starred ? Application.UNSTAR_CHAR + _("Unstar this station") : Application.STAR_CHAR + _("Star this station");
 #: src/Widgets/StationContextMenu.vala:191
@@ -726,25 +690,21 @@ msgid "Unstar this station"
 msgstr "Unstar denna station"
 
 #: src/Widgets/StationNoteWindow.vala:43
-#, fuzzy
 msgid "Station Note"
-msgstr "Station Note"
+msgstr "Stationsanteckning"
 
 #: src/Widgets/StationNoteWindow.vala:85
-#, fuzzy
 msgid "Save"
-msgstr "Save"
+msgstr "Spara"
 
 #: src/Widgets/StationNoteWindow.vala:96
-#, fuzzy
 msgid "Remove Note"
-msgstr "Remove Note"
+msgstr "Ta bort anteckning"
 
 #. Search
 #: src/Widgets/TitleBox.vala:69
-#, fuzzy
 msgid "Station Search"
-msgstr "Station Search"
+msgstr "Sök station"
 
 #. Private
 #: src/Widgets/Window.vala:77
@@ -776,38 +736,32 @@ msgstr "inte spara"
 #. 20px padding on the right
 #: src/Widgets/base/AnimatedIcons.vala:511
 #: src/Widgets/base/AnimatedIcons.vala:517
-#, fuzzy
 msgid "Data Provider"
-msgstr "Data Provider"
+msgstr "Dataleverantör"
 
 #: src/Widgets/base/AnimatedIcons.vala:517
-#, fuzzy
 msgid "Tags"
-msgstr "Tags"
+msgstr "Taggar"
 
 #: src/Widgets/base/StationListBoxContent.vala:32
-#, fuzzy
 msgid "Nothing here"
-msgstr "Nothing here"
+msgstr "Ingenting här"
 
 #: src/Widgets/base/StationListBoxContent.vala:33
-#, fuzzy
 msgid ""
 "Something went wrong loading radio stations data from station provider. "
 "Please try again later."
 msgstr ""
-"Something went wrong loading radio stations data from station provider. "
-"Please try again later."
+"Något gick fel vid inläsningen av radiostationsdata från leverantören. "
+"Vänligen försök igen senare."
 
 #: src/Widgets/base/StationListBoxContent.vala:46
-#, fuzzy
 msgid "No stations found"
-msgstr "No stations found"
+msgstr "Inga stationer hittades"
 
 #: src/Widgets/base/StationListBoxContent.vala:47
-#, fuzzy
 msgid "Please try a different search term."
-msgstr "Please try a different search term."
+msgstr "Försök med en annan sökterm."
 
 #~ msgid "Most listened to Stations in the last 24 hours"
 #~ msgstr "De flesta lyssnade på stationer under de senaste 24 timmarna"
