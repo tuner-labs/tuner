@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
-"POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-06 20:30+0000\n"
+"POT-Creation-Date: 2026-11-17 19:23-0800\n"
+"PO-Revision-Date: 2026-12-03 19:17+0000\n"
 "Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "tuner/tuner-ui/pt_BR/>\n"
@@ -19,436 +19,339 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
-#: src/Application.vala:541
+#: src/App.vala:173
 #, fuzzy
 msgid "Playing radio"
 msgstr "Playing radio"
 
-#: src/Coordinators/StartupCoordinator.vala:129
-msgid "Error while trying to autoplay, aborting…"
-msgstr "Erro ao tentar jogar, abortar.."
-
-#. listen
-#. Count once per day
-#. ----------------------------------------------------------
-#. Temporal Properties
-#. ----------------------------------------------------------
-#. Indicates if the station is in the provider index
-#. Indicates if the station is up-to-date with the provider index
-#: src/Models/Station.vala:188
-msgid "Station no longer in the index"
-msgstr "Estação não mais no índice"
-
-#: src/Models/Station.vala:456
-#, c-format
-msgid "Last Played: %s\tPlays: %d"
-msgstr "Última reprodução: %s Jogar: %d"
-
-#: src/Models/Station.vala:490
-msgid "Changes"
-msgstr "Alterações"
-
-#: src/Models/Station.vala:491
-msgid "Stream Url"
-msgstr "Fluxo de fluxo"
-
-#: src/Models/Station.vala:492
-msgid "Stream Resolved Url"
-msgstr "Fluxo resolvido Url"
-
-#: src/Models/Station.vala:493
-msgid "Favicon address"
-msgstr "Endereço de Favicon"
-
-#: src/Models/Station.vala:494
-msgid "Homepage address"
-msgstr "Endereço da página inicial"
-
-#: src/Models/Station.vala:495
-msgid "Station tags"
-msgstr "Tags de estação"
-
-#: src/Models/Station.vala:496 src/Models/StreamMetadata.vala:36
-msgid "Bitrate"
-msgstr "Taxa de bits"
-
-#: src/Models/Station.vala:497
-msgid "Codec"
-msgstr "Codec"
-
-#. Ordered array of tags and descriptions
-#: src/Models/StreamMetadata.vala:27
-msgid "Title"
-msgstr "Título"
-
-#: src/Models/StreamMetadata.vala:28
-msgid "Artist"
-msgstr "Artista"
-
-#: src/Models/StreamMetadata.vala:29
-msgid "Album"
-msgstr "Álbum"
-
-#: src/Models/StreamMetadata.vala:30
-msgid "Image"
-msgstr "Imagem"
-
-#: src/Models/StreamMetadata.vala:31
-msgid "Genre"
-msgstr "Gênero"
-
-#: src/Models/StreamMetadata.vala:32
-msgid "Homepage"
-msgstr "Página inicial"
-
-#: src/Models/StreamMetadata.vala:33
-msgid "Organization"
-msgstr "Organização"
-
-#: src/Models/StreamMetadata.vala:34
-msgid "Location"
-msgstr "Localização"
-
-#: src/Models/StreamMetadata.vala:35
-msgid "Extended Comment"
-msgstr "Comentário estendido"
-
-#: src/Models/StreamMetadata.vala:37
-msgid "Audio Codec"
-msgstr "Código de áudio"
-
-#: src/Models/StreamMetadata.vala:38
-msgid "Video Codec"
-msgstr "Código de vídeo"
-
-#: src/Models/StreamMetadata.vala:39
-msgid "Channel Mode"
-msgstr "Modo de canal"
-
-#: src/Models/StreamMetadata.vala:40
-msgid "Track Number"
-msgstr "Número da Faixa"
-
-#: src/Models/StreamMetadata.vala:41
-msgid "Track Count"
-msgstr "Contagem de faixa"
-
-#: src/Models/StreamMetadata.vala:42
-msgid "Nominal Bitrate"
-msgstr "Bitrate nominal"
-
-#: src/Models/StreamMetadata.vala:43
-msgid "Minimum Bitrate"
-msgstr "Taxa de bits mínima"
-
-#: src/Models/StreamMetadata.vala:44
-msgid "Maximum Bitrate"
-msgstr "Taxa de bits máxima"
-
-#: src/Models/StreamMetadata.vala:45
-msgid "Has CRC"
-msgstr "Tem CRC"
-
-#: src/Models/StreamMetadata.vala:46
-msgid "Container Format"
-msgstr "Formato do recipiente"
-
-#: src/Models/StreamMetadata.vala:47
-msgid "Track Id"
-msgstr "Rastrear Id"
-
-#: src/Models/StreamMetadata.vala:48
-msgid "Application Name"
-msgstr "Nome da aplicação"
-
-#: src/Models/StreamMetadata.vala:49
-msgid "Encoder"
-msgstr "Codificador"
-
-#: src/Models/StreamMetadata.vala:50
-msgid "Encoder Version"
-msgstr "Versão do Encoder"
-
-#: src/Models/StreamMetadata.vala:51
-msgid "Encoded by"
-msgstr "Codificado por"
-
-#: src/Models/StreamMetadata.vala:52
-msgid "Private Data"
-msgstr "Dados privados"
-
-#: src/Models/StreamMetadata.vala:53
-msgid "ID3 Private"
-msgstr "ID3 Privado"
-
-#: src/Models/StreamMetadata.vala:54
-msgid "GStreamer Sample"
-msgstr "Amostra de GStreamer"
-
-#: src/Models/StreamMetadata.vala:55
-msgid "GStreamer Date Time"
-msgstr "GStreamer Data Hora"
-
-#: src/Models/StreamMetadata.vala:56
-msgid "Date Time"
-msgstr "Data de hora"
-
-#: src/Models/StreamMetadata.vala:57
-msgid "Copyright"
-msgstr "Direitos do autor"
-
-#: src/Models/StreamMetadata.vala:58
-msgid "Publisher"
-msgstr "Publicador"
-
-#: src/Models/StreamMetadata.vala:59
-msgid "Comment"
-msgstr "Comentário"
-
-#: src/Models/StreamMetadata.vala:60
+#: src/windows/MainWindow.vala:189
 #, fuzzy
-msgid "Language Code"
-msgstr "Language Code"
+msgid "Volume (Ctrl+Up, Ctrl+Down)"
+msgstr "Volume (Ctrl+Up, Ctrl+Down)"
 
-#.
-#. Create and configure play button
-#.
-#. Toggles player state
-#.
-#. RHS Controls
-#.
-#. Search button
-#: src/Services/ScreenshotMode.vala:227 src/Widgets/HeaderBar.vala:181
-msgid "Search for Stations"
-msgstr "Procurar por estações"
+#. TRANSLATORS: Tooltip of the directory icon. %s is the directory name, the first %d how many stations it has, the second %d how many tags. Keep the line breaks and tab
+#: src/windows/MainWindow.vala:197
+#, c-format, fuzzy
+msgid ""
+"Data Provider: %s\n"
+"\n"
+"%d Stations,\t%d Tags"
+msgstr ""
+"Data Provider: %s\n"
+"\n"
+"%d Stations,\t%d Tags"
 
-#: src/Services/ScreenshotMode.vala:263 src/Widgets/HeaderBar.vala:194
-msgid "History"
-msgstr "Histórico"
-
-#: src/Services/ScreenshotMode.vala:271 src/Widgets/HeaderBar.vala:189
-msgid "Preferences"
-msgstr "Preferências"
-
-#.
-#. Display Assets
-#.
-#: src/Widgets/Display.vala:118
-msgid "Selections"
-msgstr "Seleções"
-
-#: src/Widgets/Display.vala:119
-msgid "Library"
-msgstr "Biblioteca"
-
-#: src/Widgets/Display.vala:120
-msgid "Saved Searches"
-msgstr "Pesquisas salvas"
-
-#: src/Widgets/Display.vala:121
-msgid "Explore"
-msgstr "Explorar"
-
-#: src/Widgets/Display.vala:122
-msgid "Genres"
-msgstr "Gêneros"
-
-#: src/Widgets/Display.vala:123
-msgid "Subgenres"
-msgstr "Subgêneros"
-
-#: src/Widgets/Display.vala:124
-msgid "Eras"
-msgstr "Eras"
-
-#: src/Widgets/Display.vala:125
-msgid "Talk, News, Sport"
-msgstr "Conversa, Notícias, Desporto"
-
-#: src/Widgets/Display.vala:497
-msgid "Discover"
-msgstr "Descobrir"
-
-#: src/Widgets/Display.vala:498
-msgid "Stations to Discover"
-msgstr "Estações para descobrir"
-
-#: src/Widgets/Display.vala:502
-msgid "Discover more stations"
-msgstr "Descobrir mais estações"
-
-#: src/Widgets/Display.vala:526
-msgid "Trending"
-msgstr "Tendências"
-
-#: src/Widgets/Display.vala:527
-msgid "Trending Stations in the last 24 hours"
-msgstr "Estações de Tendência nas últimas 24 horas"
-
-#: src/Widgets/Display.vala:545
-msgid "Popular"
-msgstr "Popular"
-
-#: src/Widgets/Display.vala:546
-#, fuzzy
-msgid "Most listened to Stations"
-msgstr "Most listened to Stations"
-
-#: src/Widgets/Display.vala:584 src/Widgets/Display.vala:585
-msgid "Starred by You"
-msgstr "Estrelado por você"
-
-#: src/Widgets/Display.vala:623
-msgid "Latest Search"
-msgstr "Pesquisa mais recente"
-
-#: src/Widgets/Display.vala:624
-msgid "Search Results"
-msgstr "Resultados da pesquisa"
-
-#: src/Widgets/Display.vala:626
-msgid "Save this search"
-msgstr "Salvar esta pesquisa"
-
-#: src/Widgets/Display.vala:761
-msgid "Jukebox"
-msgstr "Jukebox"
-
-#: src/Widgets/Display.vala:763
-#, c-format
-msgid "Double click to shuffle through %1$u stations"
-msgstr "Clique duas vezes para evitar %1$u estações"
-
-#: src/Widgets/Display.vala:764
-msgid "one, every ten minutes, for %2$u days"
-msgstr "um, cada dez minutos, para %2$u dias"
-
-#: src/Widgets/Display.vala:821
-msgid "Saved Search"
-msgstr "Pesquisa salva"
-
-#: src/Widgets/Display.vala:824
-msgid "Remove this saved search"
-msgstr "Remover esta pesquisa salva"
-
-#: src/Widgets/HeaderBar.vala:159 src/Widgets/StationContextMenu.vala:192
+#: src/windows/MainWindow.vala:211
 msgid "Star this station"
 msgstr "Dar estrela a esta estação"
 
-#: src/Widgets/HeaderBar.vala:198
+#: src/windows/MainWindow.vala:232
 msgid "Heart current track in history"
 msgstr "Faixa de corrente cardíaca na história"
 
-#: src/Widgets/HistoryButton.vala:161
+#: src/windows/MainWindow.vala:276 src/windows/PreferencesWindow.vala:26
+msgid "Preferences"
+msgstr "Preferências"
+
+#: src/windows/MainWindow.vala:288
 #, fuzzy
-msgid "Tracks"
-msgstr "Tracks"
+msgid "Search for Stations (Ctrl+F)"
+msgstr "Search for Stations (Ctrl+F)"
 
-#: src/Widgets/HistoryButton.vala:162 src/Widgets/base/AnimatedIcons.vala:517
-msgid "Stations"
-msgstr "Estações"
+#. Selections
+#. TRANSLATORS: Side menu entry: a random selection of stations to discover
+#: src/windows/MainWindow.vala:415
+msgid "Discover"
+msgstr "Descobrir"
 
-#: src/Widgets/HistoryButton.vala:163
+#: src/windows/MainWindow.vala:417
 #, fuzzy
-msgid "Hearted"
-msgstr "Hearted"
+msgid "Stations to discover"
+msgstr "Stations to discover"
 
-#: src/Widgets/HistoryButton.vala:168
+#. TRANSLATORS: Side menu entry: stations that are trending in the directory
+#: src/windows/MainWindow.vala:420
+msgid "Trending"
+msgstr "Tendências"
+
+#. TRANSLATORS: Side menu entry: the most listened to stations
+#: src/windows/MainWindow.vala:423
+msgid "Popular"
+msgstr "Popular"
+
+#. Jukebox starts on a double click, as in the GTK3 app (a single click only selects it)
+#. TRANSLATORS: Side menu entry: plays random stations one after another
+#: src/windows/MainWindow.vala:427
+msgid "Jukebox"
+msgstr "Jukebox"
+
+#: src/windows/MainWindow.vala:428
 #, fuzzy
-msgid "Hearted tracks saved for All Time"
-msgstr "Hearted tracks saved for All Time"
+msgid "Double click to play random stations, one after another"
+msgstr "Double click to play random stations, one after another"
 
-#: src/Widgets/HistoryButton.vala:169
+#. TRANSLATORS: Side menu section heading
+#: src/windows/MainWindow.vala:442
+msgid "Selections"
+msgstr "Seleções"
+
+#. Library
+#. TRANSLATORS: Side menu entry: the stations the user has starred
+#: src/windows/MainWindow.vala:447
+msgid "Starred by You"
+msgstr "Estrelado por você"
+
+#: src/windows/MainWindow.vala:451
 #, fuzzy
-msgid "All Time ♥"
-msgstr "All Time ♥"
+msgid "Your starred stations; then type in the search box to filter them"
+msgstr "Your starred stations; then type in the search box to filter them"
 
-#: src/Widgets/HistoryButton.vala:180 src/Widgets/HistoryButton.vala:339
+#: src/windows/MainWindow.vala:459
+msgid "Latest Search"
+msgstr "Pesquisa mais recente"
+
+#: src/windows/MainWindow.vala:461 src/windows/MainWindow.vala:1694
+msgid "Saved Searches"
+msgstr "Pesquisas salvas"
+
+#. TRANSLATORS: Side menu section heading
+#: src/windows/MainWindow.vala:467
+msgid "Library"
+msgstr "Biblioteca"
+
+#. TRANSLATORS: Side menu section heading: browsing stations by genre, era and so on
+#: src/windows/MainWindow.vala:492
+msgid "Explore"
+msgstr "Explorar"
+
+#. TRANSLATORS: Side menu section heading: music genres
+#: src/windows/MainWindow.vala:495
+msgid "Genres"
+msgstr "Gêneros"
+
+#. TRANSLATORS: Side menu section heading: narrower music genres
+#: src/windows/MainWindow.vala:497
+msgid "Subgenres"
+msgstr "Subgêneros"
+
+#. TRANSLATORS: Side menu section heading: stations by decade
+#: src/windows/MainWindow.vala:499
+msgid "Eras"
+msgstr "Eras"
+
+#: src/windows/MainWindow.vala:500
+msgid "Talk, News, Sport"
+msgstr "Conversa, Notícias, Desporto"
+
+#: src/windows/MainWindow.vala:537
 #, fuzzy
-msgid "Copy history to clipboard"
-msgstr "Copy history to clipboard"
+msgid "Search stations"
+msgstr "Search stations"
 
-#: src/Widgets/HistoryButton.vala:187 src/Widgets/HistoryButton.vala:340
+#. As in the GTK3 app: a panel that slides down under the header, the entry centred in it
+#: src/windows/MainWindow.vala:564
+msgid "Station Search"
+msgstr "Pesquisa de Estação"
+
+#: src/windows/MainWindow.vala:627
+msgid "Save this search"
+msgstr "Salvar esta pesquisa"
+
+#: src/windows/MainWindow.vala:639
+msgid "Discover more stations"
+msgstr "Descobrir mais estações"
+
+#. The listening time
+#: src/windows/MainWindow.vala:690
 #, fuzzy
-msgid "Clear history"
-msgstr "Clear history"
+msgid "Listening time: this station, and in total"
+msgstr "Listening time: this station, and in total"
 
-#: src/Widgets/HistoryButton.vala:202 src/Widgets/HistoryButton.vala:341
+#. TRANSLATORS: Heading shown when the station directory cannot be reached
+#. Once the first set is on show it sets its own heading; later, back online, the message just goes
+#: src/windows/MainWindow.vala:823 src/windows/MainWindow.vala:830
+#: src/windows/MainWindow.vala:1861 src/windows/MainWindow.vala:1921
 #, fuzzy
-msgid "Total play time"
-msgstr "Total play time"
+msgctxt "connection status"
+msgid "Offline"
+msgstr "Offline"
 
-#: src/Widgets/HistoryButton.vala:310
+#. A "Connecting…" or "Offline" message fades out before the first heading comes in
+#: src/windows/MainWindow.vala:826 src/windows/MainWindow.vala:830
+#: src/windows/MainWindow.vala:1861
 #, fuzzy
-msgid "Clear the All Time list?"
-msgstr "Clear the All Time list?"
+msgid "Connecting to the station directory…"
+msgstr "Connecting to the station directory…"
 
-#: src/Widgets/HistoryButton.vala:311
+#. Theme
+#. TRANSLATORS: Theme choice: follow the system light or dark setting
+#: src/windows/MainWindow.vala:928
 #, fuzzy
-msgid "This permanently removes all hearted tracks saved for All Time."
-msgstr "This permanently removes all hearted tracks saved for All Time."
+msgctxt "theme choice"
+msgid "System"
+msgstr "System"
 
-#: src/Widgets/HistoryButton.vala:312 src/Widgets/StationNoteWindow.vala:82
+#: src/windows/MainWindow.vala:929
+msgid "Light mode"
+msgstr "Modo claro"
+
+#: src/windows/MainWindow.vala:930
+msgid "Dark mode"
+msgstr "Modo escuro"
+
+#: src/windows/MainWindow.vala:942 src/windows/PreferencesWindow.vala:59
+msgid "Theme"
+msgstr "Tema"
+
+#: src/windows/MainWindow.vala:977
+msgid "Language"
+msgstr "Idioma"
+
+#: src/windows/MainWindow.vala:984
+msgid "Language changes restart Tuner"
+msgstr "Alterações linguísticas reiniciar Tuner"
+
+#. Startup
+#: src/windows/MainWindow.vala:992
+msgid "Open to Starred Stations"
+msgstr "Aberto às Estações Estreladas"
+
+#: src/windows/MainWindow.vala:993
+msgid "If enabled, when Tuner starts it will open to the starred stations view"
+msgstr ""
+"Se ativado, quando o Tuner inicia, ele será aberto à vista das estações "
+"estreladas"
+
+#: src/windows/MainWindow.vala:994
+msgid "Auto-play last station on startup"
+msgstr "Auto-play última estação na inicialização"
+
+#: src/windows/MainWindow.vala:995
+msgid ""
+"If enabled, when Tuner starts it will automatically start to play the last "
+"played station"
+msgstr ""
+"Se ativado, quando o Tuner inicia, ele começará automaticamente a jogar a "
+"última estação tocada"
+
+#: src/windows/MainWindow.vala:996
 #, fuzzy
-msgid "Cancel"
-msgstr "Cancel"
+msgid "Save all Hearted tracks for All Time"
+msgstr "Save all Hearted tracks for All Time"
 
-#: src/Widgets/HistoryButton.vala:313
+#: src/windows/MainWindow.vala:997
 #, fuzzy
-msgid "Clear"
-msgstr "Clear"
+msgid ""
+"If enabled, hearted tracks are also kept in the All Time list in History, "
+"which survives restarts and clearing the history"
+msgstr ""
+"If enabled, hearted tracks are also kept in the All Time list in History, "
+"which survives restarts and clearing the history"
 
-#: src/Widgets/HistoryButton.vala:339
+#. Playback
+#: src/windows/MainWindow.vala:1002
+msgid "Restart playing after a network outage"
+msgstr "Reinicie jogando após uma interrupção de rede"
+
+#: src/windows/MainWindow.vala:1003
+msgid ""
+"If enabled, Tuner will restart playing the current station if it was stopped "
+"by a network outage"
+msgstr ""
+"Se ativado, o Tuner reiniciará jogando a estação atual se for interrompido "
+"por uma saída de rede"
+
+#: src/windows/MainWindow.vala:1004
 #, fuzzy
-msgid "Copy All Time list to clipboard"
-msgstr "Copy All Time list to clipboard"
+msgid "Keep playing when the window is closed"
+msgstr "Keep playing when the window is closed"
 
-#: src/Widgets/HistoryButton.vala:340
+#: src/windows/MainWindow.vala:1005
 #, fuzzy
-msgid "Clear All Time list"
-msgstr "Clear All Time list"
+msgid ""
+"If disabled, closing the window quits Tuner and stops playback instead of "
+"continuing to play in the background"
+msgstr ""
+"If disabled, closing the window quits Tuner and stops playback instead of "
+"continuing to play in the background"
 
-#: src/Widgets/HistoryButton.vala:341
+#: src/windows/MainWindow.vala:1007
 #, fuzzy
-msgid "Total All Time play time"
-msgstr "Total All Time play time"
+msgid "Keep the computer awake while playing"
+msgstr "Keep the computer awake while playing"
 
-#: src/Widgets/HistoryButton.vala:627
+#: src/windows/MainWindow.vala:1008
 #, fuzzy
-msgid "Search for track on MusicBrainz"
-msgstr "Search for track on MusicBrainz"
+msgid ""
+"If enabled, Tuner stops the computer suspending while a station plays, so it "
+"keeps playing with the screen locked. If disabled, the computer may suspend "
+"when idle and playback will stop"
+msgstr ""
+"If enabled, Tuner stops the computer suspending while a station plays, so it "
+"keeps playing with the screen locked. If disabled, the computer may suspend "
+"when idle and playback will stop"
 
-#: src/Widgets/HistoryButton.vala:638
+#. Stream info: the options that refine it are indented beneath it
+#: src/windows/MainWindow.vala:1013
+msgid "Show stream info when playing"
+msgstr "Mostrar informações de fluxo ao jogar"
+
+#: src/windows/MainWindow.vala:1014
+msgid "Cycle through the metadata from the playing stream"
+msgstr "Ciclo através dos metadados do fluxo de jogo"
+
+#: src/windows/MainWindow.vala:1015
+msgid "Faster cycling through stream info"
+msgstr "Ciclismo mais rápido através de informações de fluxo"
+
+#: src/windows/MainWindow.vala:1016
+msgid ""
+"Fast cycle through the metadata from the playing stream if show stream info "
+"is enabled"
+msgstr ""
+"Ciclo rápido através dos metadados do fluxo de reprodução se mostrar "
+"informações do fluxo está habilitado"
+
+#: src/windows/MainWindow.vala:1019
+msgid "Stream metadata image popup"
+msgstr "Stream metadata image popup"
+
+#: src/windows/MainWindow.vala:1020
+msgid "Show a movable popup with images discovered in the stream metadata"
+msgstr "Mostrar um popup móvel com imagens descobertas nos metadados do fluxo"
+
+#: src/windows/MainWindow.vala:1021
 #, fuzzy
-msgid "Remove from All Time"
-msgstr "Remove from All Time"
+msgid "Keep the image popup behind when it is sent back"
+msgstr "Keep the image popup behind when it is sent back"
 
-#: src/Widgets/HistoryButton.vala:806
+#: src/windows/MainWindow.vala:1022
 #, fuzzy
-msgid "Unknown Track"
-msgstr "Unknown Track"
+msgid ""
+"If you send the popup behind other windows (double click it), it stays there "
+"when its image changes or comes back after a station change, instead of "
+"coming to the front"
+msgstr ""
+"If you send the popup behind other windows (double click it), it stays there "
+"when its image changes or comes back after a station change, instead of "
+"coming to the front"
 
-#: src/Widgets/PlayingStationInfo.vala:34
-msgid "Stream Metadata"
-msgstr "Stream Metadata"
+#: src/windows/MainWindow.vala:1025
+msgid "Shrink title dynamically with the text"
+msgstr "Curte o título dinamicamente com o texto"
 
-#: src/Widgets/PlayingStationInfo.vala:487
-#, fuzzy
-msgid "Copied to clipboard"
-msgstr "Copied to clipboard"
+#: src/windows/MainWindow.vala:1026
+msgid "Shrink the title according to the length of the displayed text."
+msgstr "Encolher o título de acordo com o comprimento do texto exibido."
 
-#: src/Widgets/PreferencesPopover.vala:28
-msgid "About"
-msgstr "Sobre"
-
-#. Voting
-#: src/Widgets/PreferencesPopover.vala:34
+#. Your data
+#: src/windows/MainWindow.vala:1030
 msgid "Do not participate in Station voting"
 msgstr "Não participe na votação da estação"
 
-#: src/Widgets/PreferencesPopover.vala:36
+#: src/windows/MainWindow.vala:1031
 msgid ""
 "If checked, your starred and streamed stations will not be used to calculate "
 "the Station index popularity vote, nor the popular and trending stations"
@@ -457,346 +360,705 @@ msgstr ""
 "calcular o voto de popularidade do índice de estação, nem as estações "
 "populares e de tendência"
 
-#. Theme
-#: src/Widgets/PreferencesPopover.vala:42
-msgid "System"
-msgstr "Sistema"
-
-#: src/Widgets/PreferencesPopover.vala:43
-msgid "Light mode"
-msgstr "Modo claro"
-
-#: src/Widgets/PreferencesPopover.vala:44
-msgid "Dark mode"
-msgstr "Modo escuro"
-
-#: src/Widgets/PreferencesPopover.vala:51
-msgid "Theme"
-msgstr "Tema"
-
-#. Autoplay
-#: src/Widgets/PreferencesPopover.vala:56
-msgid "Auto-play last station on startup"
-msgstr "Auto-play última estação na inicialização"
-
-#: src/Widgets/PreferencesPopover.vala:58
-msgid ""
-"If enabled, when Tuner starts it will automatically start to play the last "
-"played station"
-msgstr ""
-"Se ativado, quando o Tuner inicia, ele começará automaticamente a jogar a "
-"última estação tocada"
-
-#. Restart Playing after network interruption
-#: src/Widgets/PreferencesPopover.vala:64
-msgid "Restart playing after a network outage"
-msgstr "Reinicie jogando após uma interrupção de rede"
-
-#: src/Widgets/PreferencesPopover.vala:66
-msgid ""
-"If enabled, Tuner will restart playing the current station if it was stopped "
-"by a network outage"
-msgstr ""
-"Se ativado, o Tuner reiniciará jogando a estação atual se for interrompido "
-"por uma saída de rede"
-
-#. Keep playing when the window is closed
-#: src/Widgets/PreferencesPopover.vala:72
-#, fuzzy
-msgid "Keep playing when the window is closed"
-msgstr "Keep playing when the window is closed"
-
-#: src/Widgets/PreferencesPopover.vala:74
-#, fuzzy
-msgid ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
-msgstr ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
-
-#. Keep the computer awake while playing
-#: src/Widgets/PreferencesPopover.vala:80
-#, fuzzy
-msgid "Keep the computer awake while playing"
-msgstr "Keep the computer awake while playing"
-
-#: src/Widgets/PreferencesPopover.vala:82
-#, fuzzy
-msgid ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
-msgstr ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
-
-#. Keep every hearted track for All Time
-#: src/Widgets/PreferencesPopover.vala:88
-#, fuzzy
-msgid "Save all Hearted tracks for All Time"
-msgstr "Save all Hearted tracks for All Time"
-
-#: src/Widgets/PreferencesPopover.vala:90
-#, fuzzy
-msgid ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
-msgstr ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
-
-#. Start on Starred
-#: src/Widgets/PreferencesPopover.vala:96
-msgid "Open to Starred Stations"
-msgstr "Aberto às Estações Estreladas"
-
-#: src/Widgets/PreferencesPopover.vala:98
-msgid "If enabled, when Tuner starts it will open to the starred stations view"
-msgstr ""
-"Se ativado, quando o Tuner inicia, ele será aberto à vista das estações "
-"estreladas"
-
-#. Startup sound
-#: src/Widgets/PreferencesPopover.vala:104
+#: src/windows/MainWindow.vala:1033
 msgid "Play startup jingle"
 msgstr "Jogue jingle de inicialização"
 
-#: src/Widgets/PreferencesPopover.vala:106
+#: src/windows/MainWindow.vala:1034
 msgid "If enabled, Tuner plays a short sound when it starts"
 msgstr "Se habilitado, Tuner toca um som curto quando começa"
 
-#. Play Display
-#: src/Widgets/PreferencesPopover.vala:112
-msgid "Show stream info when playing"
-msgstr "Mostrar informações de fluxo ao jogar"
-
-#: src/Widgets/PreferencesPopover.vala:114
-msgid "Cycle through the metadata from the playing stream"
-msgstr "Ciclo através dos metadados do fluxo de jogo"
-
-#: src/Widgets/PreferencesPopover.vala:118
-msgid "Faster cycling through stream info"
-msgstr "Ciclismo mais rápido através de informações de fluxo"
-
-#: src/Widgets/PreferencesPopover.vala:120
-msgid ""
-"Fast cycle through the metadata from the playing stream if show stream info "
-"is enabled"
-msgstr ""
-"Ciclo rápido através dos metadados do fluxo de reprodução se mostrar "
-"informações do fluxo está habilitado"
-
-#: src/Widgets/PreferencesPopover.vala:124
-msgid "Stream metadata image popup"
-msgstr "Stream metadata image popup"
-
-#: src/Widgets/PreferencesPopover.vala:126
-msgid "Show a movable popup with images discovered in the stream metadata"
-msgstr "Mostrar um popup móvel com imagens descobertas nos metadados do fluxo"
-
-#: src/Widgets/PreferencesPopover.vala:130
-msgid "Shrink title dynamically with the text"
-msgstr "Curte o título dinamicamente com o texto"
-
-#: src/Widgets/PreferencesPopover.vala:132
-msgid "Shrink the title according to the length of the displayed text."
-msgstr "Encolher o título de acordo com o comprimento do texto exibido."
-
-#: src/Widgets/PreferencesPopover.vala:150
-msgid "Language"
-msgstr "Idioma"
-
-#: src/Widgets/PreferencesPopover.vala:151
-msgid "Language changes restart Tuner"
-msgstr "Alterações linguísticas reiniciar Tuner"
-
-#. end language selection
-#. Export starred
-#: src/Widgets/PreferencesPopover.vala:159
+#: src/windows/MainWindow.vala:1036
 msgid "Export Starred Stations to Playlist"
 msgstr "Exportar estações estreladas para lista de reprodução"
 
-#. Import starred
-#: src/Widgets/PreferencesPopover.vala:169
+#: src/windows/MainWindow.vala:1037
 msgid "Import Station UUIDs as Starred Stations"
 msgstr "UUIDs da estação de importação como estações estreladas"
 
-#. Create the file chooser dialog for saving the exported playlist
-#: src/Widgets/PreferencesPopover.vala:275 src/Widgets/Window.vala:656
+#: src/windows/MainWindow.vala:1039
+msgid "About"
+msgstr "Sobre"
+
+#: src/windows/MainWindow.vala:1053
 msgid "Save File"
 msgstr "Salvar Arquivo"
 
-#: src/Widgets/PreferencesPopover.vala:278
-#: src/Widgets/PreferencesPopover.vala:316 src/Widgets/Window.vala:659
-msgid "_Cancel"
-msgstr "_Cancelar"
-
-#: src/Widgets/PreferencesPopover.vala:279 src/Widgets/Window.vala:648
-#: src/Widgets/Window.vala:660
-msgid "_Save"
-msgstr "_Gravar"
-
-#. warning("Error: $(e.message)");
-#: src/Widgets/PreferencesPopover.vala:300
-msgid "Error"
-msgstr "Erro"
-
-#: src/Widgets/PreferencesPopover.vala:313
+#: src/windows/MainWindow.vala:1074
 msgid "Choose a file"
 msgstr "Selecionar um arquivo"
 
-#: src/Widgets/PreferencesPopover.vala:317
-msgid "_Open"
-msgstr "_Abrir"
+#. The presentation layer's version is the main one
+#: src/windows/MainWindow.vala:1105
+#, fuzzy
+msgid "Find & listen to Internet radio stations"
+msgstr "Find & listen to Internet radio stations"
 
-#. warning("Error reading file: $(e.message)");
-#: src/Widgets/PreferencesPopover.vala:340
-msgid "Error reading file"
-msgstr "Arquivo de leitura de erro"
+#. TRANSLATORS: The two %s are version numbers
+#: src/windows/MainWindow.vala:1107
+#, c-format, fuzzy
+msgid ""
+"Tuner GTK4 v%s\n"
+"Tuner core v%s"
+msgstr ""
+"Tuner GTK4 v%s\n"
+"Tuner core v%s"
 
-#: src/Widgets/ShareStreamWindow.vala:62 src/Widgets/StationContextMenu.vala:97
+#: src/windows/MainWindow.vala:1129
+#, fuzzy
+msgid ""
+"Copyright © 2020-2024 Louis Brauer\n"
+"Copyright © 2024 technosf https://github.com/technosf"
+msgstr ""
+"Copyright © 2020-2024 Louis Brauer\n"
+"Copyright © 2024 technosf https://github.com/technosf"
+
+#: src/windows/MainWindow.vala:1147
+#, fuzzy
+msgid "Tuner on Github"
+msgstr "Tuner on Github"
+
+#: src/windows/MainWindow.vala:1171
+#, fuzzy
+msgid "An error occurred during playback."
+msgstr "An error occurred during playback."
+
+#. TRANSLATORS: Window title: the app name before the name of the playing station
+#: src/windows/MainWindow.vala:1211
+#, fuzzy
+msgid "Tuner: "
+msgstr "Tuner: "
+
+#. TRANSLATORS: First entry of the country drop-down: no country chosen
+#: src/windows/MainWindow.vala:1295
+#, fuzzy
+msgctxt "country drop-down"
+msgid "Country"
+msgstr "Country"
+
+#: src/windows/MainWindow.vala:1350 src/windows/MainWindow.vala:1882
+msgid "Stations to Discover"
+msgstr "Estações para descobrir"
+
+#. TRANSLATORS: Heading; %d is the number of starred stations
+#: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1540
+#, fuzzy
+msgid "No starred stations yet"
+msgstr "No starred stations yet"
+
+#. TRANSLATORS: Heading; %d is the number of starred stations
+#: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1546
+#, c-format, fuzzy
+msgid "Starred by You:  %d"
+msgstr "Starred by You:  %d"
+
+#: src/windows/MainWindow.vala:1462 src/windows/MainWindow.vala:1464
+msgid "Trending Stations in the last 24 hours"
+msgstr "Estações de Tendência nas últimas 24 horas"
+
+#: src/windows/MainWindow.vala:1469 src/windows/MainWindow.vala:1471
+#, fuzzy
+msgid "Most listened to Stations"
+msgstr "Most listened to Stations"
+
+#. TRANSLATORS: Heading; %s is the text that was searched for
+#: src/windows/MainWindow.vala:1481 src/windows/MainWindow.vala:1883
+msgid "Search Results"
+msgstr "Resultados da pesquisa"
+
+#: src/windows/MainWindow.vala:1481
+#, c-format, fuzzy
+msgid "Search Results: '%s'"
+msgstr "Search Results: '%s'"
+
+#: src/windows/MainWindow.vala:1503
+#, fuzzy
+msgid "No search result yet..."
+msgstr "No search result yet..."
+
+#. TRANSLATORS: Heading; the first %d is how many starred stations match the filter, the second how many are starred
+#: src/windows/MainWindow.vala:1543
+#, c-format, fuzzy
+msgid "Starred by You:  %d of %d"
+msgstr "Starred by You:  %d of %d"
+
+#. TRANSLATORS: Tooltip of a tag; %u is the number of stations with that tag
+#: src/windows/MainWindow.vala:1574
+#, c-format, fuzzy
+msgid "%u station"
+msgid_plural "%u stations"
+msgstr[0] "%u station"
+msgstr[1] "%u stations"
+
+#: src/windows/MainWindow.vala:1614
+#, fuzzy
+msgid "Copied to clipboard"
+msgstr "Copied to clipboard"
+
+#: src/windows/MainWindow.vala:1693
+#, fuzzy
+msgid "No saved searches yet..."
+msgstr "No saved searches yet..."
+
+#. TRANSLATORS: Follows a heading, as in "Search Results:  No Stations"
+#: src/windows/MainWindow.vala:1929
+#, fuzzy
+msgid "No Stations"
+msgstr "No Stations"
+
+#. TRANSLATORS: Follows a heading, as in "Search Results:  the directory did not answer"
+#: src/windows/MainWindow.vala:1936
+#, fuzzy
+msgid "the directory did not answer"
+msgstr "the directory did not answer"
+
+#. TRANSLATORS: %d is the longest note allowed
+#: src/windows/NoteWindow.vala:39
+#, c-format, fuzzy
+msgid "Up to %d characters. Empty removes the note."
+msgstr "Up to %d characters. Empty removes the note."
+
+#. TRANSLATORS: Buttons of the confirmation dialog
+#: src/windows/NoteWindow.vala:43 src/widgets/HistoryButton.vala:265
+#, fuzzy
+msgctxt "button"
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/windows/NoteWindow.vala:46
+#, fuzzy
+msgctxt "button"
+msgid "Save"
+msgstr "Save"
+
+#: src/windows/PreferencesWindow.vala:36
+#, fuzzy
+msgid "Play the last station when Tuner starts"
+msgstr "Play the last station when Tuner starts"
+
+#: src/windows/PreferencesWindow.vala:37
+#, fuzzy
+msgid "Start on the starred stations"
+msgstr "Start on the starred stations"
+
+#: src/windows/PreferencesWindow.vala:38
+#, fuzzy
+msgid "Keep the computer from suspending while playing"
+msgstr "Keep the computer from suspending while playing"
+
+#: src/windows/PreferencesWindow.vala:39
+#, fuzzy
+msgid "Restart playback when the network returns"
+msgstr "Restart playback when the network returns"
+
+#: src/windows/PreferencesWindow.vala:40
+#, fuzzy
+msgid "Do not send listens and votes to the directory"
+msgstr "Do not send listens and votes to the directory"
+
+#: src/windows/PreferencesWindow.vala:41
+#, fuzzy
+msgid "Keep hearted tracks for All Time"
+msgstr "Keep hearted tracks for All Time"
+
+#: src/windows/PreferencesWindow.vala:67
+#, fuzzy
+msgid "These settings are shared with the GTK3 app."
+msgstr "These settings are shared with the GTK3 app."
+
+#: src/windows/PreferencesWindow.vala:72
+#, fuzzy
+msgctxt "button"
+msgid "Close"
+msgstr "Close"
+
+#: src/windows/ShareStreamWindow.vala:50 src/widgets/StationRow.vala:359
 #, fuzzy
 msgid "Share stream URI"
 msgstr "Share stream URI"
 
-#: src/Widgets/ShareStreamWindow.vala:91
+#: src/windows/ShareStreamWindow.vala:77
 #, fuzzy
 msgid "Click to copy the QR code image to the clipboard"
 msgstr "Click to copy the QR code image to the clipboard"
 
-#: src/Widgets/ShareStreamWindow.vala:110
+#: src/windows/ShareStreamWindow.vala:95
 #, fuzzy
 msgid "The stream URI is too long for a QR code"
 msgstr "The stream URI is too long for a QR code"
 
-#: src/Widgets/ShareStreamWindow.vala:125
+#: src/windows/ShareStreamWindow.vala:112
 #, fuzzy
 msgid "Click to copy the stream URI to the clipboard"
 msgstr "Click to copy the stream URI to the clipboard"
 
-#: src/Widgets/ShareStreamWindow.vala:423
+#: src/windows/ShareStreamWindow.vala:373
 #, fuzzy
 msgid "QR code copied to clipboard"
 msgstr "QR code copied to clipboard"
 
-#: src/Widgets/ShareStreamWindow.vala:433
+#: src/windows/ShareStreamWindow.vala:380
 #, fuzzy
 msgid "Stream URI copied to clipboard"
 msgstr "Stream URI copied to clipboard"
 
-#. ----------------------------------------------
-#: src/Widgets/StationContextMenu.vala:81
+#: src/widgets/AnimatedIcons.vala:615
+msgid "Data Provider"
+msgstr "Provedor de dados"
+
+#: src/widgets/HistoryButton.vala:62
+msgid "History"
+msgstr "Histórico"
+
+#. TRANSLATORS: History summary tile: the number of tracks played this session
+#: src/widgets/HistoryButton.vala:127
+#, fuzzy
+msgid "Tracks"
+msgstr "Tracks"
+
+#. TRANSLATORS: History summary tile: the number of stations played this session
+#: src/widgets/HistoryButton.vala:129
+#, fuzzy
+msgctxt "history summary"
+msgid "Stations"
+msgstr "Stations"
+
+#. TRANSLATORS: History summary tile: the number of tracks marked with a heart this session
+#: src/widgets/HistoryButton.vala:131
+#, fuzzy
+msgid "Hearted"
+msgstr "Hearted"
+
+#. The same kind of tile as the other three, so it is the same size; a click switches the list
+#. TRANSLATORS: History summary tile that shows the hearted tracks kept for all time
+#: src/widgets/HistoryButton.vala:134
+#, fuzzy
+msgid "All Time ♥"
+msgstr "All Time ♥"
+
+#: src/widgets/HistoryButton.vala:135
+#, fuzzy
+msgid "Hearted tracks saved for All Time"
+msgstr "Hearted tracks saved for All Time"
+
+#: src/widgets/HistoryButton.vala:151 src/widgets/HistoryButton.vala:293
+#, fuzzy
+msgid "Copy history to clipboard"
+msgstr "Copy history to clipboard"
+
+#: src/widgets/HistoryButton.vala:159 src/widgets/HistoryButton.vala:294
+#, fuzzy
+msgid "Clear history"
+msgstr "Clear history"
+
+#: src/widgets/HistoryButton.vala:169 src/widgets/HistoryButton.vala:295
+#, fuzzy
+msgid "Total play time"
+msgstr "Total play time"
+
+#. The two lists; only the visible one sizes the popover
+#: src/widgets/HistoryButton.vala:180
+#, fuzzy
+msgid ""
+"No tracks yet this session. Click All Time ♥ above to see your hearted "
+"tracks."
+msgstr ""
+"No tracks yet this session. Click All Time ♥ above to see your hearted "
+"tracks."
+
+#. The All Time list is permanent, so confirm before wiping it
+#: src/widgets/HistoryButton.vala:262
+#, fuzzy
+msgid "Clear the All Time list?"
+msgstr "Clear the All Time list?"
+
+#: src/widgets/HistoryButton.vala:263
+#, fuzzy
+msgid "This permanently removes all hearted tracks saved for All Time."
+msgstr "This permanently removes all hearted tracks saved for All Time."
+
+#: src/widgets/HistoryButton.vala:265
+#, fuzzy
+msgctxt "button"
+msgid "Clear"
+msgstr "Clear"
+
+#: src/widgets/HistoryButton.vala:293
+#, fuzzy
+msgid "Copy All Time list to clipboard"
+msgstr "Copy All Time list to clipboard"
+
+#: src/widgets/HistoryButton.vala:294
+#, fuzzy
+msgid "Clear All Time list"
+msgstr "Clear All Time list"
+
+#: src/widgets/HistoryButton.vala:295
+#, fuzzy
+msgid "Total All Time play time"
+msgstr "Total All Time play time"
+
+#: src/widgets/HistoryButton.vala:458
+#, fuzzy
+msgid "Remove from All Time"
+msgstr "Remove from All Time"
+
+#: src/widgets/HistoryButton.vala:572
+#, fuzzy
+msgid "Search for track on MusicBrainz"
+msgstr "Search for track on MusicBrainz"
+
+#. TRANSLATORS: Followed by the reason the station could not be played
+#: src/widgets/StationRow.vala:307
+#, fuzzy
+msgid "Could not play: "
+msgstr "Could not play: "
+
+#: src/widgets/StationRow.vala:307
+#, fuzzy
+msgid "Could not play"
+msgstr "Could not play"
+
+#: src/widgets/StationRow.vala:342
 msgid "Station info updated Online - View changes"
 msgstr "InformaÃ§Ã£o actualizada Online - Ver alterações"
 
-#: src/Widgets/StationContextMenu.vala:82
+#: src/widgets/StationRow.vala:346
 msgid "Update Station from Online"
 msgstr "Estação de atualização de Online"
 
-#: src/Widgets/StationContextMenu.vala:90
+#: src/widgets/StationRow.vala:352
 msgid "Visit Website"
 msgstr "Visite o site"
 
-#. Note: the user's own text on a starred station
-#: src/Widgets/StationContextMenu.vala:104
-#: src/Widgets/StationContextMenu.vala:169
-#, fuzzy
-msgid "Add Note"
-msgstr "Add Note"
-
-#. warning (@"Unable to open website: $(e.message)");
-#: src/Widgets/StationContextMenu.vala:146
-msgid "Unable to open website"
-msgstr "Incapaz de abrir o site"
-
-#: src/Widgets/StationContextMenu.vala:169
+#: src/widgets/StationRow.vala:367
 #, fuzzy
 msgid "Edit Note"
 msgstr "Edit Note"
 
-#. item.label = _station.starred ? Application.UNSTAR_CHAR + _("Unstar this station") : Application.STAR_CHAR + _("Star this station");
-#: src/Widgets/StationContextMenu.vala:191
-msgid "Unstar this station"
-msgstr "Retirar estrela desta estação"
-
-#: src/Widgets/StationNoteWindow.vala:43
+#: src/widgets/StationRow.vala:367
 #, fuzzy
-msgid "Station Note"
-msgstr "Station Note"
+msgid "Add Note"
+msgstr "Add Note"
 
-#: src/Widgets/StationNoteWindow.vala:85
+#: src/widgets/StationRow.vala:371
 #, fuzzy
-msgid "Save"
-msgstr "Save"
+msgid "☆ Unstar this station"
+msgstr "☆ Unstar this station"
 
-#: src/Widgets/StationNoteWindow.vala:96
+#: src/widgets/StationRow.vala:371
 #, fuzzy
-msgid "Remove Note"
-msgstr "Remove Note"
+msgid "★ Star this station"
+msgstr "★ Star this station"
 
-#. Search
-#: src/Widgets/TitleBox.vala:69
-msgid "Station Search"
-msgstr "Pesquisa de Estação"
+#. TRANSLATORS: Button that removes a saved search from the list
+#: src/widgets/StationRow.vala:500
+#, fuzzy
+msgctxt "saved search"
+msgid "Remove"
+msgstr "Remove"
 
-#. Private
-#: src/Widgets/Window.vala:77
-msgid "Playing in background"
-msgstr "Reproduzindo em segundo plano"
+#: subprojects/tuner-core/src/Models/History.vala:127
+#, fuzzy
+msgid "Unknown Track"
+msgstr "Unknown Track"
 
-#: src/Widgets/Window.vala:78
-msgid ""
-"Click here to resume window. To quit Tuner, pause playback and close the "
-"window."
-msgstr ""
-"Clique aqui para retomar a janela. Para deixar o Tuner, pausar a reprodução "
-"e fechar a janela."
+#. listen
+#. Count once per day
+#. ----------------------------------------------------------
+#. Temporal Properties
+#. ----------------------------------------------------------
+#. Indicates if the station is in the provider index
+#. Indicates if the station is up-to-date with the provider index
+#: subprojects/tuner-core/src/Models/Station.vala:188
+msgid "Station no longer in the index"
+msgstr "Estação não mais no índice"
 
-#: src/Widgets/Window.vala:375
-msgid "Stop Playback requested"
-msgstr "Reprodução solicitada"
+#. TRANSLATORS: Station popularity. The three %d are the number of votes, the number of clicks and the click trend. Keep the tabs
+#: subprojects/tuner-core/src/Models/Station.vala:420
+#, c-format, fuzzy
+msgid "Votes: %d\t Clicks: %d\t Trend: %d"
+msgstr "Votes: %d\t Clicks: %d\t Trend: %d"
 
-#: src/Widgets/Window.vala:645
-msgid "Save hearted tracks to a file?"
-msgstr "Salvar faixas cardíacas em um arquivo?"
+#. TRANSLATORS: Station summary. %s is the date the station was last played (or a dash), %d the number of days it was played. Keep the tab
+#: subprojects/tuner-core/src/Models/Station.vala:464
+#, c-format
+msgid "Last Played: %s\tPlays: %d"
+msgstr "Última reprodução: %s Jogar: %d"
 
-#: src/Widgets/Window.vala:647
-msgid "_Don't Save"
-msgstr "Não Salvar"
+#: subprojects/tuner-core/src/Models/Station.vala:498
+msgid "Changes"
+msgstr "Alterações"
 
-#. 20px padding on the right
-#. 20px padding on the right
-#. 20px padding on the right
-#: src/Widgets/base/AnimatedIcons.vala:511
-#: src/Widgets/base/AnimatedIcons.vala:517
-msgid "Data Provider"
-msgstr "Provedor de dados"
+#: subprojects/tuner-core/src/Models/Station.vala:499
+msgid "Stream Url"
+msgstr "Fluxo de fluxo"
 
-#: src/Widgets/base/AnimatedIcons.vala:517
-msgid "Tags"
-msgstr "Tags"
+#: subprojects/tuner-core/src/Models/Station.vala:500
+msgid "Stream Resolved Url"
+msgstr "Fluxo resolvido Url"
 
-#: src/Widgets/base/StationListBoxContent.vala:32
-msgid "Nothing here"
-msgstr "Nada aqui"
+#: subprojects/tuner-core/src/Models/Station.vala:501
+msgid "Favicon address"
+msgstr "Endereço de Favicon"
 
-#: src/Widgets/base/StationListBoxContent.vala:33
-msgid ""
-"Something went wrong loading radio stations data from station provider. "
-"Please try again later."
-msgstr ""
-"Algo correu mal ao carregar dados das estações de rádio do fornecedor da "
-"estação. Tente novamente mais tarde."
+#: subprojects/tuner-core/src/Models/Station.vala:502
+msgid "Homepage address"
+msgstr "Endereço da página inicial"
 
-#: src/Widgets/base/StationListBoxContent.vala:46
-msgid "No stations found"
-msgstr "Nenhuma estação encontrada"
+#: subprojects/tuner-core/src/Models/Station.vala:503
+msgid "Station tags"
+msgstr "Tags de estação"
 
-#: src/Widgets/base/StationListBoxContent.vala:47
-msgid "Please try a different search term."
-msgstr "Tente um termo de pesquisa diferente."
+#: subprojects/tuner-core/src/Models/Station.vala:504
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:36
+msgid "Bitrate"
+msgstr "Taxa de bits"
+
+#: subprojects/tuner-core/src/Models/Station.vala:505
+msgid "Codec"
+msgstr "Codec"
+
+#. Ordered array of tags and descriptions
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:27
+msgid "Title"
+msgstr "Título"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:28
+msgid "Artist"
+msgstr "Artista"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:29
+msgid "Album"
+msgstr "Álbum"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:30
+msgid "Image"
+msgstr "Imagem"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:31
+msgid "Genre"
+msgstr "Gênero"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:32
+msgid "Homepage"
+msgstr "Página inicial"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:33
+msgid "Organization"
+msgstr "Organização"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:34
+msgid "Location"
+msgstr "Localização"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:35
+msgid "Extended Comment"
+msgstr "Comentário estendido"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:37
+msgid "Audio Codec"
+msgstr "Código de áudio"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:38
+msgid "Video Codec"
+msgstr "Código de vídeo"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:39
+msgid "Channel Mode"
+msgstr "Modo de canal"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:40
+msgid "Track Number"
+msgstr "Número da Faixa"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:41
+msgid "Track Count"
+msgstr "Contagem de faixa"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:42
+msgid "Nominal Bitrate"
+msgstr "Bitrate nominal"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:43
+msgid "Minimum Bitrate"
+msgstr "Taxa de bits mínima"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:44
+msgid "Maximum Bitrate"
+msgstr "Taxa de bits máxima"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:45
+msgid "Has CRC"
+msgstr "Tem CRC"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:46
+msgid "Container Format"
+msgstr "Formato do recipiente"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:47
+msgid "Track Id"
+msgstr "Rastrear Id"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:48
+msgid "Application Name"
+msgstr "Nome da aplicação"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:49
+msgid "Encoder"
+msgstr "Codificador"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:50
+msgid "Encoder Version"
+msgstr "Versão do Encoder"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:51
+msgid "Encoded by"
+msgstr "Codificado por"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:52
+msgid "Private Data"
+msgstr "Dados privados"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:53
+msgid "ID3 Private"
+msgstr "ID3 Privado"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:54
+msgid "GStreamer Sample"
+msgstr "Amostra de GStreamer"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:55
+msgid "GStreamer Date Time"
+msgstr "GStreamer Data Hora"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:56
+msgid "Date Time"
+msgstr "Data de hora"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:57
+msgid "Copyright"
+msgstr "Direitos do autor"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:58
+msgid "Publisher"
+msgstr "Publicador"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:59
+msgid "Comment"
+msgstr "Comentário"
+
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:60
+#, fuzzy
+msgid "Language Code"
+msgstr "Language Code"
+
+#~ msgid "Error while trying to autoplay, aborting…"
+#~ msgstr "Erro ao tentar jogar, abortar.."
+
+#~ msgid "Search for Stations"
+#~ msgstr "Procurar por estações"
+
+#, c-format
+#~ msgid "Double click to shuffle through %1$u stations"
+#~ msgstr "Clique duas vezes para evitar %1$u estações"
+
+#~ msgid "one, every ten minutes, for %2$u days"
+#~ msgstr "um, cada dez minutos, para %2$u dias"
+
+#~ msgid "Saved Search"
+#~ msgstr "Pesquisa salva"
+
+#~ msgid "Remove this saved search"
+#~ msgstr "Remover esta pesquisa salva"
+
+#~ msgid "Stations"
+#~ msgstr "Estações"
+
+#, fuzzy
+#~ msgid "Cancel"
+#~ msgstr "Cancel"
+
+#, fuzzy
+#~ msgid "Clear"
+#~ msgstr "Clear"
+
+#~ msgid "Stream Metadata"
+#~ msgstr "Stream Metadata"
+
+#~ msgid "System"
+#~ msgstr "Sistema"
+
+#~ msgid "_Cancel"
+#~ msgstr "_Cancelar"
+
+#~ msgid "_Save"
+#~ msgstr "_Gravar"
+
+#~ msgid "Error"
+#~ msgstr "Erro"
+
+#~ msgid "_Open"
+#~ msgstr "_Abrir"
+
+#~ msgid "Error reading file"
+#~ msgstr "Arquivo de leitura de erro"
+
+#~ msgid "Unable to open website"
+#~ msgstr "Incapaz de abrir o site"
+
+#~ msgid "Unstar this station"
+#~ msgstr "Retirar estrela desta estação"
+
+#, fuzzy
+#~ msgid "Station Note"
+#~ msgstr "Station Note"
+
+#, fuzzy
+#~ msgid "Save"
+#~ msgstr "Save"
+
+#, fuzzy
+#~ msgid "Remove Note"
+#~ msgstr "Remove Note"
+
+#~ msgid "Playing in background"
+#~ msgstr "Reproduzindo em segundo plano"
+
+#~ msgid ""
+#~ "Click here to resume window. To quit Tuner, pause playback and close the "
+#~ "window."
+#~ msgstr ""
+#~ "Clique aqui para retomar a janela. Para deixar o Tuner, pausar a "
+#~ "reprodução e fechar a janela."
+
+#~ msgid "Stop Playback requested"
+#~ msgstr "Reprodução solicitada"
+
+#~ msgid "Save hearted tracks to a file?"
+#~ msgstr "Salvar faixas cardíacas em um arquivo?"
+
+#~ msgid "_Don't Save"
+#~ msgstr "Não Salvar"
+
+#~ msgid "Tags"
+#~ msgstr "Tags"
+
+#~ msgid "Nothing here"
+#~ msgstr "Nada aqui"
+
+#~ msgid ""
+#~ "Something went wrong loading radio stations data from station provider. "
+#~ "Please try again later."
+#~ msgstr ""
+#~ "Algo correu mal ao carregar dados das estações de rádio do fornecedor da "
+#~ "estação. Tente novamente mais tarde."
+
+#~ msgid "No stations found"
+#~ msgstr "Nenhuma estação encontrada"
+
+#~ msgid "Please try a different search term."
+#~ msgstr "Tente um termo de pesquisa diferente."
 
 #~ msgid "Most listened to Stations in the last 24 hours"
 #~ msgstr "A maioria ouviu estações nas últimas 24 horas"
