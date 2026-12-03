@@ -1,12 +1,11 @@
-# Copyright © 2026 <https://github.com/technosf>
-# SPDX-FileCopyrightText: © 2026 <https://github.com/technosf>
-#
-# SPDX-License-Identifier: GPL-3.0-or-later
-#
-
+option('app_id', type: 'string', value: 'io.github.tuner_labs.tuner.gtk4',
+       description: 'Application id: names the .desktop, metainfo and icons, and is the D-Bus/GSettings-state id. Default is the development id, which installs beside the GTK3 app; the Flathub build sets io.github.tuner_labs.tuner.')
+option('packaging', type: 'string', value: '',
+       description: 'How this build is packaged, sent in the User-Agent: deb, rpm, aur, nix, flatpak, snap, appimage, homebrew, msi, dmg ... Empty: detected at run time (flatpak, snap, appimage) or "source".')
+option('language_selector', type: 'boolean', value: false,
+       description: 'Show the language selector in Preferences. Always on in local debug builds (debug buildtype, prefix not /app); this enables it elsewhere, e.g. the development Flatpak.')
 option('translation',
-    type: 'combo',
-    choices: ['update','none'],
-    value: 'none',
-    description: 'Translation build mode'
-)
+       type: 'combo',
+       choices: ['update', 'none'],
+       value: 'none',
+       description: 'Translation build mode (update: the .pot files are regenerated with meson compile application-pot, countries-pot, extra-pot)')

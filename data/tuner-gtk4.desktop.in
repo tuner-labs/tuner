@@ -1,0 +1,16 @@
+# Copyright © 2026 <https://github.com/technosf>
+# SPDX-FileCopyrightText: 2026 <https://github.com/technosf>
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+[Desktop Entry]
+Type=Application
+Name=Tuner
+GenericName=Internet streaming radio music player
+Comment=Listen to Radio Stations from around the world
+Categories=AudioVideo;Audio;Player;
+Exec=tuner-gtk4
+Icon=@APP_ID@
+Terminal=false
+Keywords=Radio;Receiver;FM;Music;Talk;Sport;News
+SingleMainWindow=true

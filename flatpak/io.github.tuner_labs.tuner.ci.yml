@@ -1,0 +1,85 @@
+# Copyright © 2026 <https://github.com/technosf>
+# SPDX-FileCopyrightText: © 2026 <https://github.com/technosf>
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# CI manifest for tuner-gtk4. Same id and options as the Flathub release manifest next to it, but built from this
+# checkout and a tuner-core checkout (made by the workflow into ./core) instead of pinned git sources. It builds in
+# the GNOME SDK: GTK4 is not in the plain freedesktop runtime, and the GNOME runtime is built on freedesktop. libgee
+# and libqrencode are modules, as in the release manifest. Used by .github/workflows/ci.yml; the runtime version
+# must match the container image in the workflow (gnome-51 image = runtime 51).
+---
+app-id: io.github.tuner_labs.tuner
+runtime: org.gnome.Platform
+runtime-version: '51'
+sdk: org.gnome.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.vala
+command: tuner-gtk4
+
+build-options:
+  prepend-path: /usr/lib/sdk/vala/bin/
+  prepend-ld-library-path: /usr/lib/sdk/vala/lib
+
+finish-args:
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri # GPU rendering (without it Mesa logs errors and GTK draws in software)
+  - --share=network
+  - --socket=pulseaudio
+  - --filesystem=xdg-desktop # Playlist import export
+
+cleanup:
+  - /include
+  - /lib/girepository-1.0
+  - /lib/pkgconfig
+  - /share/gir-1.0
+  - /share/vala
+  - "*.la"
+  - "*.a"
+
+modules:
+  - name: libgee
+    buildsystem: autotools
+    build-options:
+      cflags: -Wno-error=incompatible-pointer-types
+    sources:
+      - type: archive
+        url: https://download.gnome.org/sources/libgee/0.20/libgee-0.20.8.tar.xz
+        sha256: 189815ac143d89867193b0c52b7dc31f3aa108a15f04d6b5dca2b6adfad0b0ee
+
+  - name: libqrencode
+    # Same source as the freedesktop-sdk libqrencode.bst; no command-line tool, no tests
+    buildsystem: autotools
+    config-opts:
+      - --without-tools
+      - --without-tests
+    sources:
+      - type: git
+        url: https://github.com/fukuchi/libqrencode.git
+        tag: v4.1.1
+        commit: 715e29fd4cd71b6e452ae0f4e36d917b43122ce8
+
+  - name: tuner-gtk4
+    buildsystem: meson
+    config-opts:
+      - --buildtype=debug
+      - -Dpackaging=flatpak
+      - -Dapp_id=io.github.tuner_labs.tuner
+    sources:
+      - type: dir
+        path: ..
+        skip:
+          - .git
+          - build
+          - core
+          - subprojects/tuner-core
+          - .flatpak-builder
+      - type: dir
+        # The core, checked out by the workflow next to this repository's files
+        path: ../core
+        dest: subprojects/tuner-core
+        skip:
+          - .git
+          - build

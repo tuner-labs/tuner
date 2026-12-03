@@ -46,7 +46,7 @@ Usage:
                       look of the shadow and rounded corners added by --add-shadow
                       (defaults 30, 0, 255, 15)
     --inset N         with --crop bg: trim N px from every side (the window's 1 px outline)
-    --prefix TEXT     prepend TEXT to every output file name (e.g. Tuner.220.)
+    --prefix TEXT     prepend TEXT to every output file name (e.g. Tuner.300.)
 
 Exit status: 0 if every image passed, 1 if any FAIL, 2 on usage error.
 Needs Pillow: sudo apt install python3-pil, or run it as: pipx run --spec pillow python process_screenshots.py ...

@@ -14,8 +14,8 @@ msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-10 02:26+0000\n"
-"Last-Translator: technosf <535060+technosf@users.noreply.github.com>\n"
+"PO-Revision-Date: 2026-11-06 20:30+0000\n"
+"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "es/>\n"
 "Language: es\n"
@@ -26,8 +26,9 @@ msgstr ""
 "X-Generator: Weblate 2026.11.2.dev0\n"
 
 #: src/Application.vala:541
+#, fuzzy
 msgid "Playing radio"
-msgstr "Reproduciendo la radio"
+msgstr "Playing radio"
 
 #: src/Coordinators/StartupCoordinator.vala:129
 msgid "Error while trying to autoplay, aborting…"
@@ -211,8 +212,9 @@ msgid "Comment"
 msgstr "Comentario"
 
 #: src/Models/StreamMetadata.vala:60
+#, fuzzy
 msgid "Language Code"
-msgstr "Código de idioma"
+msgstr "Language Code"
 
 #.
 #. Create and configure play button
@@ -294,8 +296,9 @@ msgid "Popular"
 msgstr "Popular"
 
 #: src/Widgets/Display.vala:546
+#, fuzzy
 msgid "Most listened to Stations"
-msgstr "Emisoras más escuchadas"
+msgstr "Most listened to Stations"
 
 #: src/Widgets/Display.vala:584 src/Widgets/Display.vala:585
 msgid "Starred by You"
@@ -343,86 +346,102 @@ msgid "Heart current track in history"
 msgstr "Carril actual de la historia"
 
 #: src/Widgets/HistoryButton.vala:161
+#, fuzzy
 msgid "Tracks"
-msgstr "Pistas"
+msgstr "Tracks"
 
 #: src/Widgets/HistoryButton.vala:162 src/Widgets/base/AnimatedIcons.vala:517
 msgid "Stations"
 msgstr "Estaciones"
 
 #: src/Widgets/HistoryButton.vala:163
+#, fuzzy
 msgid "Hearted"
-msgstr "De corazón"
+msgstr "Hearted"
 
 #: src/Widgets/HistoryButton.vala:168
+#, fuzzy
 msgid "Hearted tracks saved for All Time"
-msgstr "Temas marcados como favoritos para siempre"
+msgstr "Hearted tracks saved for All Time"
 
 #: src/Widgets/HistoryButton.vala:169
+#, fuzzy
 msgid "All Time ♥"
-msgstr "De todos los tiempos ♥"
+msgstr "All Time ♥"
 
 #: src/Widgets/HistoryButton.vala:180 src/Widgets/HistoryButton.vala:339
+#, fuzzy
 msgid "Copy history to clipboard"
-msgstr "Copiar el historial al portapapeles"
+msgstr "Copy history to clipboard"
 
 #: src/Widgets/HistoryButton.vala:187 src/Widgets/HistoryButton.vala:340
+#, fuzzy
 msgid "Clear history"
-msgstr "Borrar historial"
+msgstr "Clear history"
 
 #: src/Widgets/HistoryButton.vala:202 src/Widgets/HistoryButton.vala:341
+#, fuzzy
 msgid "Total play time"
-msgstr "Tiempo total de juego"
+msgstr "Total play time"
 
 #: src/Widgets/HistoryButton.vala:310
+#, fuzzy
 msgid "Clear the All Time list?"
-msgstr "¿Borrar la lista de todos los tiempos?"
+msgstr "Clear the All Time list?"
 
 #: src/Widgets/HistoryButton.vala:311
+#, fuzzy
 msgid "This permanently removes all hearted tracks saved for All Time."
-msgstr ""
-"Esto elimina de forma permanente todas las canciones marcadas con un corazón "
-"que se han guardado desde siempre."
+msgstr "This permanently removes all hearted tracks saved for All Time."
 
 #: src/Widgets/HistoryButton.vala:312 src/Widgets/StationNoteWindow.vala:82
+#, fuzzy
 msgid "Cancel"
-msgstr "Cancelar"
+msgstr "Cancel"
 
 #: src/Widgets/HistoryButton.vala:313
+#, fuzzy
 msgid "Clear"
-msgstr "Clara"
+msgstr "Clear"
 
 #: src/Widgets/HistoryButton.vala:339
+#, fuzzy
 msgid "Copy All Time list to clipboard"
-msgstr "Copiar la lista de todos los tiempos al portapapeles"
+msgstr "Copy All Time list to clipboard"
 
 #: src/Widgets/HistoryButton.vala:340
+#, fuzzy
 msgid "Clear All Time list"
-msgstr "Borrar lista de todos los tiempos"
+msgstr "Clear All Time list"
 
 #: src/Widgets/HistoryButton.vala:341
+#, fuzzy
 msgid "Total All Time play time"
-msgstr "Tiempo total de juego acumulado"
+msgstr "Total All Time play time"
 
 #: src/Widgets/HistoryButton.vala:627
+#, fuzzy
 msgid "Search for track on MusicBrainz"
-msgstr "Buscar la pista en MusicBrainz"
+msgstr "Search for track on MusicBrainz"
 
 #: src/Widgets/HistoryButton.vala:638
+#, fuzzy
 msgid "Remove from All Time"
-msgstr "Eliminar de «Todos los tiempos»"
+msgstr "Remove from All Time"
 
 #: src/Widgets/HistoryButton.vala:806
+#, fuzzy
 msgid "Unknown Track"
-msgstr "Pista desconocida"
+msgstr "Unknown Track"
 
 #: src/Widgets/PlayingStationInfo.vala:34
 msgid "Stream Metadata"
 msgstr "Metadatos de la Transmisión"
 
 #: src/Widgets/PlayingStationInfo.vala:487
+#, fuzzy
 msgid "Copied to clipboard"
-msgstr "Copiado al portapapeles"
+msgstr "Copied to clipboard"
 
 #: src/Widgets/PreferencesPopover.vala:28
 msgid "About"
@@ -488,47 +507,50 @@ msgstr ""
 
 #. Keep playing when the window is closed
 #: src/Widgets/PreferencesPopover.vala:72
+#, fuzzy
 msgid "Keep playing when the window is closed"
-msgstr "Sigue reproduciendo cuando la ventana esté cerrada"
+msgstr "Keep playing when the window is closed"
 
 #: src/Widgets/PreferencesPopover.vala:74
+#, fuzzy
 msgid ""
 "If disabled, closing the window quits Tuner and stops playback instead of "
 "continuing to play in the background"
 msgstr ""
-"Si está desactivada, al cerrar la ventana se cierra Tuner y se detiene la "
-"reproducción, en lugar de continuar reproduciéndose en segundo plano."
+"If disabled, closing the window quits Tuner and stops playback instead of "
+"continuing to play in the background"
 
 #. Keep the computer awake while playing
 #: src/Widgets/PreferencesPopover.vala:80
+#, fuzzy
 msgid "Keep the computer awake while playing"
-msgstr "Mantener el equipo activo mientras juegas"
+msgstr "Keep the computer awake while playing"
 
 #: src/Widgets/PreferencesPopover.vala:82
+#, fuzzy
 msgid ""
 "If enabled, Tuner stops the computer suspending while a station plays, so it "
 "keeps playing with the screen locked. If disabled, the computer may suspend "
 "when idle and playback will stop"
 msgstr ""
-"Si está activado, Tuner impide que el equipo entre en suspensión mientras se "
-"reproduce una emisora, de modo que la reproducción continúa incluso con la "
-"pantalla bloqueada. Si está desactivado, el equipo podría entrar en "
-"suspensión cuando esté inactivo, lo que detendría la reproducción."
+"If enabled, Tuner stops the computer suspending while a station plays, so it "
+"keeps playing with the screen locked. If disabled, the computer may suspend "
+"when idle and playback will stop"
 
 #. Keep every hearted track for All Time
 #: src/Widgets/PreferencesPopover.vala:88
+#, fuzzy
 msgid "Save all Hearted tracks for All Time"
-msgstr "Guarda todas las canciones marcadas con un corazón para siempre"
+msgstr "Save all Hearted tracks for All Time"
 
 #: src/Widgets/PreferencesPopover.vala:90
+#, fuzzy
 msgid ""
 "If enabled, hearted tracks are also kept in the All Time list in History, "
 "which survives restarts and clearing the history"
 msgstr ""
-"Si está activada esta opción, las pistas marcadas con un corazón también se "
-"conservan en la lista «De todos los tiempos» dentro del historial; esta "
-"lista permanece intacta incluso tras reiniciar la aplicación o borrar el "
-"historial."
+"If enabled, hearted tracks are also kept in the All Time list in History, "
+"which survives restarts and clearing the history"
 
 #. Start on Starred
 #: src/Widgets/PreferencesPopover.vala:96

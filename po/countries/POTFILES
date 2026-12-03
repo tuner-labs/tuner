@@ -4,6 +4,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 
-src/Models/Countries.vala
-src/Models/Languages.vala
+subprojects/tuner-core/src/Models/Countries.vala
+subprojects/tuner-core/src/Models/Languages.vala
 

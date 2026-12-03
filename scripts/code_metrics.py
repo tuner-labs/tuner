@@ -374,8 +374,8 @@ def md_table(rows, header):
 
 # Always left out of the metrics: not part of the shipped app's logic.
 #   Widgets/granite             vendored code
-#   Services/ScreenshotMode     developer-only tool for taking store screenshots
-DEFAULT_EXCLUDE = ('Widgets/granite', 'Services/ScreenshotMode')
+#   ScreenshotMode              developer-only tool for taking store screenshots (wherever it is)
+DEFAULT_EXCLUDE = ('Widgets/granite', 'ScreenshotMode')
 
 
 def main():
