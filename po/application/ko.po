@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner 2.0.1-beta.2\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
-"POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-06 20:30+0000\n"
+"POT-Creation-Date: 2026-11-17 19:23-0800\n"
+"PO-Revision-Date: 2026-12-03 19:17+0000\n"
 "Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Korean <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "ko/>\n"
@@ -18,16 +18,741 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
-#: src/Application.vala:541
+#: src/App.vala:173
 #, fuzzy
 msgid "Playing radio"
 msgstr "Playing radio"
 
-#: src/Coordinators/StartupCoordinator.vala:129
-msgid "Error while trying to autoplay, aborting…"
-msgstr "자동 재생하려고하는 동안 오류, aborting .."
+#: src/windows/MainWindow.vala:189
+#, fuzzy
+msgid "Volume (Ctrl+Up, Ctrl+Down)"
+msgstr "Volume (Ctrl+Up, Ctrl+Down)"
+
+#. TRANSLATORS: Tooltip of the directory icon. %s is the directory name, the first %d how many stations it has, the second %d how many tags. Keep the line breaks and tab
+#: src/windows/MainWindow.vala:197
+#, c-format, fuzzy
+msgid ""
+"Data Provider: %s\n"
+"\n"
+"%d Stations,\t%d Tags"
+msgstr ""
+"Data Provider: %s\n"
+"\n"
+"%d Stations,\t%d Tags"
+
+#: src/windows/MainWindow.vala:211
+msgid "Star this station"
+msgstr "이 역"
+
+#: src/windows/MainWindow.vala:232
+msgid "Heart current track in history"
+msgstr "역사의 심장 현재 트랙"
+
+#: src/windows/MainWindow.vala:276 src/windows/PreferencesWindow.vala:26
+msgid "Preferences"
+msgstr "환경설정"
+
+#: src/windows/MainWindow.vala:288
+#, fuzzy
+msgid "Search for Stations (Ctrl+F)"
+msgstr "Search for Stations (Ctrl+F)"
+
+#. Selections
+#. TRANSLATORS: Side menu entry: a random selection of stations to discover
+#: src/windows/MainWindow.vala:415
+msgid "Discover"
+msgstr "탐색"
+
+#: src/windows/MainWindow.vala:417
+#, fuzzy
+msgid "Stations to discover"
+msgstr "Stations to discover"
+
+#. TRANSLATORS: Side menu entry: stations that are trending in the directory
+#: src/windows/MainWindow.vala:420
+msgid "Trending"
+msgstr "유행"
+
+#. TRANSLATORS: Side menu entry: the most listened to stations
+#: src/windows/MainWindow.vala:423
+msgid "Popular"
+msgstr "인기"
+
+#. Jukebox starts on a double click, as in the GTK3 app (a single click only selects it)
+#. TRANSLATORS: Side menu entry: plays random stations one after another
+#: src/windows/MainWindow.vala:427
+msgid "Jukebox"
+msgstr "주크박스"
+
+#: src/windows/MainWindow.vala:428
+#, fuzzy
+msgid "Double click to play random stations, one after another"
+msgstr "Double click to play random stations, one after another"
+
+#. TRANSLATORS: Side menu section heading
+#: src/windows/MainWindow.vala:442
+msgid "Selections"
+msgstr "선택하기"
+
+#. Library
+#. TRANSLATORS: Side menu entry: the stations the user has starred
+#: src/windows/MainWindow.vala:447
+msgid "Starred by You"
+msgstr "에 의해 별"
+
+#: src/windows/MainWindow.vala:451
+#, fuzzy
+msgid "Your starred stations; then type in the search box to filter them"
+msgstr "Your starred stations; then type in the search box to filter them"
+
+#: src/windows/MainWindow.vala:459
+msgid "Latest Search"
+msgstr "최근 검색"
+
+#: src/windows/MainWindow.vala:461 src/windows/MainWindow.vala:1694
+msgid "Saved Searches"
+msgstr "저장된 검색어"
+
+#. TRANSLATORS: Side menu section heading
+#: src/windows/MainWindow.vala:467
+msgid "Library"
+msgstr "라이브러리"
+
+#. TRANSLATORS: Side menu section heading: browsing stations by genre, era and so on
+#: src/windows/MainWindow.vala:492
+msgid "Explore"
+msgstr "찾아보기"
+
+#. TRANSLATORS: Side menu section heading: music genres
+#: src/windows/MainWindow.vala:495
+msgid "Genres"
+msgstr "장르"
+
+#. TRANSLATORS: Side menu section heading: narrower music genres
+#: src/windows/MainWindow.vala:497
+msgid "Subgenres"
+msgstr "관련 기사"
+
+#. TRANSLATORS: Side menu section heading: stations by decade
+#: src/windows/MainWindow.vala:499
+msgid "Eras"
+msgstr "에라스"
+
+#: src/windows/MainWindow.vala:500
+msgid "Talk, News, Sport"
+msgstr "토크, 뉴스, 스포츠"
+
+#: src/windows/MainWindow.vala:537
+#, fuzzy
+msgid "Search stations"
+msgstr "Search stations"
+
+#. As in the GTK3 app: a panel that slides down under the header, the entry centred in it
+#: src/windows/MainWindow.vala:564
+msgid "Station Search"
+msgstr "역 검색"
+
+#: src/windows/MainWindow.vala:627
+msgid "Save this search"
+msgstr "이 검색"
+
+#: src/windows/MainWindow.vala:639
+msgid "Discover more stations"
+msgstr "더 많은 역 찾기"
+
+#. The listening time
+#: src/windows/MainWindow.vala:690
+#, fuzzy
+msgid "Listening time: this station, and in total"
+msgstr "Listening time: this station, and in total"
+
+#. TRANSLATORS: Heading shown when the station directory cannot be reached
+#. Once the first set is on show it sets its own heading; later, back online, the message just goes
+#: src/windows/MainWindow.vala:823 src/windows/MainWindow.vala:830
+#: src/windows/MainWindow.vala:1861 src/windows/MainWindow.vala:1921
+#, fuzzy
+msgctxt "connection status"
+msgid "Offline"
+msgstr "Offline"
+
+#. A "Connecting…" or "Offline" message fades out before the first heading comes in
+#: src/windows/MainWindow.vala:826 src/windows/MainWindow.vala:830
+#: src/windows/MainWindow.vala:1861
+#, fuzzy
+msgid "Connecting to the station directory…"
+msgstr "Connecting to the station directory…"
+
+#. Theme
+#. TRANSLATORS: Theme choice: follow the system light or dark setting
+#: src/windows/MainWindow.vala:928
+#, fuzzy
+msgctxt "theme choice"
+msgid "System"
+msgstr "System"
+
+#: src/windows/MainWindow.vala:929
+msgid "Light mode"
+msgstr "밝게"
+
+#: src/windows/MainWindow.vala:930
+msgid "Dark mode"
+msgstr "어둡게"
+
+#: src/windows/MainWindow.vala:942 src/windows/PreferencesWindow.vala:59
+msgid "Theme"
+msgstr "테마"
+
+#: src/windows/MainWindow.vala:977
+msgid "Language"
+msgstr "언어"
+
+#: src/windows/MainWindow.vala:984
+msgid "Language changes restart Tuner"
+msgstr "언어 변경 다시 시작 Tuner"
+
+#. Startup
+#: src/windows/MainWindow.vala:992
+msgid "Open to Starred Stations"
+msgstr "Starred 역에 열기"
+
+#: src/windows/MainWindow.vala:993
+msgid "If enabled, when Tuner starts it will open to the starred stations view"
+msgstr "활성화되면, Tuner가 Starred 역보기에 열릴 때"
+
+#: src/windows/MainWindow.vala:994
+msgid "Auto-play last station on startup"
+msgstr "Auto-play 스타트 역"
+
+#: src/windows/MainWindow.vala:995
+msgid ""
+"If enabled, when Tuner starts it will automatically start to play the last "
+"played station"
+msgstr "활성화되면 Tuner가 마지막 재생 스테이션을 재생하기 시작합니다"
+
+#: src/windows/MainWindow.vala:996
+#, fuzzy
+msgid "Save all Hearted tracks for All Time"
+msgstr "Save all Hearted tracks for All Time"
+
+#: src/windows/MainWindow.vala:997
+#, fuzzy
+msgid ""
+"If enabled, hearted tracks are also kept in the All Time list in History, "
+"which survives restarts and clearing the history"
+msgstr ""
+"If enabled, hearted tracks are also kept in the All Time list in History, "
+"which survives restarts and clearing the history"
+
+#. Playback
+#: src/windows/MainWindow.vala:1002
+msgid "Restart playing after a network outage"
+msgstr "네트워크 정전 후 재생"
+
+#: src/windows/MainWindow.vala:1003
+msgid ""
+"If enabled, Tuner will restart playing the current station if it was stopped "
+"by a network outage"
+msgstr ""
+"활성화된 경우, Tuner는 네트워크 아웃리지에 의해 중지된 경우 현재 스테이션을 "
+"다시 시작합니다"
+
+#: src/windows/MainWindow.vala:1004
+#, fuzzy
+msgid "Keep playing when the window is closed"
+msgstr "Keep playing when the window is closed"
+
+#: src/windows/MainWindow.vala:1005
+#, fuzzy
+msgid ""
+"If disabled, closing the window quits Tuner and stops playback instead of "
+"continuing to play in the background"
+msgstr ""
+"If disabled, closing the window quits Tuner and stops playback instead of "
+"continuing to play in the background"
+
+#: src/windows/MainWindow.vala:1007
+#, fuzzy
+msgid "Keep the computer awake while playing"
+msgstr "Keep the computer awake while playing"
+
+#: src/windows/MainWindow.vala:1008
+#, fuzzy
+msgid ""
+"If enabled, Tuner stops the computer suspending while a station plays, so it "
+"keeps playing with the screen locked. If disabled, the computer may suspend "
+"when idle and playback will stop"
+msgstr ""
+"If enabled, Tuner stops the computer suspending while a station plays, so it "
+"keeps playing with the screen locked. If disabled, the computer may suspend "
+"when idle and playback will stop"
+
+#. Stream info: the options that refine it are indented beneath it
+#: src/windows/MainWindow.vala:1013
+msgid "Show stream info when playing"
+msgstr "재생할 때 스트림 정보 표시"
+
+#: src/windows/MainWindow.vala:1014
+msgid "Cycle through the metadata from the playing stream"
+msgstr "재생 스트림에서 metadata를 통해 사이클"
+
+#: src/windows/MainWindow.vala:1015
+msgid "Faster cycling through stream info"
+msgstr "Faster 순환을 통해 스트림 정보"
+
+#: src/windows/MainWindow.vala:1016
+msgid ""
+"Fast cycle through the metadata from the playing stream if show stream info "
+"is enabled"
+msgstr "스트림 정보가 활성화되면 재생 스트림에서 metadata를 통해 빠른 사이클"
+
+#: src/windows/MainWindow.vala:1019
+msgid "Stream metadata image popup"
+msgstr "Stream 메타데이터 이미지 팝업"
+
+#: src/windows/MainWindow.vala:1020
+msgid "Show a movable popup with images discovered in the stream metadata"
+msgstr "스트림 metadata에서 발견 된 이미지와 이동식 팝업보기"
+
+#: src/windows/MainWindow.vala:1021
+#, fuzzy
+msgid "Keep the image popup behind when it is sent back"
+msgstr "Keep the image popup behind when it is sent back"
+
+#: src/windows/MainWindow.vala:1022
+#, fuzzy
+msgid ""
+"If you send the popup behind other windows (double click it), it stays there "
+"when its image changes or comes back after a station change, instead of "
+"coming to the front"
+msgstr ""
+"If you send the popup behind other windows (double click it), it stays there "
+"when its image changes or comes back after a station change, instead of "
+"coming to the front"
+
+#: src/windows/MainWindow.vala:1025
+msgid "Shrink title dynamically with the text"
+msgstr "텍스트와 역동적으로 수축 제목"
+
+#: src/windows/MainWindow.vala:1026
+msgid "Shrink the title according to the length of the displayed text."
+msgstr "표시된 텍스트의 길이에 따라 제목을 축소합니다."
+
+#. Your data
+#: src/windows/MainWindow.vala:1030
+msgid "Do not participate in Station voting"
+msgstr "역 투표에 참여하지 마십시오"
+
+#: src/windows/MainWindow.vala:1031
+msgid ""
+"If checked, your starred and streamed stations will not be used to calculate "
+"the Station index popularity vote, nor the popular and trending stations"
+msgstr ""
+"확인된 경우, 당신의 별 및 스트림 스테이션은 역 인덱스 인기 투표를 계산하기 위"
+"해 사용되지 않습니다, 또는 인기 및 추세 역"
+
+#: src/windows/MainWindow.vala:1033
+msgid "Play startup jingle"
+msgstr "스타트업 jingle"
+
+#: src/windows/MainWindow.vala:1034
+msgid "If enabled, Tuner plays a short sound when it starts"
+msgstr "활성화되면, Tuner는 시작할 때 짧은 소리를"
+
+#: src/windows/MainWindow.vala:1036
+msgid "Export Starred Stations to Playlist"
+msgstr "Playlist에 Starred 역 수출"
+
+#: src/windows/MainWindow.vala:1037
+msgid "Import Station UUIDs as Starred Stations"
+msgstr "수입 역 UUIDs로 Starred 역"
+
+#: src/windows/MainWindow.vala:1039
+msgid "About"
+msgstr "소개"
+
+#: src/windows/MainWindow.vala:1053
+msgid "Save File"
+msgstr "파일 저장"
+
+#: src/windows/MainWindow.vala:1074
+msgid "Choose a file"
+msgstr "파일 선택"
+
+#. The presentation layer's version is the main one
+#: src/windows/MainWindow.vala:1105
+#, fuzzy
+msgid "Find & listen to Internet radio stations"
+msgstr "Find & listen to Internet radio stations"
+
+#. TRANSLATORS: The two %s are version numbers
+#: src/windows/MainWindow.vala:1107
+#, c-format, fuzzy
+msgid ""
+"Tuner GTK4 v%s\n"
+"Tuner core v%s"
+msgstr ""
+"Tuner GTK4 v%s\n"
+"Tuner core v%s"
+
+#: src/windows/MainWindow.vala:1129
+#, fuzzy
+msgid ""
+"Copyright © 2020-2024 Louis Brauer\n"
+"Copyright © 2024 technosf https://github.com/technosf"
+msgstr ""
+"Copyright © 2020-2024 Louis Brauer\n"
+"Copyright © 2024 technosf https://github.com/technosf"
+
+#: src/windows/MainWindow.vala:1147
+#, fuzzy
+msgid "Tuner on Github"
+msgstr "Tuner on Github"
+
+#: src/windows/MainWindow.vala:1171
+#, fuzzy
+msgid "An error occurred during playback."
+msgstr "An error occurred during playback."
+
+#. TRANSLATORS: Window title: the app name before the name of the playing station
+#: src/windows/MainWindow.vala:1211
+#, fuzzy
+msgid "Tuner: "
+msgstr "Tuner: "
+
+#. TRANSLATORS: First entry of the country drop-down: no country chosen
+#: src/windows/MainWindow.vala:1295
+#, fuzzy
+msgctxt "country drop-down"
+msgid "Country"
+msgstr "Country"
+
+#: src/windows/MainWindow.vala:1350 src/windows/MainWindow.vala:1882
+msgid "Stations to Discover"
+msgstr "오시는 길"
+
+#. TRANSLATORS: Heading; %d is the number of starred stations
+#: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1540
+#, fuzzy
+msgid "No starred stations yet"
+msgstr "No starred stations yet"
+
+#. TRANSLATORS: Heading; %d is the number of starred stations
+#: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1546
+#, c-format, fuzzy
+msgid "Starred by You:  %d"
+msgstr "Starred by You:  %d"
+
+#: src/windows/MainWindow.vala:1462 src/windows/MainWindow.vala:1464
+msgid "Trending Stations in the last 24 hours"
+msgstr "지난 24 시간 동안의 동향"
+
+#: src/windows/MainWindow.vala:1469 src/windows/MainWindow.vala:1471
+#, fuzzy
+msgid "Most listened to Stations"
+msgstr "Most listened to Stations"
+
+#. TRANSLATORS: Heading; %s is the text that was searched for
+#: src/windows/MainWindow.vala:1481 src/windows/MainWindow.vala:1883
+msgid "Search Results"
+msgstr "결과 찾기"
+
+#: src/windows/MainWindow.vala:1481
+#, c-format, fuzzy
+msgid "Search Results: '%s'"
+msgstr "Search Results: '%s'"
+
+#: src/windows/MainWindow.vala:1503
+#, fuzzy
+msgid "No search result yet..."
+msgstr "No search result yet..."
+
+#. TRANSLATORS: Heading; the first %d is how many starred stations match the filter, the second how many are starred
+#: src/windows/MainWindow.vala:1543
+#, c-format, fuzzy
+msgid "Starred by You:  %d of %d"
+msgstr "Starred by You:  %d of %d"
+
+#. TRANSLATORS: Tooltip of a tag; %u is the number of stations with that tag
+#: src/windows/MainWindow.vala:1574
+#, c-format, fuzzy
+msgid "%u station"
+msgid_plural "%u stations"
+msgstr[0] "%u station"
+
+#: src/windows/MainWindow.vala:1614
+#, fuzzy
+msgid "Copied to clipboard"
+msgstr "Copied to clipboard"
+
+#: src/windows/MainWindow.vala:1693
+#, fuzzy
+msgid "No saved searches yet..."
+msgstr "No saved searches yet..."
+
+#. TRANSLATORS: Follows a heading, as in "Search Results:  No Stations"
+#: src/windows/MainWindow.vala:1929
+#, fuzzy
+msgid "No Stations"
+msgstr "No Stations"
+
+#. TRANSLATORS: Follows a heading, as in "Search Results:  the directory did not answer"
+#: src/windows/MainWindow.vala:1936
+#, fuzzy
+msgid "the directory did not answer"
+msgstr "the directory did not answer"
+
+#. TRANSLATORS: %d is the longest note allowed
+#: src/windows/NoteWindow.vala:39
+#, c-format, fuzzy
+msgid "Up to %d characters. Empty removes the note."
+msgstr "Up to %d characters. Empty removes the note."
+
+#. TRANSLATORS: Buttons of the confirmation dialog
+#: src/windows/NoteWindow.vala:43 src/widgets/HistoryButton.vala:265
+#, fuzzy
+msgctxt "button"
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/windows/NoteWindow.vala:46
+#, fuzzy
+msgctxt "button"
+msgid "Save"
+msgstr "Save"
+
+#: src/windows/PreferencesWindow.vala:36
+#, fuzzy
+msgid "Play the last station when Tuner starts"
+msgstr "Play the last station when Tuner starts"
+
+#: src/windows/PreferencesWindow.vala:37
+#, fuzzy
+msgid "Start on the starred stations"
+msgstr "Start on the starred stations"
+
+#: src/windows/PreferencesWindow.vala:38
+#, fuzzy
+msgid "Keep the computer from suspending while playing"
+msgstr "Keep the computer from suspending while playing"
+
+#: src/windows/PreferencesWindow.vala:39
+#, fuzzy
+msgid "Restart playback when the network returns"
+msgstr "Restart playback when the network returns"
+
+#: src/windows/PreferencesWindow.vala:40
+#, fuzzy
+msgid "Do not send listens and votes to the directory"
+msgstr "Do not send listens and votes to the directory"
+
+#: src/windows/PreferencesWindow.vala:41
+#, fuzzy
+msgid "Keep hearted tracks for All Time"
+msgstr "Keep hearted tracks for All Time"
+
+#: src/windows/PreferencesWindow.vala:67
+#, fuzzy
+msgid "These settings are shared with the GTK3 app."
+msgstr "These settings are shared with the GTK3 app."
+
+#: src/windows/PreferencesWindow.vala:72
+#, fuzzy
+msgctxt "button"
+msgid "Close"
+msgstr "Close"
+
+#: src/windows/ShareStreamWindow.vala:50 src/widgets/StationRow.vala:359
+#, fuzzy
+msgid "Share stream URI"
+msgstr "Share stream URI"
+
+#: src/windows/ShareStreamWindow.vala:77
+#, fuzzy
+msgid "Click to copy the QR code image to the clipboard"
+msgstr "Click to copy the QR code image to the clipboard"
+
+#: src/windows/ShareStreamWindow.vala:95
+#, fuzzy
+msgid "The stream URI is too long for a QR code"
+msgstr "The stream URI is too long for a QR code"
+
+#: src/windows/ShareStreamWindow.vala:112
+#, fuzzy
+msgid "Click to copy the stream URI to the clipboard"
+msgstr "Click to copy the stream URI to the clipboard"
+
+#: src/windows/ShareStreamWindow.vala:373
+#, fuzzy
+msgid "QR code copied to clipboard"
+msgstr "QR code copied to clipboard"
+
+#: src/windows/ShareStreamWindow.vala:380
+#, fuzzy
+msgid "Stream URI copied to clipboard"
+msgstr "Stream URI copied to clipboard"
+
+#: src/widgets/AnimatedIcons.vala:615
+msgid "Data Provider"
+msgstr "데이터 공급자"
+
+#: src/widgets/HistoryButton.vala:62
+msgid "History"
+msgstr "기록"
+
+#. TRANSLATORS: History summary tile: the number of tracks played this session
+#: src/widgets/HistoryButton.vala:127
+#, fuzzy
+msgid "Tracks"
+msgstr "Tracks"
+
+#. TRANSLATORS: History summary tile: the number of stations played this session
+#: src/widgets/HistoryButton.vala:129
+#, fuzzy
+msgctxt "history summary"
+msgid "Stations"
+msgstr "Stations"
+
+#. TRANSLATORS: History summary tile: the number of tracks marked with a heart this session
+#: src/widgets/HistoryButton.vala:131
+#, fuzzy
+msgid "Hearted"
+msgstr "Hearted"
+
+#. The same kind of tile as the other three, so it is the same size; a click switches the list
+#. TRANSLATORS: History summary tile that shows the hearted tracks kept for all time
+#: src/widgets/HistoryButton.vala:134
+#, fuzzy
+msgid "All Time ♥"
+msgstr "All Time ♥"
+
+#: src/widgets/HistoryButton.vala:135
+#, fuzzy
+msgid "Hearted tracks saved for All Time"
+msgstr "Hearted tracks saved for All Time"
+
+#: src/widgets/HistoryButton.vala:151 src/widgets/HistoryButton.vala:293
+#, fuzzy
+msgid "Copy history to clipboard"
+msgstr "Copy history to clipboard"
+
+#: src/widgets/HistoryButton.vala:159 src/widgets/HistoryButton.vala:294
+#, fuzzy
+msgid "Clear history"
+msgstr "Clear history"
+
+#: src/widgets/HistoryButton.vala:169 src/widgets/HistoryButton.vala:295
+#, fuzzy
+msgid "Total play time"
+msgstr "Total play time"
+
+#. The two lists; only the visible one sizes the popover
+#: src/widgets/HistoryButton.vala:180
+#, fuzzy
+msgid ""
+"No tracks yet this session. Click All Time ♥ above to see your hearted "
+"tracks."
+msgstr ""
+"No tracks yet this session. Click All Time ♥ above to see your hearted "
+"tracks."
+
+#. The All Time list is permanent, so confirm before wiping it
+#: src/widgets/HistoryButton.vala:262
+#, fuzzy
+msgid "Clear the All Time list?"
+msgstr "Clear the All Time list?"
+
+#: src/widgets/HistoryButton.vala:263
+#, fuzzy
+msgid "This permanently removes all hearted tracks saved for All Time."
+msgstr "This permanently removes all hearted tracks saved for All Time."
+
+#: src/widgets/HistoryButton.vala:265
+#, fuzzy
+msgctxt "button"
+msgid "Clear"
+msgstr "Clear"
+
+#: src/widgets/HistoryButton.vala:293
+#, fuzzy
+msgid "Copy All Time list to clipboard"
+msgstr "Copy All Time list to clipboard"
+
+#: src/widgets/HistoryButton.vala:294
+#, fuzzy
+msgid "Clear All Time list"
+msgstr "Clear All Time list"
+
+#: src/widgets/HistoryButton.vala:295
+#, fuzzy
+msgid "Total All Time play time"
+msgstr "Total All Time play time"
+
+#: src/widgets/HistoryButton.vala:458
+#, fuzzy
+msgid "Remove from All Time"
+msgstr "Remove from All Time"
+
+#: src/widgets/HistoryButton.vala:572
+#, fuzzy
+msgid "Search for track on MusicBrainz"
+msgstr "Search for track on MusicBrainz"
+
+#. TRANSLATORS: Followed by the reason the station could not be played
+#: src/widgets/StationRow.vala:307
+#, fuzzy
+msgid "Could not play: "
+msgstr "Could not play: "
+
+#: src/widgets/StationRow.vala:307
+#, fuzzy
+msgid "Could not play"
+msgstr "Could not play"
+
+#: src/widgets/StationRow.vala:342
+msgid "Station info updated Online - View changes"
+msgstr "역 정보 업데이트 Online - 변경 사항 보기"
+
+#: src/widgets/StationRow.vala:346
+msgid "Update Station from Online"
+msgstr "Online의 업데이트 역"
+
+#: src/widgets/StationRow.vala:352
+msgid "Visit Website"
+msgstr "웹사이트 방문"
+
+#: src/widgets/StationRow.vala:367
+#, fuzzy
+msgid "Edit Note"
+msgstr "Edit Note"
+
+#: src/widgets/StationRow.vala:367
+#, fuzzy
+msgid "Add Note"
+msgstr "Add Note"
+
+#: src/widgets/StationRow.vala:371
+#, fuzzy
+msgid "☆ Unstar this station"
+msgstr "☆ Unstar this station"
+
+#: src/widgets/StationRow.vala:371
+#, fuzzy
+msgid "★ Star this station"
+msgstr "★ Star this station"
+
+#. TRANSLATORS: Button that removes a saved search from the list
+#: src/widgets/StationRow.vala:500
+#, fuzzy
+msgctxt "saved search"
+msgid "Remove"
+msgstr "Remove"
+
+#: subprojects/tuner-core/src/Models/History.vala:127
+#, fuzzy
+msgid "Unknown Track"
+msgstr "Unknown Track"
 
 #. listen
 #. Count once per day
@@ -36,760 +761,296 @@ msgstr "자동 재생하려고하는 동안 오류, aborting .."
 #. ----------------------------------------------------------
 #. Indicates if the station is in the provider index
 #. Indicates if the station is up-to-date with the provider index
-#: src/Models/Station.vala:188
+#: subprojects/tuner-core/src/Models/Station.vala:188
 msgid "Station no longer in the index"
 msgstr "역 더 이상 인덱스에서"
 
-#: src/Models/Station.vala:456
+#. TRANSLATORS: Station popularity. The three %d are the number of votes, the number of clicks and the click trend. Keep the tabs
+#: subprojects/tuner-core/src/Models/Station.vala:420
+#, c-format, fuzzy
+msgid "Votes: %d\t Clicks: %d\t Trend: %d"
+msgstr "Votes: %d\t Clicks: %d\t Trend: %d"
+
+#. TRANSLATORS: Station summary. %s is the date the station was last played (or a dash), %d the number of days it was played. Keep the tab
+#: subprojects/tuner-core/src/Models/Station.vala:464
 #, c-format
 msgid "Last Played: %s\tPlays: %d"
 msgstr "마지막 연주: %s 놀이: %d"
 
-#: src/Models/Station.vala:490
+#: subprojects/tuner-core/src/Models/Station.vala:498
 msgid "Changes"
 msgstr "변경"
 
-#: src/Models/Station.vala:491
+#: subprojects/tuner-core/src/Models/Station.vala:499
 msgid "Stream Url"
 msgstr "스트림 Url"
 
-#: src/Models/Station.vala:492
+#: subprojects/tuner-core/src/Models/Station.vala:500
 msgid "Stream Resolved Url"
 msgstr "스트림 Resolved 뚱 베어"
 
-#: src/Models/Station.vala:493
+#: subprojects/tuner-core/src/Models/Station.vala:501
 msgid "Favicon address"
 msgstr "Favicon 주소"
 
-#: src/Models/Station.vala:494
+#: subprojects/tuner-core/src/Models/Station.vala:502
 msgid "Homepage address"
 msgstr "홈페이지"
 
-#: src/Models/Station.vala:495
+#: subprojects/tuner-core/src/Models/Station.vala:503
 msgid "Station tags"
 msgstr "역 태그"
 
-#: src/Models/Station.vala:496 src/Models/StreamMetadata.vala:36
+#: subprojects/tuner-core/src/Models/Station.vala:504
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:36
 msgid "Bitrate"
 msgstr "비트 전송률"
 
-#: src/Models/Station.vala:497
+#: subprojects/tuner-core/src/Models/Station.vala:505
 msgid "Codec"
 msgstr "코덱"
 
 #. Ordered array of tags and descriptions
-#: src/Models/StreamMetadata.vala:27
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:27
 msgid "Title"
 msgstr "제목"
 
-#: src/Models/StreamMetadata.vala:28
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:28
 msgid "Artist"
 msgstr "작가"
 
-#: src/Models/StreamMetadata.vala:29
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:29
 msgid "Album"
 msgstr "앨범"
 
-#: src/Models/StreamMetadata.vala:30
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:30
 msgid "Image"
 msgstr "Image"
 
-#: src/Models/StreamMetadata.vala:31
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:31
 msgid "Genre"
 msgstr "장르"
 
-#: src/Models/StreamMetadata.vala:32
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:32
 msgid "Homepage"
 msgstr "홈페이지"
 
-#: src/Models/StreamMetadata.vala:33
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:33
 msgid "Organization"
 msgstr "조직"
 
-#: src/Models/StreamMetadata.vala:34
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:34
 msgid "Location"
 msgstr "위치"
 
-#: src/Models/StreamMetadata.vala:35
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:35
 msgid "Extended Comment"
 msgstr "확장된 코멘트"
 
-#: src/Models/StreamMetadata.vala:37
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:37
 msgid "Audio Codec"
 msgstr "오디오 Codec"
 
-#: src/Models/StreamMetadata.vala:38
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:38
 msgid "Video Codec"
 msgstr "동영상 Codec"
 
-#: src/Models/StreamMetadata.vala:39
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:39
 msgid "Channel Mode"
 msgstr "채널 모드"
 
-#: src/Models/StreamMetadata.vala:40
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:40
 msgid "Track Number"
 msgstr "트랙 번호"
 
-#: src/Models/StreamMetadata.vala:41
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:41
 msgid "Track Count"
 msgstr "트랙 카운트"
 
-#: src/Models/StreamMetadata.vala:42
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:42
 msgid "Nominal Bitrate"
 msgstr "명목상 비트레이트"
 
-#: src/Models/StreamMetadata.vala:43
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:43
 msgid "Minimum Bitrate"
 msgstr "최소 비트레이트"
 
-#: src/Models/StreamMetadata.vala:44
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:44
 msgid "Maximum Bitrate"
 msgstr "최대 비트레이트"
 
-#: src/Models/StreamMetadata.vala:45
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:45
 msgid "Has CRC"
 msgstr "CRC는"
 
-#: src/Models/StreamMetadata.vala:46
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:46
 msgid "Container Format"
 msgstr "컨테이너 형식"
 
-#: src/Models/StreamMetadata.vala:47
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:47
 msgid "Track Id"
 msgstr "트랙 Id"
 
-#: src/Models/StreamMetadata.vala:48
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:48
 msgid "Application Name"
 msgstr "신청 이름"
 
-#: src/Models/StreamMetadata.vala:49
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:49
 msgid "Encoder"
 msgstr "지원하다"
 
-#: src/Models/StreamMetadata.vala:50
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:50
 msgid "Encoder Version"
 msgstr "인코더 버전"
 
-#: src/Models/StreamMetadata.vala:51
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:51
 msgid "Encoded by"
 msgstr "녹음"
 
-#: src/Models/StreamMetadata.vala:52
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:52
 msgid "Private Data"
 msgstr "개인 데이터"
 
-#: src/Models/StreamMetadata.vala:53
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:53
 msgid "ID3 Private"
 msgstr "ID3 개인"
 
-#: src/Models/StreamMetadata.vala:54
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:54
 msgid "GStreamer Sample"
 msgstr "GStreamer 샘플"
 
-#: src/Models/StreamMetadata.vala:55
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:55
 msgid "GStreamer Date Time"
 msgstr "GStreamer 날짜 시간"
 
-#: src/Models/StreamMetadata.vala:56
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:56
 msgid "Date Time"
 msgstr "일정 시간"
 
-#: src/Models/StreamMetadata.vala:57
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:57
 #, fuzzy
 msgid "Copyright"
 msgstr "Copyright"
 
-#: src/Models/StreamMetadata.vala:58
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:58
 #, fuzzy
 msgid "Publisher"
 msgstr "Publisher"
 
-#: src/Models/StreamMetadata.vala:59
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:59
 #, fuzzy
 msgid "Comment"
 msgstr "Comment"
 
-#: src/Models/StreamMetadata.vala:60
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:60
 #, fuzzy
 msgid "Language Code"
 msgstr "Language Code"
 
-#.
-#. Create and configure play button
-#.
-#. Toggles player state
-#.
-#. RHS Controls
-#.
-#. Search button
-#: src/Services/ScreenshotMode.vala:227 src/Widgets/HeaderBar.vala:181
-msgid "Search for Stations"
-msgstr "역 찾기"
+#~ msgid "Error while trying to autoplay, aborting…"
+#~ msgstr "자동 재생하려고하는 동안 오류, aborting .."
 
-#: src/Services/ScreenshotMode.vala:263 src/Widgets/HeaderBar.vala:194
-msgid "History"
-msgstr "기록"
+#~ msgid "Search for Stations"
+#~ msgstr "역 찾기"
 
-#: src/Services/ScreenshotMode.vala:271 src/Widgets/HeaderBar.vala:189
-msgid "Preferences"
-msgstr "환경설정"
-
-#.
-#. Display Assets
-#.
-#: src/Widgets/Display.vala:118
-msgid "Selections"
-msgstr "선택하기"
-
-#: src/Widgets/Display.vala:119
-msgid "Library"
-msgstr "라이브러리"
-
-#: src/Widgets/Display.vala:120
-msgid "Saved Searches"
-msgstr "저장된 검색어"
-
-#: src/Widgets/Display.vala:121
-msgid "Explore"
-msgstr "찾아보기"
-
-#: src/Widgets/Display.vala:122
-msgid "Genres"
-msgstr "장르"
-
-#: src/Widgets/Display.vala:123
-msgid "Subgenres"
-msgstr "관련 기사"
-
-#: src/Widgets/Display.vala:124
-msgid "Eras"
-msgstr "에라스"
-
-#: src/Widgets/Display.vala:125
-msgid "Talk, News, Sport"
-msgstr "토크, 뉴스, 스포츠"
-
-#: src/Widgets/Display.vala:497
-msgid "Discover"
-msgstr "탐색"
-
-#: src/Widgets/Display.vala:498
-msgid "Stations to Discover"
-msgstr "오시는 길"
-
-#: src/Widgets/Display.vala:502
-msgid "Discover more stations"
-msgstr "더 많은 역 찾기"
-
-#: src/Widgets/Display.vala:526
-msgid "Trending"
-msgstr "유행"
-
-#: src/Widgets/Display.vala:527
-msgid "Trending Stations in the last 24 hours"
-msgstr "지난 24 시간 동안의 동향"
-
-#: src/Widgets/Display.vala:545
-msgid "Popular"
-msgstr "인기"
-
-#: src/Widgets/Display.vala:546
-#, fuzzy
-msgid "Most listened to Stations"
-msgstr "Most listened to Stations"
-
-#: src/Widgets/Display.vala:584 src/Widgets/Display.vala:585
-msgid "Starred by You"
-msgstr "에 의해 별"
-
-#: src/Widgets/Display.vala:623
-msgid "Latest Search"
-msgstr "최근 검색"
-
-#: src/Widgets/Display.vala:624
-msgid "Search Results"
-msgstr "결과 찾기"
-
-#: src/Widgets/Display.vala:626
-msgid "Save this search"
-msgstr "이 검색"
-
-#: src/Widgets/Display.vala:761
-msgid "Jukebox"
-msgstr "주크박스"
-
-#: src/Widgets/Display.vala:763
 #, c-format
-msgid "Double click to shuffle through %1$u stations"
-msgstr "%1$u 역을 통해 두 번 클릭"
+#~ msgid "Double click to shuffle through %1$u stations"
+#~ msgstr "%1$u 역을 통해 두 번 클릭"
 
-#: src/Widgets/Display.vala:764
-msgid "one, every ten minutes, for %2$u days"
-msgstr "1, 매 10 분, %2$u 일"
+#~ msgid "one, every ten minutes, for %2$u days"
+#~ msgstr "1, 매 10 분, %2$u 일"
 
-#: src/Widgets/Display.vala:821
-msgid "Saved Search"
-msgstr "비밀번호"
+#~ msgid "Saved Search"
+#~ msgstr "비밀번호"
 
-#: src/Widgets/Display.vala:824
-msgid "Remove this saved search"
-msgstr "이 저장된 검색 제거"
+#~ msgid "Remove this saved search"
+#~ msgstr "이 저장된 검색 제거"
 
-#: src/Widgets/HeaderBar.vala:159 src/Widgets/StationContextMenu.vala:192
-msgid "Star this station"
-msgstr "이 역"
+#~ msgid "Stations"
+#~ msgstr "오시는 길"
 
-#: src/Widgets/HeaderBar.vala:198
-msgid "Heart current track in history"
-msgstr "역사의 심장 현재 트랙"
-
-#: src/Widgets/HistoryButton.vala:161
 #, fuzzy
-msgid "Tracks"
-msgstr "Tracks"
+#~ msgid "Cancel"
+#~ msgstr "Cancel"
 
-#: src/Widgets/HistoryButton.vala:162 src/Widgets/base/AnimatedIcons.vala:517
-msgid "Stations"
-msgstr "오시는 길"
-
-#: src/Widgets/HistoryButton.vala:163
 #, fuzzy
-msgid "Hearted"
-msgstr "Hearted"
+#~ msgid "Clear"
+#~ msgstr "Clear"
 
-#: src/Widgets/HistoryButton.vala:168
+#~ msgid "Stream Metadata"
+#~ msgstr "Stream 메타데이터"
+
+#~ msgid "System"
+#~ msgstr "시스템"
+
+#~ msgid "_Cancel"
+#~ msgstr "_취소"
+
+#~ msgid "_Save"
+#~ msgstr "저장(_S)"
+
+#~ msgid "Error"
+#~ msgstr "오류"
+
+#~ msgid "_Open"
+#~ msgstr "_열기"
+
+#~ msgid "Error reading file"
+#~ msgstr "오류 읽기 파일"
+
+#~ msgid "Unable to open website"
+#~ msgstr "웹 사이트 열기"
+
+#~ msgid "Unstar this station"
+#~ msgstr "이 역을 Unstar"
+
 #, fuzzy
-msgid "Hearted tracks saved for All Time"
-msgstr "Hearted tracks saved for All Time"
+#~ msgid "Station Note"
+#~ msgstr "Station Note"
 
-#: src/Widgets/HistoryButton.vala:169
 #, fuzzy
-msgid "All Time ♥"
-msgstr "All Time ♥"
+#~ msgid "Save"
+#~ msgstr "Save"
 
-#: src/Widgets/HistoryButton.vala:180 src/Widgets/HistoryButton.vala:339
 #, fuzzy
-msgid "Copy history to clipboard"
-msgstr "Copy history to clipboard"
+#~ msgid "Remove Note"
+#~ msgstr "Remove Note"
 
-#: src/Widgets/HistoryButton.vala:187 src/Widgets/HistoryButton.vala:340
-#, fuzzy
-msgid "Clear history"
-msgstr "Clear history"
+#~ msgid "Playing in background"
+#~ msgstr "백그라운드에서 재생 중"
 
-#: src/Widgets/HistoryButton.vala:202 src/Widgets/HistoryButton.vala:341
-#, fuzzy
-msgid "Total play time"
-msgstr "Total play time"
+#~ msgid ""
+#~ "Click here to resume window. To quit Tuner, pause playback and close the "
+#~ "window."
+#~ msgstr "자주 묻는 질문 튜너를 종료하려면, 일시 재생 및 창을 닫습니다."
 
-#: src/Widgets/HistoryButton.vala:310
-#, fuzzy
-msgid "Clear the All Time list?"
-msgstr "Clear the All Time list?"
+#~ msgid "Stop Playback requested"
+#~ msgstr "중지 Playback 요청"
 
-#: src/Widgets/HistoryButton.vala:311
-#, fuzzy
-msgid "This permanently removes all hearted tracks saved for All Time."
-msgstr "This permanently removes all hearted tracks saved for All Time."
+#~ msgid "Save hearted tracks to a file?"
+#~ msgstr "파일에 하트 트랙을 저장?"
 
-#: src/Widgets/HistoryButton.vala:312 src/Widgets/StationNoteWindow.vala:82
-#, fuzzy
-msgid "Cancel"
-msgstr "Cancel"
+#~ msgid "_Don't Save"
+#~ msgstr "_Don't 저장"
 
-#: src/Widgets/HistoryButton.vala:313
-#, fuzzy
-msgid "Clear"
-msgstr "Clear"
+#~ msgid "Tags"
+#~ msgstr "태그"
 
-#: src/Widgets/HistoryButton.vala:339
-#, fuzzy
-msgid "Copy All Time list to clipboard"
-msgstr "Copy All Time list to clipboard"
+#~ msgid "Nothing here"
+#~ msgstr "더 알아보기"
 
-#: src/Widgets/HistoryButton.vala:340
-#, fuzzy
-msgid "Clear All Time list"
-msgstr "Clear All Time list"
+#~ msgid ""
+#~ "Something went wrong loading radio stations data from station provider. "
+#~ "Please try again later."
+#~ msgstr ""
+#~ "역 공급자에서 잘못된 선적 라디오 방송국 자료가 갔다. 나중에 다시 시도하십"
+#~ "시오."
 
-#: src/Widgets/HistoryButton.vala:341
-#, fuzzy
-msgid "Total All Time play time"
-msgstr "Total All Time play time"
+#~ msgid "No stations found"
+#~ msgstr "발견된 방송국이 없습니다"
 
-#: src/Widgets/HistoryButton.vala:627
-#, fuzzy
-msgid "Search for track on MusicBrainz"
-msgstr "Search for track on MusicBrainz"
-
-#: src/Widgets/HistoryButton.vala:638
-#, fuzzy
-msgid "Remove from All Time"
-msgstr "Remove from All Time"
-
-#: src/Widgets/HistoryButton.vala:806
-#, fuzzy
-msgid "Unknown Track"
-msgstr "Unknown Track"
-
-#: src/Widgets/PlayingStationInfo.vala:34
-msgid "Stream Metadata"
-msgstr "Stream 메타데이터"
-
-#: src/Widgets/PlayingStationInfo.vala:487
-#, fuzzy
-msgid "Copied to clipboard"
-msgstr "Copied to clipboard"
-
-#: src/Widgets/PreferencesPopover.vala:28
-msgid "About"
-msgstr "소개"
-
-#. Voting
-#: src/Widgets/PreferencesPopover.vala:34
-msgid "Do not participate in Station voting"
-msgstr "역 투표에 참여하지 마십시오"
-
-#: src/Widgets/PreferencesPopover.vala:36
-msgid ""
-"If checked, your starred and streamed stations will not be used to calculate "
-"the Station index popularity vote, nor the popular and trending stations"
-msgstr ""
-"확인된 경우, 당신의 별 및 스트림 스테이션은 역 인덱스 인기 투표를 계산하기 위"
-"해 사용되지 않습니다, 또는 인기 및 추세 역"
-
-#. Theme
-#: src/Widgets/PreferencesPopover.vala:42
-msgid "System"
-msgstr "시스템"
-
-#: src/Widgets/PreferencesPopover.vala:43
-msgid "Light mode"
-msgstr "밝게"
-
-#: src/Widgets/PreferencesPopover.vala:44
-msgid "Dark mode"
-msgstr "어둡게"
-
-#: src/Widgets/PreferencesPopover.vala:51
-msgid "Theme"
-msgstr "테마"
-
-#. Autoplay
-#: src/Widgets/PreferencesPopover.vala:56
-msgid "Auto-play last station on startup"
-msgstr "Auto-play 스타트 역"
-
-#: src/Widgets/PreferencesPopover.vala:58
-msgid ""
-"If enabled, when Tuner starts it will automatically start to play the last "
-"played station"
-msgstr "활성화되면 Tuner가 마지막 재생 스테이션을 재생하기 시작합니다"
-
-#. Restart Playing after network interruption
-#: src/Widgets/PreferencesPopover.vala:64
-msgid "Restart playing after a network outage"
-msgstr "네트워크 정전 후 재생"
-
-#: src/Widgets/PreferencesPopover.vala:66
-msgid ""
-"If enabled, Tuner will restart playing the current station if it was stopped "
-"by a network outage"
-msgstr ""
-"활성화된 경우, Tuner는 네트워크 아웃리지에 의해 중지된 경우 현재 스테이션을 "
-"다시 시작합니다"
-
-#. Keep playing when the window is closed
-#: src/Widgets/PreferencesPopover.vala:72
-#, fuzzy
-msgid "Keep playing when the window is closed"
-msgstr "Keep playing when the window is closed"
-
-#: src/Widgets/PreferencesPopover.vala:74
-#, fuzzy
-msgid ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
-msgstr ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
-
-#. Keep the computer awake while playing
-#: src/Widgets/PreferencesPopover.vala:80
-#, fuzzy
-msgid "Keep the computer awake while playing"
-msgstr "Keep the computer awake while playing"
-
-#: src/Widgets/PreferencesPopover.vala:82
-#, fuzzy
-msgid ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
-msgstr ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
-
-#. Keep every hearted track for All Time
-#: src/Widgets/PreferencesPopover.vala:88
-#, fuzzy
-msgid "Save all Hearted tracks for All Time"
-msgstr "Save all Hearted tracks for All Time"
-
-#: src/Widgets/PreferencesPopover.vala:90
-#, fuzzy
-msgid ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
-msgstr ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
-
-#. Start on Starred
-#: src/Widgets/PreferencesPopover.vala:96
-msgid "Open to Starred Stations"
-msgstr "Starred 역에 열기"
-
-#: src/Widgets/PreferencesPopover.vala:98
-msgid "If enabled, when Tuner starts it will open to the starred stations view"
-msgstr "활성화되면, Tuner가 Starred 역보기에 열릴 때"
-
-#. Startup sound
-#: src/Widgets/PreferencesPopover.vala:104
-msgid "Play startup jingle"
-msgstr "스타트업 jingle"
-
-#: src/Widgets/PreferencesPopover.vala:106
-msgid "If enabled, Tuner plays a short sound when it starts"
-msgstr "활성화되면, Tuner는 시작할 때 짧은 소리를"
-
-#. Play Display
-#: src/Widgets/PreferencesPopover.vala:112
-msgid "Show stream info when playing"
-msgstr "재생할 때 스트림 정보 표시"
-
-#: src/Widgets/PreferencesPopover.vala:114
-msgid "Cycle through the metadata from the playing stream"
-msgstr "재생 스트림에서 metadata를 통해 사이클"
-
-#: src/Widgets/PreferencesPopover.vala:118
-msgid "Faster cycling through stream info"
-msgstr "Faster 순환을 통해 스트림 정보"
-
-#: src/Widgets/PreferencesPopover.vala:120
-msgid ""
-"Fast cycle through the metadata from the playing stream if show stream info "
-"is enabled"
-msgstr "스트림 정보가 활성화되면 재생 스트림에서 metadata를 통해 빠른 사이클"
-
-#: src/Widgets/PreferencesPopover.vala:124
-msgid "Stream metadata image popup"
-msgstr "Stream 메타데이터 이미지 팝업"
-
-#: src/Widgets/PreferencesPopover.vala:126
-msgid "Show a movable popup with images discovered in the stream metadata"
-msgstr "스트림 metadata에서 발견 된 이미지와 이동식 팝업보기"
-
-#: src/Widgets/PreferencesPopover.vala:130
-msgid "Shrink title dynamically with the text"
-msgstr "텍스트와 역동적으로 수축 제목"
-
-#: src/Widgets/PreferencesPopover.vala:132
-msgid "Shrink the title according to the length of the displayed text."
-msgstr "표시된 텍스트의 길이에 따라 제목을 축소합니다."
-
-#: src/Widgets/PreferencesPopover.vala:150
-msgid "Language"
-msgstr "언어"
-
-#: src/Widgets/PreferencesPopover.vala:151
-msgid "Language changes restart Tuner"
-msgstr "언어 변경 다시 시작 Tuner"
-
-#. end language selection
-#. Export starred
-#: src/Widgets/PreferencesPopover.vala:159
-msgid "Export Starred Stations to Playlist"
-msgstr "Playlist에 Starred 역 수출"
-
-#. Import starred
-#: src/Widgets/PreferencesPopover.vala:169
-msgid "Import Station UUIDs as Starred Stations"
-msgstr "수입 역 UUIDs로 Starred 역"
-
-#. Create the file chooser dialog for saving the exported playlist
-#: src/Widgets/PreferencesPopover.vala:275 src/Widgets/Window.vala:656
-msgid "Save File"
-msgstr "파일 저장"
-
-#: src/Widgets/PreferencesPopover.vala:278
-#: src/Widgets/PreferencesPopover.vala:316 src/Widgets/Window.vala:659
-msgid "_Cancel"
-msgstr "_취소"
-
-#: src/Widgets/PreferencesPopover.vala:279 src/Widgets/Window.vala:648
-#: src/Widgets/Window.vala:660
-msgid "_Save"
-msgstr "저장(_S)"
-
-#. warning("Error: $(e.message)");
-#: src/Widgets/PreferencesPopover.vala:300
-msgid "Error"
-msgstr "오류"
-
-#: src/Widgets/PreferencesPopover.vala:313
-msgid "Choose a file"
-msgstr "파일 선택"
-
-#: src/Widgets/PreferencesPopover.vala:317
-msgid "_Open"
-msgstr "_열기"
-
-#. warning("Error reading file: $(e.message)");
-#: src/Widgets/PreferencesPopover.vala:340
-msgid "Error reading file"
-msgstr "오류 읽기 파일"
-
-#: src/Widgets/ShareStreamWindow.vala:62 src/Widgets/StationContextMenu.vala:97
-#, fuzzy
-msgid "Share stream URI"
-msgstr "Share stream URI"
-
-#: src/Widgets/ShareStreamWindow.vala:91
-#, fuzzy
-msgid "Click to copy the QR code image to the clipboard"
-msgstr "Click to copy the QR code image to the clipboard"
-
-#: src/Widgets/ShareStreamWindow.vala:110
-#, fuzzy
-msgid "The stream URI is too long for a QR code"
-msgstr "The stream URI is too long for a QR code"
-
-#: src/Widgets/ShareStreamWindow.vala:125
-#, fuzzy
-msgid "Click to copy the stream URI to the clipboard"
-msgstr "Click to copy the stream URI to the clipboard"
-
-#: src/Widgets/ShareStreamWindow.vala:423
-#, fuzzy
-msgid "QR code copied to clipboard"
-msgstr "QR code copied to clipboard"
-
-#: src/Widgets/ShareStreamWindow.vala:433
-#, fuzzy
-msgid "Stream URI copied to clipboard"
-msgstr "Stream URI copied to clipboard"
-
-#. ----------------------------------------------
-#: src/Widgets/StationContextMenu.vala:81
-msgid "Station info updated Online - View changes"
-msgstr "역 정보 업데이트 Online - 변경 사항 보기"
-
-#: src/Widgets/StationContextMenu.vala:82
-msgid "Update Station from Online"
-msgstr "Online의 업데이트 역"
-
-#: src/Widgets/StationContextMenu.vala:90
-msgid "Visit Website"
-msgstr "웹사이트 방문"
-
-#. Note: the user's own text on a starred station
-#: src/Widgets/StationContextMenu.vala:104
-#: src/Widgets/StationContextMenu.vala:169
-#, fuzzy
-msgid "Add Note"
-msgstr "Add Note"
-
-#. warning (@"Unable to open website: $(e.message)");
-#: src/Widgets/StationContextMenu.vala:146
-msgid "Unable to open website"
-msgstr "웹 사이트 열기"
-
-#: src/Widgets/StationContextMenu.vala:169
-#, fuzzy
-msgid "Edit Note"
-msgstr "Edit Note"
-
-#. item.label = _station.starred ? Application.UNSTAR_CHAR + _("Unstar this station") : Application.STAR_CHAR + _("Star this station");
-#: src/Widgets/StationContextMenu.vala:191
-msgid "Unstar this station"
-msgstr "이 역을 Unstar"
-
-#: src/Widgets/StationNoteWindow.vala:43
-#, fuzzy
-msgid "Station Note"
-msgstr "Station Note"
-
-#: src/Widgets/StationNoteWindow.vala:85
-#, fuzzy
-msgid "Save"
-msgstr "Save"
-
-#: src/Widgets/StationNoteWindow.vala:96
-#, fuzzy
-msgid "Remove Note"
-msgstr "Remove Note"
-
-#. Search
-#: src/Widgets/TitleBox.vala:69
-msgid "Station Search"
-msgstr "역 검색"
-
-#. Private
-#: src/Widgets/Window.vala:77
-msgid "Playing in background"
-msgstr "백그라운드에서 재생 중"
-
-#: src/Widgets/Window.vala:78
-msgid ""
-"Click here to resume window. To quit Tuner, pause playback and close the "
-"window."
-msgstr "자주 묻는 질문 튜너를 종료하려면, 일시 재생 및 창을 닫습니다."
-
-#: src/Widgets/Window.vala:375
-msgid "Stop Playback requested"
-msgstr "중지 Playback 요청"
-
-#: src/Widgets/Window.vala:645
-msgid "Save hearted tracks to a file?"
-msgstr "파일에 하트 트랙을 저장?"
-
-#: src/Widgets/Window.vala:647
-msgid "_Don't Save"
-msgstr "_Don't 저장"
-
-#. 20px padding on the right
-#. 20px padding on the right
-#. 20px padding on the right
-#: src/Widgets/base/AnimatedIcons.vala:511
-#: src/Widgets/base/AnimatedIcons.vala:517
-msgid "Data Provider"
-msgstr "데이터 공급자"
-
-#: src/Widgets/base/AnimatedIcons.vala:517
-msgid "Tags"
-msgstr "태그"
-
-#: src/Widgets/base/StationListBoxContent.vala:32
-msgid "Nothing here"
-msgstr "더 알아보기"
-
-#: src/Widgets/base/StationListBoxContent.vala:33
-msgid ""
-"Something went wrong loading radio stations data from station provider. "
-"Please try again later."
-msgstr ""
-"역 공급자에서 잘못된 선적 라디오 방송국 자료가 갔다. 나중에 다시 시도하십시"
-"오."
-
-#: src/Widgets/base/StationListBoxContent.vala:46
-msgid "No stations found"
-msgstr "발견된 방송국이 없습니다"
-
-#: src/Widgets/base/StationListBoxContent.vala:47
-msgid "Please try a different search term."
-msgstr "다른 검색 용어를 시도하십시오."
+#~ msgid "Please try a different search term."
+#~ msgstr "다른 검색 용어를 시도하십시오."
 
 #~ msgid "Most listened to Stations in the last 24 hours"
 #~ msgstr "가장 가까운 역에 24 시간"

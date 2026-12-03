@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: application\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
-"POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-06 20:31+0000\n"
+"POT-Creation-Date: 2026-11-17 19:23-0800\n"
+"PO-Revision-Date: 2026-12-03 19:19+0000\n"
 "Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Lao <https://hosted.weblate.org/projects/tuner/tuner-ui/lo/>\n"
 "Language: lo\n"
@@ -18,17 +18,745 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
-#: src/Application.vala:541
+#: src/App.vala:173
 #, fuzzy
 msgid "Playing radio"
 msgstr "Playing radio"
 
-#: src/Coordinators/StartupCoordinator.vala:129
+#: src/windows/MainWindow.vala:189
 #, fuzzy
-msgid "Error while trying to autoplay, aborting…"
-msgstr "Error while trying to autoplay, aborting…"
+msgid "Volume (Ctrl+Up, Ctrl+Down)"
+msgstr "Volume (Ctrl+Up, Ctrl+Down)"
+
+#. TRANSLATORS: Tooltip of the directory icon. %s is the directory name, the first %d how many stations it has, the second %d how many tags. Keep the line breaks and tab
+#: src/windows/MainWindow.vala:197
+#, c-format, fuzzy
+msgid ""
+"Data Provider: %s\n"
+"\n"
+"%d Stations,\t%d Tags"
+msgstr ""
+"Data Provider: %s\n"
+"\n"
+"%d Stations,\t%d Tags"
+
+#: src/windows/MainWindow.vala:211
+msgid "Star this station"
+msgstr "ຕິດດາວສະຖານີນີ"
+
+#: src/windows/MainWindow.vala:232
+msgid "Heart current track in history"
+msgstr "ໃສ່ຮູບຫົວໃຈໃຫ້ເພງປັດຈຸບັນໃນປະຫວັດ"
+
+#: src/windows/MainWindow.vala:276 src/windows/PreferencesWindow.vala:26
+msgid "Preferences"
+msgstr "ການຕັ້ງຄ່າ"
+
+#: src/windows/MainWindow.vala:288
+#, fuzzy
+msgid "Search for Stations (Ctrl+F)"
+msgstr "Search for Stations (Ctrl+F)"
+
+#. Selections
+#. TRANSLATORS: Side menu entry: a random selection of stations to discover
+#: src/windows/MainWindow.vala:415
+msgid "Discover"
+msgstr "ຄົ້ນພົບ"
+
+#: src/windows/MainWindow.vala:417
+#, fuzzy
+msgid "Stations to discover"
+msgstr "Stations to discover"
+
+#. TRANSLATORS: Side menu entry: stations that are trending in the directory
+#: src/windows/MainWindow.vala:420
+msgid "Trending"
+msgstr "ກຳລັງມາແຮງ"
+
+#. TRANSLATORS: Side menu entry: the most listened to stations
+#: src/windows/MainWindow.vala:423
+msgid "Popular"
+msgstr "ຍອດນິຍົມ"
+
+#. Jukebox starts on a double click, as in the GTK3 app (a single click only selects it)
+#. TRANSLATORS: Side menu entry: plays random stations one after another
+#: src/windows/MainWindow.vala:427
+msgid "Jukebox"
+msgstr "ຕູ້ເພງ"
+
+#: src/windows/MainWindow.vala:428
+#, fuzzy
+msgid "Double click to play random stations, one after another"
+msgstr "Double click to play random stations, one after another"
+
+#. TRANSLATORS: Side menu section heading
+#: src/windows/MainWindow.vala:442
+msgid "Selections"
+msgstr "ລາຍການທີ່ເລືອກ"
+
+#. Library
+#. TRANSLATORS: Side menu entry: the stations the user has starred
+#: src/windows/MainWindow.vala:447
+msgid "Starred by You"
+msgstr "ທີ່ທ່ານຕິດດາວໄວ້"
+
+#: src/windows/MainWindow.vala:451
+#, fuzzy
+msgid "Your starred stations; then type in the search box to filter them"
+msgstr "Your starred stations; then type in the search box to filter them"
+
+#: src/windows/MainWindow.vala:459
+msgid "Latest Search"
+msgstr "ການຄົ້ນຫາຫຼ້າສຸດ"
+
+#: src/windows/MainWindow.vala:461 src/windows/MainWindow.vala:1694
+msgid "Saved Searches"
+msgstr "ການຄົ້ນຫາທີ່ບັນທຶກໄວ້"
+
+#. TRANSLATORS: Side menu section heading
+#: src/windows/MainWindow.vala:467
+msgid "Library"
+msgstr "ຄັງ"
+
+#. TRANSLATORS: Side menu section heading: browsing stations by genre, era and so on
+#: src/windows/MainWindow.vala:492
+msgid "Explore"
+msgstr "ສຳຫຼວດ"
+
+#. TRANSLATORS: Side menu section heading: music genres
+#: src/windows/MainWindow.vala:495
+msgid "Genres"
+msgstr "ປະເພດ"
+
+#. TRANSLATORS: Side menu section heading: narrower music genres
+#: src/windows/MainWindow.vala:497
+msgid "Subgenres"
+msgstr "ປະເພດແນວເພງຍ່ອຍ"
+
+#. TRANSLATORS: Side menu section heading: stations by decade
+#: src/windows/MainWindow.vala:499
+msgid "Eras"
+msgstr "ຍຸກ"
+
+#: src/windows/MainWindow.vala:500
+msgid "Talk, News, Sport"
+msgstr "ສົນທະນາ, ຂ່າວ, ກິລາ"
+
+#: src/windows/MainWindow.vala:537
+#, fuzzy
+msgid "Search stations"
+msgstr "Search stations"
+
+#. As in the GTK3 app: a panel that slides down under the header, the entry centred in it
+#: src/windows/MainWindow.vala:564
+#, fuzzy
+msgid "Station Search"
+msgstr "Station Search"
+
+#: src/windows/MainWindow.vala:627
+msgid "Save this search"
+msgstr "ບັນທຶກການຄົ້ນຫານີ້"
+
+#: src/windows/MainWindow.vala:639
+msgid "Discover more stations"
+msgstr "ຄົ້ນຫາສະຖານີເພີ່ມເຕີມ"
+
+#. The listening time
+#: src/windows/MainWindow.vala:690
+#, fuzzy
+msgid "Listening time: this station, and in total"
+msgstr "Listening time: this station, and in total"
+
+#. TRANSLATORS: Heading shown when the station directory cannot be reached
+#. Once the first set is on show it sets its own heading; later, back online, the message just goes
+#: src/windows/MainWindow.vala:823 src/windows/MainWindow.vala:830
+#: src/windows/MainWindow.vala:1861 src/windows/MainWindow.vala:1921
+#, fuzzy
+msgctxt "connection status"
+msgid "Offline"
+msgstr "Offline"
+
+#. A "Connecting…" or "Offline" message fades out before the first heading comes in
+#: src/windows/MainWindow.vala:826 src/windows/MainWindow.vala:830
+#: src/windows/MainWindow.vala:1861
+#, fuzzy
+msgid "Connecting to the station directory…"
+msgstr "Connecting to the station directory…"
+
+#. Theme
+#. TRANSLATORS: Theme choice: follow the system light or dark setting
+#: src/windows/MainWindow.vala:928
+#, fuzzy
+msgctxt "theme choice"
+msgid "System"
+msgstr "System"
+
+#: src/windows/MainWindow.vala:929
+msgid "Light mode"
+msgstr "ໂໝດສະຫວ່າງ"
+
+#: src/windows/MainWindow.vala:930
+msgid "Dark mode"
+msgstr "ໂໝດມືດ"
+
+#: src/windows/MainWindow.vala:942 src/windows/PreferencesWindow.vala:59
+msgid "Theme"
+msgstr "ຮູບແບບ (ທີມ)"
+
+#: src/windows/MainWindow.vala:977
+msgid "Language"
+msgstr "ພາສາ"
+
+#: src/windows/MainWindow.vala:984
+msgid "Language changes restart Tuner"
+msgstr "ການປ່ຽນພາສາຈະຕ້ອງເລີ່ມການເຮັດວຽກຂອງ Tuner ໃໝ່"
+
+#. Startup
+#: src/windows/MainWindow.vala:992
+msgid "Open to Starred Stations"
+msgstr "ເປີດໄປທີ່ໜ້າສະຖານີທີ່ຕິດດາວໄວ້"
+
+#: src/windows/MainWindow.vala:993
+msgid "If enabled, when Tuner starts it will open to the starred stations view"
+msgstr "ຫາກເປີດໃຊ້, ເມື່ອ Tuner ເລີ່ມເຮັດວຽກ ມັນຈະເປີດໄປທີ່ໜ້າສະແດງສະຖານີທີ່ຕິດດາວໄວ້"
+
+#: src/windows/MainWindow.vala:994
+msgid "Auto-play last station on startup"
+msgstr "ຫຼິ້ນສະຖານີຫຼ້າສຸດໂດຍອັດຕະໂນມັດເມື່ອເປີດແອັບ"
+
+#: src/windows/MainWindow.vala:995
+msgid ""
+"If enabled, when Tuner starts it will automatically start to play the last "
+"played station"
+msgstr "ຫາກເປີດໃຊ້, ເມື່ອ Tuner ເລີ່ມເຮັດວຽກ ມັນຈະຫຼິ້ນສະຖານີທີ່ຟັງຫຼ້າສຸດໂດຍອັດຕະໂນມັດ"
+
+#: src/windows/MainWindow.vala:996
+#, fuzzy
+msgid "Save all Hearted tracks for All Time"
+msgstr "Save all Hearted tracks for All Time"
+
+#: src/windows/MainWindow.vala:997
+#, fuzzy
+msgid ""
+"If enabled, hearted tracks are also kept in the All Time list in History, "
+"which survives restarts and clearing the history"
+msgstr ""
+"If enabled, hearted tracks are also kept in the All Time list in History, "
+"which survives restarts and clearing the history"
+
+#. Playback
+#: src/windows/MainWindow.vala:1002
+msgid "Restart playing after a network outage"
+msgstr "ເລີ່ມຫຼິ້ນຄືນໃໝ່ຫຼັງຈາກເຄືອຂ່າຍຂັດຂ້ອງ"
+
+#: src/windows/MainWindow.vala:1003
+msgid ""
+"If enabled, Tuner will restart playing the current station if it was stopped "
+"by a network outage"
+msgstr "ຫາກເປີດໃຊ້, Tuner ຈະເລີ່ມຫຼິ້ນສະຖານີປັດຈຸບັນຄືນໃໝ່ ຫາກການຫຼິ້ນຢຸດສະງັກຍ້ອນເຄືອຂ່າຍຂັດຂ້ອງ"
+
+#: src/windows/MainWindow.vala:1004
+#, fuzzy
+msgid "Keep playing when the window is closed"
+msgstr "Keep playing when the window is closed"
+
+#: src/windows/MainWindow.vala:1005
+#, fuzzy
+msgid ""
+"If disabled, closing the window quits Tuner and stops playback instead of "
+"continuing to play in the background"
+msgstr ""
+"If disabled, closing the window quits Tuner and stops playback instead of "
+"continuing to play in the background"
+
+#: src/windows/MainWindow.vala:1007
+#, fuzzy
+msgid "Keep the computer awake while playing"
+msgstr "Keep the computer awake while playing"
+
+#: src/windows/MainWindow.vala:1008
+#, fuzzy
+msgid ""
+"If enabled, Tuner stops the computer suspending while a station plays, so it "
+"keeps playing with the screen locked. If disabled, the computer may suspend "
+"when idle and playback will stop"
+msgstr ""
+"If enabled, Tuner stops the computer suspending while a station plays, so it "
+"keeps playing with the screen locked. If disabled, the computer may suspend "
+"when idle and playback will stop"
+
+#. Stream info: the options that refine it are indented beneath it
+#: src/windows/MainWindow.vala:1013
+msgid "Show stream info when playing"
+msgstr "ສະແດງຂໍ້ມູນສະຕຣີມຂະນະຫຼິ້ນ"
+
+#: src/windows/MainWindow.vala:1014
+msgid "Cycle through the metadata from the playing stream"
+msgstr "ໝູນວຽນສະແດງຂໍ້ມູນເມຕາເດຕາຈາກສະຕຣີມທີ່ກຳລັງຫຼິ້ນ"
+
+#: src/windows/MainWindow.vala:1015
+msgid "Faster cycling through stream info"
+msgstr "ໝູນວຽນຂໍ້ມູນສະຕຣີມໃຫ້ໄວຂຶ້ນ"
+
+#: src/windows/MainWindow.vala:1016
+msgid ""
+"Fast cycle through the metadata from the playing stream if show stream info "
+"is enabled"
+msgstr "ໝູນວຽນຂໍ້ມູນເມຕາເດຕາຈາກສະຕຣີມທີ່ກຳລັງຫຼິ້ນໃຫ້ໄວຂຶ້ນ ຫາກເປີດໃຊ້ການສະແດງຂໍ້ມູນສະຕຣີມ"
+
+#: src/windows/MainWindow.vala:1019
+msgid "Stream metadata image popup"
+msgstr "ປັອບອັບຮູບພາບເມຕາເດຕາຂອງສະຕຣີມ"
+
+#: src/windows/MainWindow.vala:1020
+msgid "Show a movable popup with images discovered in the stream metadata"
+msgstr "ສະແດງປັອບອັບທີ່ຍ້າຍໄດ້ ພ້ອມຮູບພາບທີ່ພົບໃນເມຕາເດຕາຂອງສະຕຣີມ"
+
+#: src/windows/MainWindow.vala:1021
+#, fuzzy
+msgid "Keep the image popup behind when it is sent back"
+msgstr "Keep the image popup behind when it is sent back"
+
+#: src/windows/MainWindow.vala:1022
+#, fuzzy
+msgid ""
+"If you send the popup behind other windows (double click it), it stays there "
+"when its image changes or comes back after a station change, instead of "
+"coming to the front"
+msgstr ""
+"If you send the popup behind other windows (double click it), it stays there "
+"when its image changes or comes back after a station change, instead of "
+"coming to the front"
+
+#: src/windows/MainWindow.vala:1025
+#, fuzzy
+msgid "Shrink title dynamically with the text"
+msgstr "Shrink title dynamically with the text"
+
+#: src/windows/MainWindow.vala:1026
+#, fuzzy
+msgid "Shrink the title according to the length of the displayed text."
+msgstr "Shrink the title according to the length of the displayed text."
+
+#. Your data
+#: src/windows/MainWindow.vala:1030
+msgid "Do not participate in Station voting"
+msgstr "ບໍ່ເຂົ້າຮ່ວມການໂຫວດສະຖານີ"
+
+#: src/windows/MainWindow.vala:1031
+msgid ""
+"If checked, your starred and streamed stations will not be used to calculate "
+"the Station index popularity vote, nor the popular and trending stations"
+msgstr ""
+"ຫາກເລືອກໄວ້, ສະຖານີທີ່ທ່ານຕິດດາວ ແລະ ເຄີຍຟັງ ຈະບໍ່ຖືກນຳໄປຄິດໄລ່ຄະແນນຄວາມນິຍົມ ຫຼື "
+"ຈັດອັນດັບສະຖານີທີ່ມາແຮງ"
+
+#: src/windows/MainWindow.vala:1033
+#, fuzzy
+msgid "Play startup jingle"
+msgstr "Play startup jingle"
+
+#: src/windows/MainWindow.vala:1034
+#, fuzzy
+msgid "If enabled, Tuner plays a short sound when it starts"
+msgstr "If enabled, Tuner plays a short sound when it starts"
+
+#: src/windows/MainWindow.vala:1036
+msgid "Export Starred Stations to Playlist"
+msgstr "ສົ່ງອອກສະຖານີທີ່ຕິດດາວໄວ້ໄປເປັນລາຍການຫຼິ້ນ"
+
+#: src/windows/MainWindow.vala:1037
+msgid "Import Station UUIDs as Starred Stations"
+msgstr "ນຳເຂົ້າ UUID ຂອງສະຖານີເປັນສະຖານີທີ່ຕິດດາວ"
+
+#: src/windows/MainWindow.vala:1039
+msgid "About"
+msgstr "ກ່ຽວກັບ"
+
+#: src/windows/MainWindow.vala:1053
+msgid "Save File"
+msgstr "ບັນທຶກໄຟລ໌"
+
+#: src/windows/MainWindow.vala:1074
+msgid "Choose a file"
+msgstr "ເລືອກໄຟລ໌"
+
+#. The presentation layer's version is the main one
+#: src/windows/MainWindow.vala:1105
+#, fuzzy
+msgid "Find & listen to Internet radio stations"
+msgstr "Find & listen to Internet radio stations"
+
+#. TRANSLATORS: The two %s are version numbers
+#: src/windows/MainWindow.vala:1107
+#, c-format, fuzzy
+msgid ""
+"Tuner GTK4 v%s\n"
+"Tuner core v%s"
+msgstr ""
+"Tuner GTK4 v%s\n"
+"Tuner core v%s"
+
+#: src/windows/MainWindow.vala:1129
+#, fuzzy
+msgid ""
+"Copyright © 2020-2024 Louis Brauer\n"
+"Copyright © 2024 technosf https://github.com/technosf"
+msgstr ""
+"Copyright © 2020-2024 Louis Brauer\n"
+"Copyright © 2024 technosf https://github.com/technosf"
+
+#: src/windows/MainWindow.vala:1147
+#, fuzzy
+msgid "Tuner on Github"
+msgstr "Tuner on Github"
+
+#: src/windows/MainWindow.vala:1171
+#, fuzzy
+msgid "An error occurred during playback."
+msgstr "An error occurred during playback."
+
+#. TRANSLATORS: Window title: the app name before the name of the playing station
+#: src/windows/MainWindow.vala:1211
+#, fuzzy
+msgid "Tuner: "
+msgstr "Tuner: "
+
+#. TRANSLATORS: First entry of the country drop-down: no country chosen
+#: src/windows/MainWindow.vala:1295
+#, fuzzy
+msgctxt "country drop-down"
+msgid "Country"
+msgstr "Country"
+
+#: src/windows/MainWindow.vala:1350 src/windows/MainWindow.vala:1882
+msgid "Stations to Discover"
+msgstr "ສະຖານີທີ່ໜ້າຄົ້ນຫາ"
+
+#. TRANSLATORS: Heading; %d is the number of starred stations
+#: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1540
+#, fuzzy
+msgid "No starred stations yet"
+msgstr "No starred stations yet"
+
+#. TRANSLATORS: Heading; %d is the number of starred stations
+#: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1546
+#, c-format, fuzzy
+msgid "Starred by You:  %d"
+msgstr "Starred by You:  %d"
+
+#: src/windows/MainWindow.vala:1462 src/windows/MainWindow.vala:1464
+msgid "Trending Stations in the last 24 hours"
+msgstr "ສະຖານີທີ່ກຳລັງມາແຮງໃນ 24 ຊົ່ວໂມງຜ່ານມາ"
+
+#: src/windows/MainWindow.vala:1469 src/windows/MainWindow.vala:1471
+#, fuzzy
+msgid "Most listened to Stations"
+msgstr "Most listened to Stations"
+
+#. TRANSLATORS: Heading; %s is the text that was searched for
+#: src/windows/MainWindow.vala:1481 src/windows/MainWindow.vala:1883
+msgid "Search Results"
+msgstr "ຜົນການຄົ້ນຫາ"
+
+#: src/windows/MainWindow.vala:1481
+#, c-format, fuzzy
+msgid "Search Results: '%s'"
+msgstr "Search Results: '%s'"
+
+#: src/windows/MainWindow.vala:1503
+#, fuzzy
+msgid "No search result yet..."
+msgstr "No search result yet..."
+
+#. TRANSLATORS: Heading; the first %d is how many starred stations match the filter, the second how many are starred
+#: src/windows/MainWindow.vala:1543
+#, c-format, fuzzy
+msgid "Starred by You:  %d of %d"
+msgstr "Starred by You:  %d of %d"
+
+#. TRANSLATORS: Tooltip of a tag; %u is the number of stations with that tag
+#: src/windows/MainWindow.vala:1574
+#, c-format, fuzzy
+msgid "%u station"
+msgid_plural "%u stations"
+msgstr[0] "%u station"
+
+#: src/windows/MainWindow.vala:1614
+#, fuzzy
+msgid "Copied to clipboard"
+msgstr "Copied to clipboard"
+
+#: src/windows/MainWindow.vala:1693
+#, fuzzy
+msgid "No saved searches yet..."
+msgstr "No saved searches yet..."
+
+#. TRANSLATORS: Follows a heading, as in "Search Results:  No Stations"
+#: src/windows/MainWindow.vala:1929
+#, fuzzy
+msgid "No Stations"
+msgstr "No Stations"
+
+#. TRANSLATORS: Follows a heading, as in "Search Results:  the directory did not answer"
+#: src/windows/MainWindow.vala:1936
+#, fuzzy
+msgid "the directory did not answer"
+msgstr "the directory did not answer"
+
+#. TRANSLATORS: %d is the longest note allowed
+#: src/windows/NoteWindow.vala:39
+#, c-format, fuzzy
+msgid "Up to %d characters. Empty removes the note."
+msgstr "Up to %d characters. Empty removes the note."
+
+#. TRANSLATORS: Buttons of the confirmation dialog
+#: src/windows/NoteWindow.vala:43 src/widgets/HistoryButton.vala:265
+#, fuzzy
+msgctxt "button"
+msgid "Cancel"
+msgstr "Cancel"
+
+#: src/windows/NoteWindow.vala:46
+#, fuzzy
+msgctxt "button"
+msgid "Save"
+msgstr "Save"
+
+#: src/windows/PreferencesWindow.vala:36
+#, fuzzy
+msgid "Play the last station when Tuner starts"
+msgstr "Play the last station when Tuner starts"
+
+#: src/windows/PreferencesWindow.vala:37
+#, fuzzy
+msgid "Start on the starred stations"
+msgstr "Start on the starred stations"
+
+#: src/windows/PreferencesWindow.vala:38
+#, fuzzy
+msgid "Keep the computer from suspending while playing"
+msgstr "Keep the computer from suspending while playing"
+
+#: src/windows/PreferencesWindow.vala:39
+#, fuzzy
+msgid "Restart playback when the network returns"
+msgstr "Restart playback when the network returns"
+
+#: src/windows/PreferencesWindow.vala:40
+#, fuzzy
+msgid "Do not send listens and votes to the directory"
+msgstr "Do not send listens and votes to the directory"
+
+#: src/windows/PreferencesWindow.vala:41
+#, fuzzy
+msgid "Keep hearted tracks for All Time"
+msgstr "Keep hearted tracks for All Time"
+
+#: src/windows/PreferencesWindow.vala:67
+#, fuzzy
+msgid "These settings are shared with the GTK3 app."
+msgstr "These settings are shared with the GTK3 app."
+
+#: src/windows/PreferencesWindow.vala:72
+#, fuzzy
+msgctxt "button"
+msgid "Close"
+msgstr "Close"
+
+#: src/windows/ShareStreamWindow.vala:50 src/widgets/StationRow.vala:359
+#, fuzzy
+msgid "Share stream URI"
+msgstr "Share stream URI"
+
+#: src/windows/ShareStreamWindow.vala:77
+#, fuzzy
+msgid "Click to copy the QR code image to the clipboard"
+msgstr "Click to copy the QR code image to the clipboard"
+
+#: src/windows/ShareStreamWindow.vala:95
+#, fuzzy
+msgid "The stream URI is too long for a QR code"
+msgstr "The stream URI is too long for a QR code"
+
+#: src/windows/ShareStreamWindow.vala:112
+#, fuzzy
+msgid "Click to copy the stream URI to the clipboard"
+msgstr "Click to copy the stream URI to the clipboard"
+
+#: src/windows/ShareStreamWindow.vala:373
+#, fuzzy
+msgid "QR code copied to clipboard"
+msgstr "QR code copied to clipboard"
+
+#: src/windows/ShareStreamWindow.vala:380
+#, fuzzy
+msgid "Stream URI copied to clipboard"
+msgstr "Stream URI copied to clipboard"
+
+#: src/widgets/AnimatedIcons.vala:615
+#, fuzzy
+msgid "Data Provider"
+msgstr "Data Provider"
+
+#: src/widgets/HistoryButton.vala:62
+msgid "History"
+msgstr "ປະຫວັດ"
+
+#. TRANSLATORS: History summary tile: the number of tracks played this session
+#: src/widgets/HistoryButton.vala:127
+#, fuzzy
+msgid "Tracks"
+msgstr "Tracks"
+
+#. TRANSLATORS: History summary tile: the number of stations played this session
+#: src/widgets/HistoryButton.vala:129
+#, fuzzy
+msgctxt "history summary"
+msgid "Stations"
+msgstr "Stations"
+
+#. TRANSLATORS: History summary tile: the number of tracks marked with a heart this session
+#: src/widgets/HistoryButton.vala:131
+#, fuzzy
+msgid "Hearted"
+msgstr "Hearted"
+
+#. The same kind of tile as the other three, so it is the same size; a click switches the list
+#. TRANSLATORS: History summary tile that shows the hearted tracks kept for all time
+#: src/widgets/HistoryButton.vala:134
+#, fuzzy
+msgid "All Time ♥"
+msgstr "All Time ♥"
+
+#: src/widgets/HistoryButton.vala:135
+#, fuzzy
+msgid "Hearted tracks saved for All Time"
+msgstr "Hearted tracks saved for All Time"
+
+#: src/widgets/HistoryButton.vala:151 src/widgets/HistoryButton.vala:293
+#, fuzzy
+msgid "Copy history to clipboard"
+msgstr "Copy history to clipboard"
+
+#: src/widgets/HistoryButton.vala:159 src/widgets/HistoryButton.vala:294
+#, fuzzy
+msgid "Clear history"
+msgstr "Clear history"
+
+#: src/widgets/HistoryButton.vala:169 src/widgets/HistoryButton.vala:295
+#, fuzzy
+msgid "Total play time"
+msgstr "Total play time"
+
+#. The two lists; only the visible one sizes the popover
+#: src/widgets/HistoryButton.vala:180
+#, fuzzy
+msgid ""
+"No tracks yet this session. Click All Time ♥ above to see your hearted "
+"tracks."
+msgstr ""
+"No tracks yet this session. Click All Time ♥ above to see your hearted "
+"tracks."
+
+#. The All Time list is permanent, so confirm before wiping it
+#: src/widgets/HistoryButton.vala:262
+#, fuzzy
+msgid "Clear the All Time list?"
+msgstr "Clear the All Time list?"
+
+#: src/widgets/HistoryButton.vala:263
+#, fuzzy
+msgid "This permanently removes all hearted tracks saved for All Time."
+msgstr "This permanently removes all hearted tracks saved for All Time."
+
+#: src/widgets/HistoryButton.vala:265
+#, fuzzy
+msgctxt "button"
+msgid "Clear"
+msgstr "Clear"
+
+#: src/widgets/HistoryButton.vala:293
+#, fuzzy
+msgid "Copy All Time list to clipboard"
+msgstr "Copy All Time list to clipboard"
+
+#: src/widgets/HistoryButton.vala:294
+#, fuzzy
+msgid "Clear All Time list"
+msgstr "Clear All Time list"
+
+#: src/widgets/HistoryButton.vala:295
+#, fuzzy
+msgid "Total All Time play time"
+msgstr "Total All Time play time"
+
+#: src/widgets/HistoryButton.vala:458
+#, fuzzy
+msgid "Remove from All Time"
+msgstr "Remove from All Time"
+
+#: src/widgets/HistoryButton.vala:572
+#, fuzzy
+msgid "Search for track on MusicBrainz"
+msgstr "Search for track on MusicBrainz"
+
+#. TRANSLATORS: Followed by the reason the station could not be played
+#: src/widgets/StationRow.vala:307
+#, fuzzy
+msgid "Could not play: "
+msgstr "Could not play: "
+
+#: src/widgets/StationRow.vala:307
+#, fuzzy
+msgid "Could not play"
+msgstr "Could not play"
+
+#: src/widgets/StationRow.vala:342
+msgid "Station info updated Online - View changes"
+msgstr "ຂໍ້ມູນສະຖານີຖືກອັບເດດທາງອອນລາຍແລ້ວ - ເບິ່ງການປ່ຽນແປງ"
+
+#: src/widgets/StationRow.vala:346
+msgid "Update Station from Online"
+msgstr "ອັບເດດສະຖານີຈາກອອນລາຍ"
+
+#: src/widgets/StationRow.vala:352
+msgid "Visit Website"
+msgstr "ເຂົ້າເບິ່ງເວັບໄຊ"
+
+#: src/widgets/StationRow.vala:367
+#, fuzzy
+msgid "Edit Note"
+msgstr "Edit Note"
+
+#: src/widgets/StationRow.vala:367
+#, fuzzy
+msgid "Add Note"
+msgstr "Add Note"
+
+#: src/widgets/StationRow.vala:371
+#, fuzzy
+msgid "☆ Unstar this station"
+msgstr "☆ Unstar this station"
+
+#: src/widgets/StationRow.vala:371
+#, fuzzy
+msgid "★ Star this station"
+msgstr "★ Star this station"
+
+#. TRANSLATORS: Button that removes a saved search from the list
+#: src/widgets/StationRow.vala:500
+#, fuzzy
+msgctxt "saved search"
+msgid "Remove"
+msgstr "Remove"
+
+#: subprojects/tuner-core/src/Models/History.vala:127
+#, fuzzy
+msgid "Unknown Track"
+msgstr "Unknown Track"
 
 #. listen
 #. Count once per day
@@ -37,772 +765,305 @@ msgstr "Error while trying to autoplay, aborting…"
 #. ----------------------------------------------------------
 #. Indicates if the station is in the provider index
 #. Indicates if the station is up-to-date with the provider index
-#: src/Models/Station.vala:188
+#: subprojects/tuner-core/src/Models/Station.vala:188
 msgid "Station no longer in the index"
 msgstr "ສະຖານີບໍ່ມີຢູ່ໃນດັດຊະນີແລ້ວ"
 
-#: src/Models/Station.vala:456
+#. TRANSLATORS: Station popularity. The three %d are the number of votes, the number of clicks and the click trend. Keep the tabs
+#: subprojects/tuner-core/src/Models/Station.vala:420
+#, c-format, fuzzy
+msgid "Votes: %d\t Clicks: %d\t Trend: %d"
+msgstr "Votes: %d\t Clicks: %d\t Trend: %d"
+
+#. TRANSLATORS: Station summary. %s is the date the station was last played (or a dash), %d the number of days it was played. Keep the tab
+#: subprojects/tuner-core/src/Models/Station.vala:464
 #, fuzzy, c-format
 msgid "Last Played: %s\tPlays: %d"
 msgstr "Last Played: %s\tPlays: %d"
 
-#: src/Models/Station.vala:490
+#: subprojects/tuner-core/src/Models/Station.vala:498
 msgid "Changes"
 msgstr "ການປ່ຽນແປງ"
 
-#: src/Models/Station.vala:491
+#: subprojects/tuner-core/src/Models/Station.vala:499
 msgid "Stream Url"
 msgstr "URL ຂອງສະຕຣີມ"
 
-#: src/Models/Station.vala:492
+#: subprojects/tuner-core/src/Models/Station.vala:500
 msgid "Stream Resolved Url"
 msgstr "URL ທີ່ຖອດຖອນໄດ້ຂອງສະຕຣີມ"
 
-#: src/Models/Station.vala:493
+#: subprojects/tuner-core/src/Models/Station.vala:501
 msgid "Favicon address"
 msgstr "ທີ່ຢູ່ໄອຄອນເວັບໄຊ (Favicon)"
 
-#: src/Models/Station.vala:494
+#: subprojects/tuner-core/src/Models/Station.vala:502
 msgid "Homepage address"
 msgstr "ທີ່ຢູ່ໜ້າທຳອິດ"
 
-#: src/Models/Station.vala:495
+#: subprojects/tuner-core/src/Models/Station.vala:503
 msgid "Station tags"
 msgstr "ແທັກຂອງສະຖານີ"
 
-#: src/Models/Station.vala:496 src/Models/StreamMetadata.vala:36
+#: subprojects/tuner-core/src/Models/Station.vala:504
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:36
 msgid "Bitrate"
 msgstr "ບິດເຣດ"
 
-#: src/Models/Station.vala:497
+#: subprojects/tuner-core/src/Models/Station.vala:505
 msgid "Codec"
 msgstr "ໂຄເດັກ"
 
 #. Ordered array of tags and descriptions
-#: src/Models/StreamMetadata.vala:27
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:27
 msgid "Title"
 msgstr "ຫົວຂໍ້"
 
-#: src/Models/StreamMetadata.vala:28
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:28
 msgid "Artist"
 msgstr "ສິລະປິນ"
 
-#: src/Models/StreamMetadata.vala:29
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:29
 msgid "Album"
 msgstr "ອັນບັ້ມ"
 
-#: src/Models/StreamMetadata.vala:30
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:30
 msgid "Image"
 msgstr "ຮູບພາບ"
 
-#: src/Models/StreamMetadata.vala:31
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:31
 msgid "Genre"
 msgstr "ປະເພດ"
 
-#: src/Models/StreamMetadata.vala:32
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:32
 msgid "Homepage"
 msgstr "ໜ້າທຳອິດ"
 
-#: src/Models/StreamMetadata.vala:33
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:33
 msgid "Organization"
 msgstr "ອົງກອນ"
 
-#: src/Models/StreamMetadata.vala:34
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:34
 msgid "Location"
 msgstr "ທີ່ຕັ້ງ"
 
-#: src/Models/StreamMetadata.vala:35
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:35
 msgid "Extended Comment"
 msgstr "ຄຳອະທິບາຍເພີ່ມເຕີມ"
 
-#: src/Models/StreamMetadata.vala:37
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:37
 msgid "Audio Codec"
 msgstr "ໂຄເດັກສຽງ"
 
-#: src/Models/StreamMetadata.vala:38
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:38
 #, fuzzy
 msgid "Video Codec"
 msgstr "Video Codec"
 
-#: src/Models/StreamMetadata.vala:39
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:39
 msgid "Channel Mode"
 msgstr "ໂໝດຊ່ອງສັນຍານ"
 
-#: src/Models/StreamMetadata.vala:40
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:40
 msgid "Track Number"
 msgstr "ລຳດັບເພງ"
 
-#: src/Models/StreamMetadata.vala:41
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:41
 msgid "Track Count"
 msgstr "ຈຳນວນເພງ"
 
-#: src/Models/StreamMetadata.vala:42
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:42
 msgid "Nominal Bitrate"
 msgstr "ບິດເຣດປົກກະຕິ"
 
-#: src/Models/StreamMetadata.vala:43
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:43
 msgid "Minimum Bitrate"
 msgstr "ບິດເຣດຕໍ່າສຸດ"
 
-#: src/Models/StreamMetadata.vala:44
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:44
 msgid "Maximum Bitrate"
 msgstr "ບິດເຣດສູງສຸດ"
 
-#: src/Models/StreamMetadata.vala:45
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:45
 msgid "Has CRC"
 msgstr "ມີ CRC"
 
-#: src/Models/StreamMetadata.vala:46
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:46
 msgid "Container Format"
 msgstr "ຮູບແບບຄອນເທນເນີ"
 
-#: src/Models/StreamMetadata.vala:47
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:47
 #, fuzzy
 msgid "Track Id"
 msgstr "Track Id"
 
-#: src/Models/StreamMetadata.vala:48
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:48
 msgid "Application Name"
 msgstr "ຊື່ແອັບພລິເຄຊັນ"
 
-#: src/Models/StreamMetadata.vala:49
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:49
 msgid "Encoder"
 msgstr "ຕົວເຂົ້າລະຫັດ"
 
-#: src/Models/StreamMetadata.vala:50
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:50
 msgid "Encoder Version"
 msgstr "ເວີຊັນຕົວເຂົ້າລະຫັດ"
 
-#: src/Models/StreamMetadata.vala:51
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:51
 msgid "Encoded by"
 msgstr "ເຂົ້າລະຫັດໂດຍ"
 
-#: src/Models/StreamMetadata.vala:52
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:52
 msgid "Private Data"
 msgstr "ຂໍ້ມູນສ່ວນຕົວ"
 
-#: src/Models/StreamMetadata.vala:53
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:53
 msgid "ID3 Private"
 msgstr "ຂໍ້ມູນ ID3 ສ່ວນຕົວ"
 
-#: src/Models/StreamMetadata.vala:54
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:54
 msgid "GStreamer Sample"
 msgstr "ຕົວຢ່າງ GStreamer"
 
-#: src/Models/StreamMetadata.vala:55
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:55
 #, fuzzy
 msgid "GStreamer Date Time"
 msgstr "GStreamer Date Time"
 
-#: src/Models/StreamMetadata.vala:56
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:56
 msgid "Date Time"
 msgstr "ວັນທີ ເວລາ"
 
-#: src/Models/StreamMetadata.vala:57
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:57
 msgid "Copyright"
 msgstr "ລິຂະສິດ"
 
-#: src/Models/StreamMetadata.vala:58
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:58
 msgid "Publisher"
 msgstr "ຜູ້ເຜີຍແຜ່"
 
-#: src/Models/StreamMetadata.vala:59
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:59
 msgid "Comment"
 msgstr "ຄຳເຫັນ"
 
-#: src/Models/StreamMetadata.vala:60
+#: subprojects/tuner-core/src/Models/StreamMetadata.vala:60
 #, fuzzy
 msgid "Language Code"
 msgstr "Language Code"
 
-#.
-#. Create and configure play button
-#.
-#. Toggles player state
-#.
-#. RHS Controls
-#.
-#. Search button
-#: src/Services/ScreenshotMode.vala:227 src/Widgets/HeaderBar.vala:181
 #, fuzzy
-msgid "Search for Stations"
-msgstr "Search for Stations"
+#~ msgid "Error while trying to autoplay, aborting…"
+#~ msgstr "Error while trying to autoplay, aborting…"
 
-#: src/Services/ScreenshotMode.vala:263 src/Widgets/HeaderBar.vala:194
-msgid "History"
-msgstr "ປະຫວັດ"
-
-#: src/Services/ScreenshotMode.vala:271 src/Widgets/HeaderBar.vala:189
-msgid "Preferences"
-msgstr "ການຕັ້ງຄ່າ"
-
-#.
-#. Display Assets
-#.
-#: src/Widgets/Display.vala:118
-msgid "Selections"
-msgstr "ລາຍການທີ່ເລືອກ"
-
-#: src/Widgets/Display.vala:119
-msgid "Library"
-msgstr "ຄັງ"
-
-#: src/Widgets/Display.vala:120
-msgid "Saved Searches"
-msgstr "ການຄົ້ນຫາທີ່ບັນທຶກໄວ້"
-
-#: src/Widgets/Display.vala:121
-msgid "Explore"
-msgstr "ສຳຫຼວດ"
-
-#: src/Widgets/Display.vala:122
-msgid "Genres"
-msgstr "ປະເພດ"
-
-#: src/Widgets/Display.vala:123
-msgid "Subgenres"
-msgstr "ປະເພດແນວເພງຍ່ອຍ"
-
-#: src/Widgets/Display.vala:124
-msgid "Eras"
-msgstr "ຍຸກ"
-
-#: src/Widgets/Display.vala:125
-msgid "Talk, News, Sport"
-msgstr "ສົນທະນາ, ຂ່າວ, ກິລາ"
-
-#: src/Widgets/Display.vala:497
-msgid "Discover"
-msgstr "ຄົ້ນພົບ"
-
-#: src/Widgets/Display.vala:498
-msgid "Stations to Discover"
-msgstr "ສະຖານີທີ່ໜ້າຄົ້ນຫາ"
-
-#: src/Widgets/Display.vala:502
-msgid "Discover more stations"
-msgstr "ຄົ້ນຫາສະຖານີເພີ່ມເຕີມ"
-
-#: src/Widgets/Display.vala:526
-msgid "Trending"
-msgstr "ກຳລັງມາແຮງ"
-
-#: src/Widgets/Display.vala:527
-msgid "Trending Stations in the last 24 hours"
-msgstr "ສະຖານີທີ່ກຳລັງມາແຮງໃນ 24 ຊົ່ວໂມງຜ່ານມາ"
-
-#: src/Widgets/Display.vala:545
-msgid "Popular"
-msgstr "ຍອດນິຍົມ"
-
-#: src/Widgets/Display.vala:546
 #, fuzzy
-msgid "Most listened to Stations"
-msgstr "Most listened to Stations"
+#~ msgid "Search for Stations"
+#~ msgstr "Search for Stations"
 
-#: src/Widgets/Display.vala:584 src/Widgets/Display.vala:585
-msgid "Starred by You"
-msgstr "ທີ່ທ່ານຕິດດາວໄວ້"
-
-#: src/Widgets/Display.vala:623
-msgid "Latest Search"
-msgstr "ການຄົ້ນຫາຫຼ້າສຸດ"
-
-#: src/Widgets/Display.vala:624
-msgid "Search Results"
-msgstr "ຜົນການຄົ້ນຫາ"
-
-#: src/Widgets/Display.vala:626
-msgid "Save this search"
-msgstr "ບັນທຶກການຄົ້ນຫານີ້"
-
-#: src/Widgets/Display.vala:761
-msgid "Jukebox"
-msgstr "ຕູ້ເພງ"
-
-#: src/Widgets/Display.vala:763
 #, c-format
-msgid "Double click to shuffle through %1$u stations"
-msgstr "ດັບເບິນຄລິກເພື່ອສຸ່ມຟັງຜ່ານ %1$u ສະຖານີ"
+#~ msgid "Double click to shuffle through %1$u stations"
+#~ msgstr "ດັບເບິນຄລິກເພື່ອສຸ່ມຟັງຜ່ານ %1$u ສະຖານີ"
 
-#: src/Widgets/Display.vala:764
-msgid "one, every ten minutes, for %2$u days"
-msgstr "ໜຶ່ງລາຍການ, ທຸກໆສິບນາທີ, ເປັນເວລາ %2$u ມື້"
+#~ msgid "one, every ten minutes, for %2$u days"
+#~ msgstr "ໜຶ່ງລາຍການ, ທຸກໆສິບນາທີ, ເປັນເວລາ %2$u ມື້"
 
-#: src/Widgets/Display.vala:821
-msgid "Saved Search"
-msgstr "ການຄົ້ນຫາທີ່ບັນທຶກໄວ້"
+#~ msgid "Saved Search"
+#~ msgstr "ການຄົ້ນຫາທີ່ບັນທຶກໄວ້"
 
-#: src/Widgets/Display.vala:824
-msgid "Remove this saved search"
-msgstr "ລົບການຄົ້ນຫາທີ່ບັນທຶກໄວ້ນີ້ອອກ"
+#~ msgid "Remove this saved search"
+#~ msgstr "ລົບການຄົ້ນຫາທີ່ບັນທຶກໄວ້ນີ້ອອກ"
 
-#: src/Widgets/HeaderBar.vala:159 src/Widgets/StationContextMenu.vala:192
-msgid "Star this station"
-msgstr "ຕິດດາວສະຖານີນີ"
-
-#: src/Widgets/HeaderBar.vala:198
-msgid "Heart current track in history"
-msgstr "ໃສ່ຮູບຫົວໃຈໃຫ້ເພງປັດຈຸບັນໃນປະຫວັດ"
-
-#: src/Widgets/HistoryButton.vala:161
 #, fuzzy
-msgid "Tracks"
-msgstr "Tracks"
+#~ msgid "Stations"
+#~ msgstr "Stations"
 
-#: src/Widgets/HistoryButton.vala:162 src/Widgets/base/AnimatedIcons.vala:517
 #, fuzzy
-msgid "Stations"
-msgstr "Stations"
+#~ msgid "Cancel"
+#~ msgstr "Cancel"
 
-#: src/Widgets/HistoryButton.vala:163
 #, fuzzy
-msgid "Hearted"
-msgstr "Hearted"
+#~ msgid "Clear"
+#~ msgstr "Clear"
 
-#: src/Widgets/HistoryButton.vala:168
 #, fuzzy
-msgid "Hearted tracks saved for All Time"
-msgstr "Hearted tracks saved for All Time"
+#~ msgid "Stream Metadata"
+#~ msgstr "Stream Metadata"
 
-#: src/Widgets/HistoryButton.vala:169
+#~ msgid "System"
+#~ msgstr "ລະບົບ"
+
+#~ msgid "_Cancel"
+#~ msgstr "_ຍົກເລີກ"
+
+#~ msgid "_Save"
+#~ msgstr "_ບັນທຶກ"
+
+#~ msgid "Error"
+#~ msgstr "ຜິດພາດ"
+
+#~ msgid "_Open"
+#~ msgstr "_ເປີດ"
+
+#~ msgid "Error reading file"
+#~ msgstr "ການອ່ານໄຟລ໌ຜິດພາດ"
+
+#~ msgid "Unable to open website"
+#~ msgstr "ບໍ່ສາມາດເປີດເວັບໄຊໄດ້"
+
+#~ msgid "Unstar this station"
+#~ msgstr "ເອົາການຕິດດາວອອກຈາກສະຖານີນີ"
+
 #, fuzzy
-msgid "All Time ♥"
-msgstr "All Time ♥"
+#~ msgid "Station Note"
+#~ msgstr "Station Note"
 
-#: src/Widgets/HistoryButton.vala:180 src/Widgets/HistoryButton.vala:339
 #, fuzzy
-msgid "Copy history to clipboard"
-msgstr "Copy history to clipboard"
+#~ msgid "Save"
+#~ msgstr "Save"
 
-#: src/Widgets/HistoryButton.vala:187 src/Widgets/HistoryButton.vala:340
 #, fuzzy
-msgid "Clear history"
-msgstr "Clear history"
+#~ msgid "Remove Note"
+#~ msgstr "Remove Note"
 
-#: src/Widgets/HistoryButton.vala:202 src/Widgets/HistoryButton.vala:341
+#~ msgid "Playing in background"
+#~ msgstr "ກຳລັງຫຼິ້ນຢູ່ໃນພື້ນຫຼັງ"
+
+#~ msgid ""
+#~ "Click here to resume window. To quit Tuner, pause playback and close the "
+#~ "window."
+#~ msgstr "ຄລິກທີ່ນີ້ເພື່ອເປີດໜ້າຕ່າງຄືນໃໝ່. ເພື່ອປິດ Tuner, ໃຫ້ຢຸດການຫຼິ້ນ ແລະ ປິດໜ້າຕ່າງລົງ."
+
+#~ msgid "Stop Playback requested"
+#~ msgstr "ມີການຮ້ອງຂໍໃຫ້ຢຸດການຫຼິ້ນ"
+
+#~ msgid "Save hearted tracks to a file?"
+#~ msgstr "ບັນທຶກເພງທີ່ຖືກໃຈລົງໃນໄຟລ໌ຫຼືບໍ່?"
+
+#~ msgid "_Don't Save"
+#~ msgstr "_ບໍ່ບັນທຶກ"
+
 #, fuzzy
-msgid "Total play time"
-msgstr "Total play time"
+#~ msgid "Tags"
+#~ msgstr "Tags"
 
-#: src/Widgets/HistoryButton.vala:310
 #, fuzzy
-msgid "Clear the All Time list?"
-msgstr "Clear the All Time list?"
+#~ msgid "Nothing here"
+#~ msgstr "Nothing here"
 
-#: src/Widgets/HistoryButton.vala:311
 #, fuzzy
-msgid "This permanently removes all hearted tracks saved for All Time."
-msgstr "This permanently removes all hearted tracks saved for All Time."
+#~ msgid ""
+#~ "Something went wrong loading radio stations data from station provider. "
+#~ "Please try again later."
+#~ msgstr ""
+#~ "Something went wrong loading radio stations data from station provider. "
+#~ "Please try again later."
 
-#: src/Widgets/HistoryButton.vala:312 src/Widgets/StationNoteWindow.vala:82
 #, fuzzy
-msgid "Cancel"
-msgstr "Cancel"
+#~ msgid "No stations found"
+#~ msgstr "No stations found"
 
-#: src/Widgets/HistoryButton.vala:313
 #, fuzzy
-msgid "Clear"
-msgstr "Clear"
-
-#: src/Widgets/HistoryButton.vala:339
-#, fuzzy
-msgid "Copy All Time list to clipboard"
-msgstr "Copy All Time list to clipboard"
-
-#: src/Widgets/HistoryButton.vala:340
-#, fuzzy
-msgid "Clear All Time list"
-msgstr "Clear All Time list"
-
-#: src/Widgets/HistoryButton.vala:341
-#, fuzzy
-msgid "Total All Time play time"
-msgstr "Total All Time play time"
-
-#: src/Widgets/HistoryButton.vala:627
-#, fuzzy
-msgid "Search for track on MusicBrainz"
-msgstr "Search for track on MusicBrainz"
-
-#: src/Widgets/HistoryButton.vala:638
-#, fuzzy
-msgid "Remove from All Time"
-msgstr "Remove from All Time"
-
-#: src/Widgets/HistoryButton.vala:806
-#, fuzzy
-msgid "Unknown Track"
-msgstr "Unknown Track"
-
-#: src/Widgets/PlayingStationInfo.vala:34
-#, fuzzy
-msgid "Stream Metadata"
-msgstr "Stream Metadata"
-
-#: src/Widgets/PlayingStationInfo.vala:487
-#, fuzzy
-msgid "Copied to clipboard"
-msgstr "Copied to clipboard"
-
-#: src/Widgets/PreferencesPopover.vala:28
-msgid "About"
-msgstr "ກ່ຽວກັບ"
-
-#. Voting
-#: src/Widgets/PreferencesPopover.vala:34
-msgid "Do not participate in Station voting"
-msgstr "ບໍ່ເຂົ້າຮ່ວມການໂຫວດສະຖານີ"
-
-#: src/Widgets/PreferencesPopover.vala:36
-msgid ""
-"If checked, your starred and streamed stations will not be used to calculate "
-"the Station index popularity vote, nor the popular and trending stations"
-msgstr ""
-"ຫາກເລືອກໄວ້, ສະຖານີທີ່ທ່ານຕິດດາວ ແລະ ເຄີຍຟັງ ຈະບໍ່ຖືກນຳໄປຄິດໄລ່ຄະແນນຄວາມນິຍົມ ຫຼື "
-"ຈັດອັນດັບສະຖານີທີ່ມາແຮງ"
-
-#. Theme
-#: src/Widgets/PreferencesPopover.vala:42
-msgid "System"
-msgstr "ລະບົບ"
-
-#: src/Widgets/PreferencesPopover.vala:43
-msgid "Light mode"
-msgstr "ໂໝດສະຫວ່າງ"
-
-#: src/Widgets/PreferencesPopover.vala:44
-msgid "Dark mode"
-msgstr "ໂໝດມືດ"
-
-#: src/Widgets/PreferencesPopover.vala:51
-msgid "Theme"
-msgstr "ຮູບແບບ (ທີມ)"
-
-#. Autoplay
-#: src/Widgets/PreferencesPopover.vala:56
-msgid "Auto-play last station on startup"
-msgstr "ຫຼິ້ນສະຖານີຫຼ້າສຸດໂດຍອັດຕະໂນມັດເມື່ອເປີດແອັບ"
-
-#: src/Widgets/PreferencesPopover.vala:58
-msgid ""
-"If enabled, when Tuner starts it will automatically start to play the last "
-"played station"
-msgstr "ຫາກເປີດໃຊ້, ເມື່ອ Tuner ເລີ່ມເຮັດວຽກ ມັນຈະຫຼິ້ນສະຖານີທີ່ຟັງຫຼ້າສຸດໂດຍອັດຕະໂນມັດ"
-
-#. Restart Playing after network interruption
-#: src/Widgets/PreferencesPopover.vala:64
-msgid "Restart playing after a network outage"
-msgstr "ເລີ່ມຫຼິ້ນຄືນໃໝ່ຫຼັງຈາກເຄືອຂ່າຍຂັດຂ້ອງ"
-
-#: src/Widgets/PreferencesPopover.vala:66
-msgid ""
-"If enabled, Tuner will restart playing the current station if it was stopped "
-"by a network outage"
-msgstr "ຫາກເປີດໃຊ້, Tuner ຈະເລີ່ມຫຼິ້ນສະຖານີປັດຈຸບັນຄືນໃໝ່ ຫາກການຫຼິ້ນຢຸດສະງັກຍ້ອນເຄືອຂ່າຍຂັດຂ້ອງ"
-
-#. Keep playing when the window is closed
-#: src/Widgets/PreferencesPopover.vala:72
-#, fuzzy
-msgid "Keep playing when the window is closed"
-msgstr "Keep playing when the window is closed"
-
-#: src/Widgets/PreferencesPopover.vala:74
-#, fuzzy
-msgid ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
-msgstr ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
-
-#. Keep the computer awake while playing
-#: src/Widgets/PreferencesPopover.vala:80
-#, fuzzy
-msgid "Keep the computer awake while playing"
-msgstr "Keep the computer awake while playing"
-
-#: src/Widgets/PreferencesPopover.vala:82
-#, fuzzy
-msgid ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
-msgstr ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
-
-#. Keep every hearted track for All Time
-#: src/Widgets/PreferencesPopover.vala:88
-#, fuzzy
-msgid "Save all Hearted tracks for All Time"
-msgstr "Save all Hearted tracks for All Time"
-
-#: src/Widgets/PreferencesPopover.vala:90
-#, fuzzy
-msgid ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
-msgstr ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
-
-#. Start on Starred
-#: src/Widgets/PreferencesPopover.vala:96
-msgid "Open to Starred Stations"
-msgstr "ເປີດໄປທີ່ໜ້າສະຖານີທີ່ຕິດດາວໄວ້"
-
-#: src/Widgets/PreferencesPopover.vala:98
-msgid "If enabled, when Tuner starts it will open to the starred stations view"
-msgstr "ຫາກເປີດໃຊ້, ເມື່ອ Tuner ເລີ່ມເຮັດວຽກ ມັນຈະເປີດໄປທີ່ໜ້າສະແດງສະຖານີທີ່ຕິດດາວໄວ້"
-
-#. Startup sound
-#: src/Widgets/PreferencesPopover.vala:104
-#, fuzzy
-msgid "Play startup jingle"
-msgstr "Play startup jingle"
-
-#: src/Widgets/PreferencesPopover.vala:106
-#, fuzzy
-msgid "If enabled, Tuner plays a short sound when it starts"
-msgstr "If enabled, Tuner plays a short sound when it starts"
-
-#. Play Display
-#: src/Widgets/PreferencesPopover.vala:112
-msgid "Show stream info when playing"
-msgstr "ສະແດງຂໍ້ມູນສະຕຣີມຂະນະຫຼິ້ນ"
-
-#: src/Widgets/PreferencesPopover.vala:114
-msgid "Cycle through the metadata from the playing stream"
-msgstr "ໝູນວຽນສະແດງຂໍ້ມູນເມຕາເດຕາຈາກສະຕຣີມທີ່ກຳລັງຫຼິ້ນ"
-
-#: src/Widgets/PreferencesPopover.vala:118
-msgid "Faster cycling through stream info"
-msgstr "ໝູນວຽນຂໍ້ມູນສະຕຣີມໃຫ້ໄວຂຶ້ນ"
-
-#: src/Widgets/PreferencesPopover.vala:120
-msgid ""
-"Fast cycle through the metadata from the playing stream if show stream info "
-"is enabled"
-msgstr "ໝູນວຽນຂໍ້ມູນເມຕາເດຕາຈາກສະຕຣີມທີ່ກຳລັງຫຼິ້ນໃຫ້ໄວຂຶ້ນ ຫາກເປີດໃຊ້ການສະແດງຂໍ້ມູນສະຕຣີມ"
-
-#: src/Widgets/PreferencesPopover.vala:124
-msgid "Stream metadata image popup"
-msgstr "ປັອບອັບຮູບພາບເມຕາເດຕາຂອງສະຕຣີມ"
-
-#: src/Widgets/PreferencesPopover.vala:126
-msgid "Show a movable popup with images discovered in the stream metadata"
-msgstr "ສະແດງປັອບອັບທີ່ຍ້າຍໄດ້ ພ້ອມຮູບພາບທີ່ພົບໃນເມຕາເດຕາຂອງສະຕຣີມ"
-
-#: src/Widgets/PreferencesPopover.vala:130
-#, fuzzy
-msgid "Shrink title dynamically with the text"
-msgstr "Shrink title dynamically with the text"
-
-#: src/Widgets/PreferencesPopover.vala:132
-#, fuzzy
-msgid "Shrink the title according to the length of the displayed text."
-msgstr "Shrink the title according to the length of the displayed text."
-
-#: src/Widgets/PreferencesPopover.vala:150
-msgid "Language"
-msgstr "ພາສາ"
-
-#: src/Widgets/PreferencesPopover.vala:151
-msgid "Language changes restart Tuner"
-msgstr "ການປ່ຽນພາສາຈະຕ້ອງເລີ່ມການເຮັດວຽກຂອງ Tuner ໃໝ່"
-
-#. end language selection
-#. Export starred
-#: src/Widgets/PreferencesPopover.vala:159
-msgid "Export Starred Stations to Playlist"
-msgstr "ສົ່ງອອກສະຖານີທີ່ຕິດດາວໄວ້ໄປເປັນລາຍການຫຼິ້ນ"
-
-#. Import starred
-#: src/Widgets/PreferencesPopover.vala:169
-msgid "Import Station UUIDs as Starred Stations"
-msgstr "ນຳເຂົ້າ UUID ຂອງສະຖານີເປັນສະຖານີທີ່ຕິດດາວ"
-
-#. Create the file chooser dialog for saving the exported playlist
-#: src/Widgets/PreferencesPopover.vala:275 src/Widgets/Window.vala:656
-msgid "Save File"
-msgstr "ບັນທຶກໄຟລ໌"
-
-#: src/Widgets/PreferencesPopover.vala:278
-#: src/Widgets/PreferencesPopover.vala:316 src/Widgets/Window.vala:659
-msgid "_Cancel"
-msgstr "_ຍົກເລີກ"
-
-#: src/Widgets/PreferencesPopover.vala:279 src/Widgets/Window.vala:648
-#: src/Widgets/Window.vala:660
-msgid "_Save"
-msgstr "_ບັນທຶກ"
-
-#. warning("Error: $(e.message)");
-#: src/Widgets/PreferencesPopover.vala:300
-msgid "Error"
-msgstr "ຜິດພາດ"
-
-#: src/Widgets/PreferencesPopover.vala:313
-msgid "Choose a file"
-msgstr "ເລືອກໄຟລ໌"
-
-#: src/Widgets/PreferencesPopover.vala:317
-msgid "_Open"
-msgstr "_ເປີດ"
-
-#. warning("Error reading file: $(e.message)");
-#: src/Widgets/PreferencesPopover.vala:340
-msgid "Error reading file"
-msgstr "ການອ່ານໄຟລ໌ຜິດພາດ"
-
-#: src/Widgets/ShareStreamWindow.vala:62 src/Widgets/StationContextMenu.vala:97
-#, fuzzy
-msgid "Share stream URI"
-msgstr "Share stream URI"
-
-#: src/Widgets/ShareStreamWindow.vala:91
-#, fuzzy
-msgid "Click to copy the QR code image to the clipboard"
-msgstr "Click to copy the QR code image to the clipboard"
-
-#: src/Widgets/ShareStreamWindow.vala:110
-#, fuzzy
-msgid "The stream URI is too long for a QR code"
-msgstr "The stream URI is too long for a QR code"
-
-#: src/Widgets/ShareStreamWindow.vala:125
-#, fuzzy
-msgid "Click to copy the stream URI to the clipboard"
-msgstr "Click to copy the stream URI to the clipboard"
-
-#: src/Widgets/ShareStreamWindow.vala:423
-#, fuzzy
-msgid "QR code copied to clipboard"
-msgstr "QR code copied to clipboard"
-
-#: src/Widgets/ShareStreamWindow.vala:433
-#, fuzzy
-msgid "Stream URI copied to clipboard"
-msgstr "Stream URI copied to clipboard"
-
-#. ----------------------------------------------
-#: src/Widgets/StationContextMenu.vala:81
-msgid "Station info updated Online - View changes"
-msgstr "ຂໍ້ມູນສະຖານີຖືກອັບເດດທາງອອນລາຍແລ້ວ - ເບິ່ງການປ່ຽນແປງ"
-
-#: src/Widgets/StationContextMenu.vala:82
-msgid "Update Station from Online"
-msgstr "ອັບເດດສະຖານີຈາກອອນລາຍ"
-
-#: src/Widgets/StationContextMenu.vala:90
-msgid "Visit Website"
-msgstr "ເຂົ້າເບິ່ງເວັບໄຊ"
-
-#. Note: the user's own text on a starred station
-#: src/Widgets/StationContextMenu.vala:104
-#: src/Widgets/StationContextMenu.vala:169
-#, fuzzy
-msgid "Add Note"
-msgstr "Add Note"
-
-#. warning (@"Unable to open website: $(e.message)");
-#: src/Widgets/StationContextMenu.vala:146
-msgid "Unable to open website"
-msgstr "ບໍ່ສາມາດເປີດເວັບໄຊໄດ້"
-
-#: src/Widgets/StationContextMenu.vala:169
-#, fuzzy
-msgid "Edit Note"
-msgstr "Edit Note"
-
-#. item.label = _station.starred ? Application.UNSTAR_CHAR + _("Unstar this station") : Application.STAR_CHAR + _("Star this station");
-#: src/Widgets/StationContextMenu.vala:191
-msgid "Unstar this station"
-msgstr "ເອົາການຕິດດາວອອກຈາກສະຖານີນີ"
-
-#: src/Widgets/StationNoteWindow.vala:43
-#, fuzzy
-msgid "Station Note"
-msgstr "Station Note"
-
-#: src/Widgets/StationNoteWindow.vala:85
-#, fuzzy
-msgid "Save"
-msgstr "Save"
-
-#: src/Widgets/StationNoteWindow.vala:96
-#, fuzzy
-msgid "Remove Note"
-msgstr "Remove Note"
-
-#. Search
-#: src/Widgets/TitleBox.vala:69
-#, fuzzy
-msgid "Station Search"
-msgstr "Station Search"
-
-#. Private
-#: src/Widgets/Window.vala:77
-msgid "Playing in background"
-msgstr "ກຳລັງຫຼິ້ນຢູ່ໃນພື້ນຫຼັງ"
-
-#: src/Widgets/Window.vala:78
-msgid ""
-"Click here to resume window. To quit Tuner, pause playback and close the "
-"window."
-msgstr "ຄລິກທີ່ນີ້ເພື່ອເປີດໜ້າຕ່າງຄືນໃໝ່. ເພື່ອປິດ Tuner, ໃຫ້ຢຸດການຫຼິ້ນ ແລະ ປິດໜ້າຕ່າງລົງ."
-
-#: src/Widgets/Window.vala:375
-msgid "Stop Playback requested"
-msgstr "ມີການຮ້ອງຂໍໃຫ້ຢຸດການຫຼິ້ນ"
-
-#: src/Widgets/Window.vala:645
-msgid "Save hearted tracks to a file?"
-msgstr "ບັນທຶກເພງທີ່ຖືກໃຈລົງໃນໄຟລ໌ຫຼືບໍ່?"
-
-#: src/Widgets/Window.vala:647
-msgid "_Don't Save"
-msgstr "_ບໍ່ບັນທຶກ"
-
-#. 20px padding on the right
-#. 20px padding on the right
-#. 20px padding on the right
-#: src/Widgets/base/AnimatedIcons.vala:511
-#: src/Widgets/base/AnimatedIcons.vala:517
-#, fuzzy
-msgid "Data Provider"
-msgstr "Data Provider"
-
-#: src/Widgets/base/AnimatedIcons.vala:517
-#, fuzzy
-msgid "Tags"
-msgstr "Tags"
-
-#: src/Widgets/base/StationListBoxContent.vala:32
-#, fuzzy
-msgid "Nothing here"
-msgstr "Nothing here"
-
-#: src/Widgets/base/StationListBoxContent.vala:33
-#, fuzzy
-msgid ""
-"Something went wrong loading radio stations data from station provider. "
-"Please try again later."
-msgstr ""
-"Something went wrong loading radio stations data from station provider. "
-"Please try again later."
-
-#: src/Widgets/base/StationListBoxContent.vala:46
-#, fuzzy
-msgid "No stations found"
-msgstr "No stations found"
-
-#: src/Widgets/base/StationListBoxContent.vala:47
-#, fuzzy
-msgid "Please try a different search term."
-msgstr "Please try a different search term."
+#~ msgid "Please try a different search term."
+#~ msgstr "Please try a different search term."
 
 #~ msgid "Most listened to Stations in the last 24 hours"
 #~ msgstr "ສະຖານີທີ່ມີຄົນຟັງຫຼາຍທີ່ສຸດໃນ 24 ຊົ່ວໂມງຜ່ານມາ"
