@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-17 19:23-0800\n"
-"PO-Revision-Date: 2026-12-03 19:39+0000\n"
+"PO-Revision-Date: 2026-12-03 21:02+0000\n"
 "Last-Translator: Masowick <masowick@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "de/>\n"
@@ -262,34 +262,31 @@ msgstr ""
 "wenn sie durch einen Netzwerkausfall gestoppt wurde"
 
 #: src/windows/MainWindow.vala:1004
-#, fuzzy
 msgid "Keep playing when the window is closed"
-msgstr "Keep playing when the window is closed"
+msgstr "Bei geschlossenem Fenster weiter abspielen"
 
 #: src/windows/MainWindow.vala:1005
-#, fuzzy
 msgid ""
 "If disabled, closing the window quits Tuner and stops playback instead of "
 "continuing to play in the background"
 msgstr ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
+"Falls deaktiviert, wird Tuner beim Schließen des Fensters beendet und die "
+"Wiedergabe gestoppt, anstatt im Hintergrund fortgesetzt zu werden"
 
 #: src/windows/MainWindow.vala:1007
-#, fuzzy
 msgid "Keep the computer awake while playing"
-msgstr "Keep the computer awake while playing"
+msgstr "Standby während der Wiedergabe verhindern"
 
 #: src/windows/MainWindow.vala:1008
-#, fuzzy
 msgid ""
 "If enabled, Tuner stops the computer suspending while a station plays, so it "
 "keeps playing with the screen locked. If disabled, the computer may suspend "
 "when idle and playback will stop"
 msgstr ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
+"Falls aktiviert, verhindert Tuner während der Wiedergabe eines Senders den "
+"Ruhezustand des Computers. Dadurch läuft die Wiedergabe auch bei gesperrtem "
+"Bildschirm weiter. Falls deaktiviert, kann der Computer bei Inaktivität in "
+"den Ruhezustand wechseln und die Wiedergabe wird beendet"
 
 #. Stream info: the options that refine it are indented beneath it
 #: src/windows/MainWindow.vala:1013
@@ -323,20 +320,18 @@ msgstr ""
 "enthalten sind"
 
 #: src/windows/MainWindow.vala:1021
-#, fuzzy
 msgid "Keep the image popup behind when it is sent back"
-msgstr "Keep the image popup behind when it is sent back"
+msgstr "Bild-Popup beim Versetzen in den Hintergrund dort belassen"
 
 #: src/windows/MainWindow.vala:1022
-#, fuzzy
 msgid ""
 "If you send the popup behind other windows (double click it), it stays there "
 "when its image changes or comes back after a station change, instead of "
 "coming to the front"
 msgstr ""
-"If you send the popup behind other windows (double click it), it stays there "
-"when its image changes or comes back after a station change, instead of "
-"coming to the front"
+"Wird das Popup hinter andere Fenster verschoben (per Doppelklick), bleibt es "
+"dort, wenn sich das Bild ändert oder nach einem Senderwechsel erneut "
+"erscheint, anstatt in den Vordergrund zu treten"
 
 #: src/windows/MainWindow.vala:1025
 msgid "Shrink title dynamically with the text"
@@ -390,22 +385,20 @@ msgstr "Datei wählen"
 
 #. The presentation layer's version is the main one
 #: src/windows/MainWindow.vala:1105
-#, fuzzy
 msgid "Find & listen to Internet radio stations"
-msgstr "Find & listen to Internet radio stations"
+msgstr "Internetradiosender suchen und anhören"
 
 #. TRANSLATORS: The two %s are version numbers
 #: src/windows/MainWindow.vala:1107
-#, c-format, fuzzy
+#, c-format
 msgid ""
 "Tuner GTK4 v%s\n"
 "Tuner core v%s"
 msgstr ""
 "Tuner GTK4 v%s\n"
-"Tuner core v%s"
+"Tuner Core v%s"
 
 #: src/windows/MainWindow.vala:1129
-#, fuzzy
 msgid ""
 "Copyright © 2020-2024 Louis Brauer\n"
 "Copyright © 2024 technosf https://github.com/technosf"
@@ -414,27 +407,23 @@ msgstr ""
 "Copyright © 2024 technosf https://github.com/technosf"
 
 #: src/windows/MainWindow.vala:1147
-#, fuzzy
 msgid "Tuner on Github"
-msgstr "Tuner on Github"
+msgstr "Tuner auf Github"
 
 #: src/windows/MainWindow.vala:1171
-#, fuzzy
 msgid "An error occurred during playback."
-msgstr "An error occurred during playback."
+msgstr "Bei der Wiedergabe ist ein Fehler aufgetreten."
 
 #. TRANSLATORS: Window title: the app name before the name of the playing station
 #: src/windows/MainWindow.vala:1211
-#, fuzzy
 msgid "Tuner: "
 msgstr "Tuner: "
 
 #. TRANSLATORS: First entry of the country drop-down: no country chosen
 #: src/windows/MainWindow.vala:1295
-#, fuzzy
 msgctxt "country drop-down"
 msgid "Country"
-msgstr "Country"
+msgstr "Land"
 
 #: src/windows/MainWindow.vala:1350 src/windows/MainWindow.vala:1882
 msgid "Stations to Discover"
@@ -442,24 +431,22 @@ msgstr "Zu entdeckende Sender"
 
 #. TRANSLATORS: Heading; %d is the number of starred stations
 #: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1540
-#, fuzzy
 msgid "No starred stations yet"
-msgstr "No starred stations yet"
+msgstr "Noch keine favorisierten Sender vorhanden"
 
 #. TRANSLATORS: Heading; %d is the number of starred stations
 #: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1546
-#, c-format, fuzzy
+#, c-format
 msgid "Starred by You:  %d"
-msgstr "Starred by You:  %d"
+msgstr "Eigene Favoriten:  %d"
 
 #: src/windows/MainWindow.vala:1462 src/windows/MainWindow.vala:1464
 msgid "Trending Stations in the last 24 hours"
 msgstr "Sender im Trend der letzten 24 Stunden"
 
 #: src/windows/MainWindow.vala:1469 src/windows/MainWindow.vala:1471
-#, fuzzy
 msgid "Most listened to Stations"
-msgstr "Most listened to Stations"
+msgstr "Meistgehörte Sender"
 
 #. TRANSLATORS: Heading; %s is the text that was searched for
 #: src/windows/MainWindow.vala:1481 src/windows/MainWindow.vala:1883
@@ -467,110 +454,95 @@ msgid "Search Results"
 msgstr "Suchergebnisse"
 
 #: src/windows/MainWindow.vala:1481
-#, c-format, fuzzy
+#, c-format
 msgid "Search Results: '%s'"
-msgstr "Search Results: '%s'"
+msgstr "Suchergebnisse: „%s“"
 
 #: src/windows/MainWindow.vala:1503
-#, fuzzy
 msgid "No search result yet..."
-msgstr "No search result yet..."
+msgstr "Noch keine Suchergebnisse …"
 
 #. TRANSLATORS: Heading; the first %d is how many starred stations match the filter, the second how many are starred
 #: src/windows/MainWindow.vala:1543
-#, c-format, fuzzy
+#, c-format
 msgid "Starred by You:  %d of %d"
-msgstr "Starred by You:  %d of %d"
+msgstr "Eigene Favoriten:  %d von %d"
 
 #. TRANSLATORS: Tooltip of a tag; %u is the number of stations with that tag
 #: src/windows/MainWindow.vala:1574
-#, c-format, fuzzy
+#, c-format
 msgid "%u station"
 msgid_plural "%u stations"
-msgstr[0] "%u station"
-msgstr[1] "%u stations"
+msgstr[0] "%u Sender"
+msgstr[1] "%u Sender"
 
 #: src/windows/MainWindow.vala:1614
-#, fuzzy
 msgid "Copied to clipboard"
-msgstr "Copied to clipboard"
+msgstr "In die Zwischenablage kopiert"
 
 #: src/windows/MainWindow.vala:1693
-#, fuzzy
 msgid "No saved searches yet..."
-msgstr "No saved searches yet..."
+msgstr "Noch keine gespeicherten Suchanfragen …"
 
 #. TRANSLATORS: Follows a heading, as in "Search Results:  No Stations"
 #: src/windows/MainWindow.vala:1929
-#, fuzzy
 msgid "No Stations"
-msgstr "No Stations"
+msgstr "Keine Sender"
 
 #. TRANSLATORS: Follows a heading, as in "Search Results:  the directory did not answer"
 #: src/windows/MainWindow.vala:1936
-#, fuzzy
 msgid "the directory did not answer"
-msgstr "the directory did not answer"
+msgstr "das Verzeichnis hat nicht geantwortet"
 
 #. TRANSLATORS: %d is the longest note allowed
 #: src/windows/NoteWindow.vala:39
-#, c-format, fuzzy
+#, c-format
 msgid "Up to %d characters. Empty removes the note."
-msgstr "Up to %d characters. Empty removes the note."
+msgstr "Bis zu %d Zeichen. Ein leeres Feld entfernt die Notiz."
 
 #. TRANSLATORS: Buttons of the confirmation dialog
 #: src/windows/NoteWindow.vala:43 src/widgets/HistoryButton.vala:265
-#, fuzzy
 msgctxt "button"
 msgid "Cancel"
-msgstr "Cancel"
+msgstr "Abbrechen"
 
 #: src/windows/NoteWindow.vala:46
-#, fuzzy
 msgctxt "button"
 msgid "Save"
-msgstr "Save"
+msgstr "Speichern"
 
 #: src/windows/PreferencesWindow.vala:36
-#, fuzzy
 msgid "Play the last station when Tuner starts"
-msgstr "Play the last station when Tuner starts"
+msgstr "Beim Start von Tuner den letzten Sender abspielen"
 
 #: src/windows/PreferencesWindow.vala:37
-#, fuzzy
 msgid "Start on the starred stations"
-msgstr "Start on the starred stations"
+msgstr "In den favorisierten Sendern starten"
 
 #: src/windows/PreferencesWindow.vala:38
-#, fuzzy
 msgid "Keep the computer from suspending while playing"
-msgstr "Keep the computer from suspending while playing"
+msgstr "Ruhezustand des Computers während der Wiedergabe verhindern"
 
 #: src/windows/PreferencesWindow.vala:39
-#, fuzzy
 msgid "Restart playback when the network returns"
-msgstr "Restart playback when the network returns"
+msgstr "Wiedergabe bei erneuter Netzwerkverbindung neu starten"
 
 #: src/windows/PreferencesWindow.vala:40
-#, fuzzy
 msgid "Do not send listens and votes to the directory"
-msgstr "Do not send listens and votes to the directory"
+msgstr "Wiedergaben und Bewertungen nicht an das Verzeichnis senden"
 
 #: src/windows/PreferencesWindow.vala:41
-#, fuzzy
 msgid "Keep hearted tracks for All Time"
-msgstr "Keep hearted tracks for All Time"
+msgstr "Mit Herz markierte Titel in „Für immer“ behalten"
 
 #: src/windows/PreferencesWindow.vala:67
-#, fuzzy
 msgid "These settings are shared with the GTK3 app."
-msgstr "These settings are shared with the GTK3 app."
+msgstr "Diese Einstellungen werden mit der GTK3-App geteilt."
 
 #: src/windows/PreferencesWindow.vala:72
-#, fuzzy
 msgctxt "button"
 msgid "Close"
-msgstr "Close"
+msgstr "Schließen"
 
 #: src/windows/ShareStreamWindow.vala:50 src/widgets/StationRow.vala:359
 msgid "Share stream URI"
@@ -611,16 +583,14 @@ msgstr "Tracks"
 
 #. TRANSLATORS: History summary tile: the number of stations played this session
 #: src/widgets/HistoryButton.vala:129
-#, fuzzy
 msgctxt "history summary"
 msgid "Stations"
-msgstr "Stations"
+msgstr "Sender"
 
 #. TRANSLATORS: History summary tile: the number of tracks marked with a heart this session
 #: src/widgets/HistoryButton.vala:131
-#, fuzzy
 msgid "Hearted"
-msgstr "Hearted"
+msgstr "Mit Herz"
 
 #. The same kind of tile as the other three, so it is the same size; a click switches the list
 #. TRANSLATORS: History summary tile that shows the hearted tracks kept for all time
@@ -629,9 +599,8 @@ msgid "All Time ♥"
 msgstr "Für immer ♥"
 
 #: src/widgets/HistoryButton.vala:135
-#, fuzzy
 msgid "Hearted tracks saved for All Time"
-msgstr "Hearted tracks saved for All Time"
+msgstr "Mit Herz markierte Titel unter „Für immer“ gespeichert"
 
 #: src/widgets/HistoryButton.vala:151 src/widgets/HistoryButton.vala:293
 msgid "Copy history to clipboard"
@@ -647,13 +616,12 @@ msgstr "Gesamte Wiedergabezeit"
 
 #. The two lists; only the visible one sizes the popover
 #: src/widgets/HistoryButton.vala:180
-#, fuzzy
 msgid ""
 "No tracks yet this session. Click All Time ♥ above to see your hearted "
 "tracks."
 msgstr ""
-"No tracks yet this session. Click All Time ♥ above to see your hearted "
-"tracks."
+"Noch keine Titel in dieser Sitzung. Oben auf „Für immer ♥“ klicken, um die "
+"mit Herz markierten Titel anzuzeigen."
 
 #. The All Time list is permanent, so confirm before wiping it
 #: src/widgets/HistoryButton.vala:262
@@ -667,10 +635,9 @@ msgstr ""
 "immer“ entfernt."
 
 #: src/widgets/HistoryButton.vala:265
-#, fuzzy
 msgctxt "button"
 msgid "Clear"
-msgstr "Clear"
+msgstr "Leeren"
 
 #: src/widgets/HistoryButton.vala:293
 msgid "Copy All Time list to clipboard"
@@ -682,12 +649,11 @@ msgstr "„Für immer“-Liste löschen"
 
 #: src/widgets/HistoryButton.vala:295
 msgid "Total All Time play time"
-msgstr "Gesamtspieldauer  der „Für immer“-Liste"
+msgstr "Gesamtspieldauer der „Für immer“-Liste"
 
 #: src/widgets/HistoryButton.vala:458
-#, fuzzy
 msgid "Remove from All Time"
-msgstr "Remove from All Time"
+msgstr "Aus „Für immer“ entfernen"
 
 #: src/widgets/HistoryButton.vala:572
 msgid "Search for track on MusicBrainz"
@@ -695,14 +661,12 @@ msgstr "Titel auf MusicBrainz suchen"
 
 #. TRANSLATORS: Followed by the reason the station could not be played
 #: src/widgets/StationRow.vala:307
-#, fuzzy
 msgid "Could not play: "
-msgstr "Could not play: "
+msgstr "Wiedergabe nicht möglich: "
 
 #: src/widgets/StationRow.vala:307
-#, fuzzy
 msgid "Could not play"
-msgstr "Could not play"
+msgstr "Wiedergabe nicht möglich"
 
 #: src/widgets/StationRow.vala:342
 msgid "Station info updated Online - View changes"
@@ -725,26 +689,22 @@ msgid "Add Note"
 msgstr "Notiz hinzufügen"
 
 #: src/widgets/StationRow.vala:371
-#, fuzzy
 msgid "☆ Unstar this station"
-msgstr "☆ Unstar this station"
+msgstr "☆ Sender aus Favoriten entfernen"
 
 #: src/widgets/StationRow.vala:371
-#, fuzzy
 msgid "★ Star this station"
-msgstr "★ Star this station"
+msgstr "★ Sender zu Favoriten hinzufügen"
 
 #. TRANSLATORS: Button that removes a saved search from the list
 #: src/widgets/StationRow.vala:500
-#, fuzzy
 msgctxt "saved search"
 msgid "Remove"
-msgstr "Remove"
+msgstr "Entfernen"
 
 #: subprojects/tuner-core/src/Models/History.vala:127
-#, fuzzy
 msgid "Unknown Track"
-msgstr "Unknown Track"
+msgstr "Unbekannter Titel"
 
 #. listen
 #. Count once per day
@@ -759,9 +719,9 @@ msgstr "Sender nicht mehr im Index"
 
 #. TRANSLATORS: Station popularity. The three %d are the number of votes, the number of clicks and the click trend. Keep the tabs
 #: subprojects/tuner-core/src/Models/Station.vala:420
-#, c-format, fuzzy
+#, c-format
 msgid "Votes: %d\t Clicks: %d\t Trend: %d"
-msgstr "Votes: %d\t Clicks: %d\t Trend: %d"
+msgstr "Stimmen: %d\t Klicks: %d\t Trend: %d"
 
 #. TRANSLATORS: Station summary. %s is the date the station was last played (or a dash), %d the number of days it was played. Keep the tab
 #: subprojects/tuner-core/src/Models/Station.vala:464
