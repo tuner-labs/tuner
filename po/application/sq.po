@@ -9,9 +9,8 @@ msgstr ""
 "Project-Id-Version: application\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-10 02:27+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"PO-Revision-Date: 2026-11-06 20:31+0000\n"
+"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Albanian <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "sq/>\n"
 "Language: sq\n"
@@ -198,8 +197,9 @@ msgid "Encoded by"
 msgstr "Encoded by"
 
 #: src/Models/StreamMetadata.vala:52
+#, fuzzy
 msgid "Private Data"
-msgstr "Të dhënat personale"
+msgstr "Private Data"
 
 #: src/Models/StreamMetadata.vala:53
 #, fuzzy
@@ -222,16 +222,19 @@ msgid "Date Time"
 msgstr "Date Time"
 
 #: src/Models/StreamMetadata.vala:57
+#, fuzzy
 msgid "Copyright"
-msgstr "E drejta e autorit"
+msgstr "Copyright"
 
 #: src/Models/StreamMetadata.vala:58
+#, fuzzy
 msgid "Publisher"
-msgstr "Botues"
+msgstr "Publisher"
 
 #: src/Models/StreamMetadata.vala:59
+#, fuzzy
 msgid "Comment"
-msgstr "Komente"
+msgstr "Comment"
 
 #: src/Models/StreamMetadata.vala:60
 #, fuzzy
@@ -343,8 +346,9 @@ msgid "Latest Search"
 msgstr "Latest Search"
 
 #: src/Widgets/Display.vala:624
+#, fuzzy
 msgid "Search Results"
-msgstr "Rezultatet e kërkimit"
+msgstr "Search Results"
 
 #: src/Widgets/Display.vala:626
 #, fuzzy
@@ -703,8 +707,9 @@ msgstr "_Anulo"
 
 #: src/Widgets/PreferencesPopover.vala:279 src/Widgets/Window.vala:648
 #: src/Widgets/Window.vala:660
+#, fuzzy
 msgid "_Save"
-msgstr "_Ruaj"
+msgstr "_Save"
 
 #. warning("Error: $(e.message)");
 #: src/Widgets/PreferencesPopover.vala:300
@@ -840,8 +845,9 @@ msgid "Save hearted tracks to a file?"
 msgstr "Save hearted tracks to a file?"
 
 #: src/Widgets/Window.vala:647
+#, fuzzy
 msgid "_Don't Save"
-msgstr "Mos Ruaj"
+msgstr "_Don't Save"
 
 #. 20px padding on the right
 #. 20px padding on the right

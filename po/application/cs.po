@@ -9,9 +9,8 @@ msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner 2.0.1-beta.2\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-10 02:26+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"PO-Revision-Date: 2026-11-06 20:30+0000\n"
+"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Czech <https://hosted.weblate.org/projects/tuner/tuner-ui/cs/>"
 "\n"
 "Language: cs\n"
@@ -201,16 +200,19 @@ msgid "Copyright"
 msgstr "Copyright"
 
 #: src/Models/StreamMetadata.vala:58
+#, fuzzy
 msgid "Publisher"
-msgstr "Vydavatel"
+msgstr "Publisher"
 
 #: src/Models/StreamMetadata.vala:59
+#, fuzzy
 msgid "Comment"
-msgstr "Komentář"
+msgstr "Comment"
 
 #: src/Models/StreamMetadata.vala:60
+#, fuzzy
 msgid "Language Code"
-msgstr "Jazykový kód"
+msgstr "Language Code"
 
 #.
 #. Create and configure play button
@@ -342,8 +344,9 @@ msgid "Heart current track in history"
 msgstr "Srdeční proudová dráha v historii"
 
 #: src/Widgets/HistoryButton.vala:161
+#, fuzzy
 msgid "Tracks"
-msgstr "Spoje"
+msgstr "Tracks"
 
 #: src/Widgets/HistoryButton.vala:162 src/Widgets/base/AnimatedIcons.vala:517
 msgid "Stations"
@@ -370,8 +373,9 @@ msgid "Copy history to clipboard"
 msgstr "Copy history to clipboard"
 
 #: src/Widgets/HistoryButton.vala:187 src/Widgets/HistoryButton.vala:340
+#, fuzzy
 msgid "Clear history"
-msgstr "Smazat historii"
+msgstr "Clear history"
 
 #: src/Widgets/HistoryButton.vala:202 src/Widgets/HistoryButton.vala:341
 #, fuzzy
@@ -389,12 +393,14 @@ msgid "This permanently removes all hearted tracks saved for All Time."
 msgstr "This permanently removes all hearted tracks saved for All Time."
 
 #: src/Widgets/HistoryButton.vala:312 src/Widgets/StationNoteWindow.vala:82
+#, fuzzy
 msgid "Cancel"
-msgstr "Zrušit"
+msgstr "Cancel"
 
 #: src/Widgets/HistoryButton.vala:313
+#, fuzzy
 msgid "Clear"
-msgstr "Vymazat"
+msgstr "Clear"
 
 #: src/Widgets/HistoryButton.vala:339
 #, fuzzy
@@ -431,8 +437,9 @@ msgid "Stream Metadata"
 msgstr "Streamovat metadata"
 
 #: src/Widgets/PlayingStationInfo.vala:487
+#, fuzzy
 msgid "Copied to clipboard"
-msgstr "Zkopírováno do schránky"
+msgstr "Copied to clipboard"
 
 #: src/Widgets/PreferencesPopover.vala:28
 msgid "About"
@@ -695,8 +702,9 @@ msgstr "Navštivte webové stránky"
 #. Note: the user's own text on a starred station
 #: src/Widgets/StationContextMenu.vala:104
 #: src/Widgets/StationContextMenu.vala:169
+#, fuzzy
 msgid "Add Note"
-msgstr "Přidat poznámku"
+msgstr "Add Note"
 
 #. warning (@"Unable to open website: $(e.message)");
 #: src/Widgets/StationContextMenu.vala:146
@@ -704,8 +712,9 @@ msgid "Unable to open website"
 msgstr "Nelze otevřít webové stránky"
 
 #: src/Widgets/StationContextMenu.vala:169
+#, fuzzy
 msgid "Edit Note"
-msgstr "Upravit poznámku"
+msgstr "Edit Note"
 
 #. item.label = _station.starred ? Application.UNSTAR_CHAR + _("Unstar this station") : Application.STAR_CHAR + _("Star this station");
 #: src/Widgets/StationContextMenu.vala:191
@@ -718,8 +727,9 @@ msgid "Station Note"
 msgstr "Station Note"
 
 #: src/Widgets/StationNoteWindow.vala:85
+#, fuzzy
 msgid "Save"
-msgstr "Uložit"
+msgstr "Save"
 
 #: src/Widgets/StationNoteWindow.vala:96
 #, fuzzy

@@ -9,9 +9,8 @@ msgstr ""
 "Project-Id-Version: application\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-06 12:11-0800\n"
-"PO-Revision-Date: 2026-11-11 02:51+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"PO-Revision-Date: 2026-11-06 20:31+0000\n"
+"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Filipino <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "fil/>\n"
 "Language: fil\n"
@@ -50,8 +49,9 @@ msgid "Last Played: %s\tPlays: %d"
 msgstr "Last Played: %s\tPlays: %d"
 
 #: src/Models/Station.vala:490
+#, fuzzy
 msgid "Changes"
-msgstr "Mga pagbabago"
+msgstr "Changes"
 
 #: src/Models/Station.vala:491
 #, fuzzy
@@ -397,8 +397,9 @@ msgid "Heart current track in history"
 msgstr "Heart current track in history"
 
 #: src/Widgets/HistoryButton.vala:161
+#, fuzzy
 msgid "Tracks"
-msgstr "Mga track"
+msgstr "Tracks"
 
 #: src/Widgets/HistoryButton.vala:162 src/Widgets/base/AnimatedIcons.vala:517
 #, fuzzy
@@ -446,12 +447,14 @@ msgid "This permanently removes all hearted tracks saved for All Time."
 msgstr "This permanently removes all hearted tracks saved for All Time."
 
 #: src/Widgets/HistoryButton.vala:312 src/Widgets/StationNoteWindow.vala:82
+#, fuzzy
 msgid "Cancel"
-msgstr "Kanselahin"
+msgstr "Cancel"
 
 #: src/Widgets/HistoryButton.vala:313
+#, fuzzy
 msgid "Clear"
-msgstr "I-clear"
+msgstr "Clear"
 
 #: src/Widgets/HistoryButton.vala:339
 #, fuzzy
@@ -489,8 +492,9 @@ msgid "Stream Metadata"
 msgstr "Stream Metadata"
 
 #: src/Widgets/PlayingStationInfo.vala:487
+#, fuzzy
 msgid "Copied to clipboard"
-msgstr "Kinopya sa clipboard"
+msgstr "Copied to clipboard"
 
 #: src/Widgets/PreferencesPopover.vala:28
 msgid "About"
@@ -810,8 +814,9 @@ msgid "Station Note"
 msgstr "Station Note"
 
 #: src/Widgets/StationNoteWindow.vala:85
+#, fuzzy
 msgid "Save"
-msgstr "I-save"
+msgstr "Save"
 
 #: src/Widgets/StationNoteWindow.vala:96
 #, fuzzy
@@ -863,8 +868,9 @@ msgid "Data Provider"
 msgstr "Data Provider"
 
 #: src/Widgets/base/AnimatedIcons.vala:517
+#, fuzzy
 msgid "Tags"
-msgstr "Mga Tag"
+msgstr "Tags"
 
 #: src/Widgets/base/StationListBoxContent.vala:32
 #, fuzzy

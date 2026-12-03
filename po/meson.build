@@ -30,7 +30,7 @@ subdir('extra') # Generate .po from the .pot, if needed
 message('Scanning gettext resources...') 
 
 
-i18n.gettext(meson.project_name(),
+i18n.gettext('io.github.tuner_labs.tuner',
   preset: 'glib',
   install: true
 )
