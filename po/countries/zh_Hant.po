@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: countries\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 12:00-0800\n"
+"POT-Creation-Date: 2026-11-17 15:53-0800\n"
 "PO-Revision-Date: 2026-03-16 08:48+0000\n"
 "Last-Translator: technosf <535060+technosf@users.noreply.github.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
@@ -19,2190 +19,2190 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Weblate 5.17-dev\n"
 
-#: src/Models/Countries.vala:29
+#: subprojects/tuner-core/src/Models/Countries.vala:29
 msgctxt "Countries"
 msgid "Afghanistan"
 msgstr "阿富汗"
 
-#: src/Models/Countries.vala:30
+#: subprojects/tuner-core/src/Models/Countries.vala:30
 msgctxt "Countries"
 msgid "Aland Islands"
 msgstr "奧蘭群島"
 
-#: src/Models/Countries.vala:31
+#: subprojects/tuner-core/src/Models/Countries.vala:31
 msgctxt "Countries"
 msgid "Albania"
 msgstr "阿爾巴尼亞"
 
-#: src/Models/Countries.vala:32
+#: subprojects/tuner-core/src/Models/Countries.vala:32
 msgctxt "Countries"
 msgid "Algeria"
 msgstr "阿爾及利亞"
 
-#: src/Models/Countries.vala:33
+#: subprojects/tuner-core/src/Models/Countries.vala:33
 msgctxt "Countries"
 msgid "American Samoa"
 msgstr "美屬薩摩亞"
 
-#: src/Models/Countries.vala:34
+#: subprojects/tuner-core/src/Models/Countries.vala:34
 msgctxt "Countries"
 msgid "Andorra"
 msgstr "安道爾"
 
-#: src/Models/Countries.vala:35
+#: subprojects/tuner-core/src/Models/Countries.vala:35
 msgctxt "Countries"
 msgid "Angola"
 msgstr "安哥拉"
 
-#: src/Models/Countries.vala:36
+#: subprojects/tuner-core/src/Models/Countries.vala:36
 msgctxt "Countries"
 msgid "Anguilla"
 msgstr "安圭拉"
 
-#: src/Models/Countries.vala:37
+#: subprojects/tuner-core/src/Models/Countries.vala:37
 msgctxt "Countries"
 msgid "Antarctica"
 msgstr "南極洲"
 
-#: src/Models/Countries.vala:38
+#: subprojects/tuner-core/src/Models/Countries.vala:38
 msgctxt "Countries"
 msgid "Antigua and Barbuda"
 msgstr "安提瓜和巴布達"
 
-#: src/Models/Countries.vala:39
+#: subprojects/tuner-core/src/Models/Countries.vala:39
 msgctxt "Countries"
 msgid "Argentina"
 msgstr "阿根廷"
 
-#: src/Models/Countries.vala:40
+#: subprojects/tuner-core/src/Models/Countries.vala:40
 msgctxt "Countries"
 msgid "Armenia"
 msgstr "亞美尼亞"
 
-#: src/Models/Countries.vala:41
+#: subprojects/tuner-core/src/Models/Countries.vala:41
 msgctxt "Countries"
 msgid "Aruba"
 msgstr "阿魯巴"
 
-#: src/Models/Countries.vala:42
+#: subprojects/tuner-core/src/Models/Countries.vala:42
 msgctxt "Countries"
 msgid "Australia"
 msgstr "澳洲"
 
-#: src/Models/Countries.vala:43
+#: subprojects/tuner-core/src/Models/Countries.vala:43
 msgctxt "Countries"
 msgid "Austria"
 msgstr "奧地利"
 
-#: src/Models/Countries.vala:44
+#: subprojects/tuner-core/src/Models/Countries.vala:44
 msgctxt "Countries"
 msgid "Azerbaijan"
 msgstr "阿塞拜疆"
 
-#: src/Models/Countries.vala:45
+#: subprojects/tuner-core/src/Models/Countries.vala:45
 msgctxt "Countries"
 msgid "Bahamas"
 msgstr "巴哈馬"
 
-#: src/Models/Countries.vala:46
+#: subprojects/tuner-core/src/Models/Countries.vala:46
 msgctxt "Countries"
 msgid "Bahrain"
 msgstr "巴林"
 
-#: src/Models/Countries.vala:47
+#: subprojects/tuner-core/src/Models/Countries.vala:47
 msgctxt "Countries"
 msgid "Bangladesh"
 msgstr "孟加拉"
 
-#: src/Models/Countries.vala:48
+#: subprojects/tuner-core/src/Models/Countries.vala:48
 msgctxt "Countries"
 msgid "Barbados"
 msgstr "巴巴多斯"
 
-#: src/Models/Countries.vala:49
+#: subprojects/tuner-core/src/Models/Countries.vala:49
 msgctxt "Countries"
 msgid "Belarus"
 msgstr "白俄羅斯"
 
-#: src/Models/Countries.vala:50
+#: subprojects/tuner-core/src/Models/Countries.vala:50
 msgctxt "Countries"
 msgid "Belgium"
 msgstr "比利時"
 
-#: src/Models/Countries.vala:51
+#: subprojects/tuner-core/src/Models/Countries.vala:51
 msgctxt "Countries"
 msgid "Belize"
 msgstr "伯利茲"
 
-#: src/Models/Countries.vala:52
+#: subprojects/tuner-core/src/Models/Countries.vala:52
 msgctxt "Countries"
 msgid "Benin"
 msgstr "貝寧"
 
-#: src/Models/Countries.vala:53
+#: subprojects/tuner-core/src/Models/Countries.vala:53
 msgctxt "Countries"
 msgid "Bermuda"
 msgstr "百慕大群島"
 
-#: src/Models/Countries.vala:54
+#: subprojects/tuner-core/src/Models/Countries.vala:54
 msgctxt "Countries"
 msgid "Bhutan"
 msgstr "不丹"
 
-#: src/Models/Countries.vala:55
+#: subprojects/tuner-core/src/Models/Countries.vala:55
 msgctxt "Countries"
 msgid "Bolivia"
 msgstr "玻利維亞"
 
-#: src/Models/Countries.vala:56
+#: subprojects/tuner-core/src/Models/Countries.vala:56
 msgctxt "Countries"
 msgid "Bonaire, Sint Eustatius and Saba"
 msgstr "博內爾島，聖尤斯特歇斯島和薩巴"
 
-#: src/Models/Countries.vala:57
+#: subprojects/tuner-core/src/Models/Countries.vala:57
 msgctxt "Countries"
 msgid "Bosnia and Herzegovina"
 msgstr "波斯尼亞和黑塞哥維那"
 
-#: src/Models/Countries.vala:58
+#: subprojects/tuner-core/src/Models/Countries.vala:58
 msgctxt "Countries"
 msgid "Botswana"
 msgstr "博茨瓦納"
 
-#: src/Models/Countries.vala:59
+#: subprojects/tuner-core/src/Models/Countries.vala:59
 msgctxt "Countries"
 msgid "Bouvet Island"
 msgstr "羅得島"
 
-#: src/Models/Countries.vala:60
+#: subprojects/tuner-core/src/Models/Countries.vala:60
 msgctxt "Countries"
 msgid "Brazil"
 msgstr "巴西"
 
-#: src/Models/Countries.vala:61
+#: subprojects/tuner-core/src/Models/Countries.vala:61
 msgctxt "Countries"
 msgid "British Indian Ocean Territory"
 msgstr "英屬印度洋領地"
 
-#: src/Models/Countries.vala:62
+#: subprojects/tuner-core/src/Models/Countries.vala:62
 msgctxt "Countries"
 msgid "Brunei Darussalam"
 msgstr "汶萊"
 
-#: src/Models/Countries.vala:63
+#: subprojects/tuner-core/src/Models/Countries.vala:63
 msgctxt "Countries"
 msgid "Bulgaria"
 msgstr "保加利亞"
 
-#: src/Models/Countries.vala:64
+#: subprojects/tuner-core/src/Models/Countries.vala:64
 msgctxt "Countries"
 msgid "Burkina Faso"
 msgstr "布基納法索"
 
-#: src/Models/Countries.vala:65
+#: subprojects/tuner-core/src/Models/Countries.vala:65
 msgctxt "Countries"
 msgid "Burundi"
 msgstr "布隆迪"
 
-#: src/Models/Countries.vala:66
+#: subprojects/tuner-core/src/Models/Countries.vala:66
 msgctxt "Countries"
 msgid "Cabo Verde"
 msgstr "維德角"
 
-#: src/Models/Countries.vala:67
+#: subprojects/tuner-core/src/Models/Countries.vala:67
 msgctxt "Countries"
 msgid "Cambodia"
 msgstr "柬埔寨"
 
-#: src/Models/Countries.vala:68
+#: subprojects/tuner-core/src/Models/Countries.vala:68
 msgctxt "Countries"
 msgid "Cameroon"
 msgstr "喀麥隆"
 
-#: src/Models/Countries.vala:69
+#: subprojects/tuner-core/src/Models/Countries.vala:69
 msgctxt "Countries"
 msgid "Canada"
 msgstr "加拿大"
 
-#: src/Models/Countries.vala:70
+#: subprojects/tuner-core/src/Models/Countries.vala:70
 msgctxt "Countries"
 msgid "Cayman Islands"
 msgstr "開曼群島"
 
-#: src/Models/Countries.vala:71
+#: subprojects/tuner-core/src/Models/Countries.vala:71
 msgctxt "Countries"
 msgid "Central African Republic"
 msgstr "中非共和國"
 
-#: src/Models/Countries.vala:72
+#: subprojects/tuner-core/src/Models/Countries.vala:72
 msgctxt "Countries"
 msgid "Chad"
 msgstr "查德"
 
-#: src/Models/Countries.vala:73
+#: subprojects/tuner-core/src/Models/Countries.vala:73
 msgctxt "Countries"
 msgid "Chile"
 msgstr "智利"
 
-#: src/Models/Countries.vala:74
+#: subprojects/tuner-core/src/Models/Countries.vala:74
 msgctxt "Countries"
 msgid "China"
 msgstr "中國"
 
-#: src/Models/Countries.vala:75
+#: subprojects/tuner-core/src/Models/Countries.vala:75
 msgctxt "Countries"
 msgid "Christmas Island"
 msgstr "聖誕島"
 
-#: src/Models/Countries.vala:76
+#: subprojects/tuner-core/src/Models/Countries.vala:76
 msgctxt "Countries"
 msgid "Cocos (Keeling) Islands"
 msgstr "科科斯(基林)群島"
 
-#: src/Models/Countries.vala:77
+#: subprojects/tuner-core/src/Models/Countries.vala:77
 msgctxt "Countries"
 msgid "Colombia"
 msgstr "哥倫比亞"
 
-#: src/Models/Countries.vala:78
+#: subprojects/tuner-core/src/Models/Countries.vala:78
 msgctxt "Countries"
 msgid "Comoros"
 msgstr "科摩羅群島"
 
-#: src/Models/Countries.vala:79
+#: subprojects/tuner-core/src/Models/Countries.vala:79
 msgctxt "Countries"
 msgid "Congo"
 msgstr "剛果"
 
-#: src/Models/Countries.vala:80
+#: subprojects/tuner-core/src/Models/Countries.vala:80
 msgctxt "Countries"
 msgid "Congo, Democratic Republic of the"
 msgstr "剛果民主共和國"
 
-#: src/Models/Countries.vala:81
+#: subprojects/tuner-core/src/Models/Countries.vala:81
 msgctxt "Countries"
 msgid "Cook Islands"
 msgstr "庫克群島"
 
-#: src/Models/Countries.vala:82
+#: subprojects/tuner-core/src/Models/Countries.vala:82
 msgctxt "Countries"
 msgid "Costa Rica"
 msgstr "哥斯達黎加"
 
-#: src/Models/Countries.vala:83
+#: subprojects/tuner-core/src/Models/Countries.vala:83
 msgctxt "Countries"
 msgid "Cote d'Ivoire"
 msgstr "科特迪瓦"
 
-#: src/Models/Countries.vala:84
+#: subprojects/tuner-core/src/Models/Countries.vala:84
 msgctxt "Countries"
 msgid "Croatia"
 msgstr "克羅地亞"
 
-#: src/Models/Countries.vala:85
+#: subprojects/tuner-core/src/Models/Countries.vala:85
 msgctxt "Countries"
 msgid "Cuba"
 msgstr "古巴"
 
-#: src/Models/Countries.vala:86
+#: subprojects/tuner-core/src/Models/Countries.vala:86
 msgctxt "Countries"
 msgid "Curacao"
 msgstr "庫拉索"
 
-#: src/Models/Countries.vala:87
+#: subprojects/tuner-core/src/Models/Countries.vala:87
 msgctxt "Countries"
 msgid "Cyprus"
 msgstr "塞浦路斯"
 
-#: src/Models/Countries.vala:88
+#: subprojects/tuner-core/src/Models/Countries.vala:88
 msgctxt "Countries"
 msgid "Czechia"
 msgstr "捷克"
 
-#: src/Models/Countries.vala:89
+#: subprojects/tuner-core/src/Models/Countries.vala:89
 msgctxt "Countries"
 msgid "Denmark"
 msgstr "丹麥"
 
-#: src/Models/Countries.vala:90
+#: subprojects/tuner-core/src/Models/Countries.vala:90
 msgctxt "Countries"
 msgid "Djibouti"
 msgstr "吉布提"
 
-#: src/Models/Countries.vala:91
+#: subprojects/tuner-core/src/Models/Countries.vala:91
 msgctxt "Countries"
 msgid "Dominica"
 msgstr "多米尼加"
 
-#: src/Models/Countries.vala:92
+#: subprojects/tuner-core/src/Models/Countries.vala:92
 msgctxt "Countries"
 msgid "Dominican Republic"
 msgstr "多米尼加共和國"
 
-#: src/Models/Countries.vala:93
+#: subprojects/tuner-core/src/Models/Countries.vala:93
 msgctxt "Countries"
 msgid "Ecuador"
 msgstr "厄瓜多爾"
 
-#: src/Models/Countries.vala:94
+#: subprojects/tuner-core/src/Models/Countries.vala:94
 msgctxt "Countries"
 msgid "Egypt"
 msgstr "埃及"
 
-#: src/Models/Countries.vala:95
+#: subprojects/tuner-core/src/Models/Countries.vala:95
 msgctxt "Countries"
 msgid "El Salvador"
 msgstr "薩爾瓦多"
 
-#: src/Models/Countries.vala:96
+#: subprojects/tuner-core/src/Models/Countries.vala:96
 msgctxt "Countries"
 msgid "Equatorial Guinea"
 msgstr "赤道幾內亞"
 
-#: src/Models/Countries.vala:97
+#: subprojects/tuner-core/src/Models/Countries.vala:97
 msgctxt "Countries"
 msgid "Eritrea"
 msgstr "厄立特裡亞"
 
-#: src/Models/Countries.vala:98
+#: subprojects/tuner-core/src/Models/Countries.vala:98
 msgctxt "Countries"
 msgid "Estonia"
 msgstr "愛沙尼亞"
 
-#: src/Models/Countries.vala:99
+#: subprojects/tuner-core/src/Models/Countries.vala:99
 msgctxt "Countries"
 msgid "Eswatini"
 msgstr "斯威士蘭（史瓦帝尼）"
 
-#: src/Models/Countries.vala:100
+#: subprojects/tuner-core/src/Models/Countries.vala:100
 msgctxt "Countries"
 msgid "Ethiopia"
 msgstr "埃塞俄比亞"
 
-#: src/Models/Countries.vala:101
+#: subprojects/tuner-core/src/Models/Countries.vala:101
 msgctxt "Countries"
 msgid "Falkland Islands (Malvinas)"
 msgstr "福克蘭群島"
 
-#: src/Models/Countries.vala:102
+#: subprojects/tuner-core/src/Models/Countries.vala:102
 msgctxt "Countries"
 msgid "Faroe Islands"
 msgstr "法羅群島"
 
-#: src/Models/Countries.vala:103
+#: subprojects/tuner-core/src/Models/Countries.vala:103
 msgctxt "Countries"
 msgid "Fiji"
 msgstr "斐濟"
 
-#: src/Models/Countries.vala:104
+#: subprojects/tuner-core/src/Models/Countries.vala:104
 msgctxt "Countries"
 msgid "Finland"
 msgstr "芬蘭"
 
-#: src/Models/Countries.vala:105
+#: subprojects/tuner-core/src/Models/Countries.vala:105
 msgctxt "Countries"
 msgid "France"
 msgstr "法國"
 
-#: src/Models/Countries.vala:106
+#: subprojects/tuner-core/src/Models/Countries.vala:106
 msgctxt "Countries"
 msgid "French Guiana"
 msgstr "法屬圭亞那"
 
-#: src/Models/Countries.vala:107
+#: subprojects/tuner-core/src/Models/Countries.vala:107
 msgctxt "Countries"
 msgid "French Polynesia"
 msgstr "法屬玻里尼西亞"
 
-#: src/Models/Countries.vala:108
+#: subprojects/tuner-core/src/Models/Countries.vala:108
 msgctxt "Countries"
 msgid "French Southern Territories"
 msgstr "法國南部地區"
 
-#: src/Models/Countries.vala:109
+#: subprojects/tuner-core/src/Models/Countries.vala:109
 msgctxt "Countries"
 msgid "Gabon"
 msgstr "加彭共和國"
 
-#: src/Models/Countries.vala:110
+#: subprojects/tuner-core/src/Models/Countries.vala:110
 msgctxt "Countries"
 msgid "Gambia"
 msgstr "甘比亞共和國"
 
-#: src/Models/Countries.vala:111
+#: subprojects/tuner-core/src/Models/Countries.vala:111
 msgctxt "Countries"
 msgid "Georgia"
 msgstr "喬治亞"
 
-#: src/Models/Countries.vala:112
+#: subprojects/tuner-core/src/Models/Countries.vala:112
 msgctxt "Countries"
 msgid "Germany"
 msgstr "德國"
 
-#: src/Models/Countries.vala:113
+#: subprojects/tuner-core/src/Models/Countries.vala:113
 msgctxt "Countries"
 msgid "Ghana"
 msgstr "加納"
 
-#: src/Models/Countries.vala:114
+#: subprojects/tuner-core/src/Models/Countries.vala:114
 msgctxt "Countries"
 msgid "Gibraltar"
 msgstr "直布羅陀"
 
-#: src/Models/Countries.vala:115
+#: subprojects/tuner-core/src/Models/Countries.vala:115
 msgctxt "Countries"
 msgid "Greece"
 msgstr "希臘"
 
-#: src/Models/Countries.vala:116
+#: subprojects/tuner-core/src/Models/Countries.vala:116
 msgctxt "Countries"
 msgid "Greenland"
 msgstr "格陵蘭島"
 
-#: src/Models/Countries.vala:117
+#: subprojects/tuner-core/src/Models/Countries.vala:117
 msgctxt "Countries"
 msgid "Grenada"
 msgstr "格瑞那達"
 
-#: src/Models/Countries.vala:118
+#: subprojects/tuner-core/src/Models/Countries.vala:118
 msgctxt "Countries"
 msgid "Guadeloupe"
 msgstr "瓜地洛普"
 
-#: src/Models/Countries.vala:119
+#: subprojects/tuner-core/src/Models/Countries.vala:119
 msgctxt "Countries"
 msgid "Guam"
 msgstr "關島"
 
-#: src/Models/Countries.vala:120
+#: subprojects/tuner-core/src/Models/Countries.vala:120
 msgctxt "Countries"
 msgid "Guatemala"
 msgstr "瓜地馬拉"
 
-#: src/Models/Countries.vala:121
+#: subprojects/tuner-core/src/Models/Countries.vala:121
 msgctxt "Countries"
 msgid "Guernsey"
 msgstr "根西島"
 
-#: src/Models/Countries.vala:122
+#: subprojects/tuner-core/src/Models/Countries.vala:122
 msgctxt "Countries"
 msgid "Guinea"
 msgstr "幾內亞"
 
-#: src/Models/Countries.vala:123
+#: subprojects/tuner-core/src/Models/Countries.vala:123
 msgctxt "Countries"
 msgid "Guinea-Bissau"
 msgstr "幾內亞比紹"
 
-#: src/Models/Countries.vala:124
+#: subprojects/tuner-core/src/Models/Countries.vala:124
 msgctxt "Countries"
 msgid "Guyana"
 msgstr "圭亞那"
 
-#: src/Models/Countries.vala:125
+#: subprojects/tuner-core/src/Models/Countries.vala:125
 msgctxt "Countries"
 msgid "Haiti"
 msgstr "海地"
 
-#: src/Models/Countries.vala:126
+#: subprojects/tuner-core/src/Models/Countries.vala:126
 msgctxt "Countries"
 msgid "Heard Island and McDonald Islands"
 msgstr "赫德島和麥克唐納群島"
 
-#: src/Models/Countries.vala:127
+#: subprojects/tuner-core/src/Models/Countries.vala:127
 msgctxt "Countries"
 msgid "Holy See"
 msgstr "教廷"
 
-#: src/Models/Countries.vala:128
+#: subprojects/tuner-core/src/Models/Countries.vala:128
 msgctxt "Countries"
 msgid "Honduras"
 msgstr "洪都拉斯"
 
-#: src/Models/Countries.vala:129
+#: subprojects/tuner-core/src/Models/Countries.vala:129
 msgctxt "Countries"
 msgid "Hong Kong"
 msgstr "香港"
 
-#: src/Models/Countries.vala:130
+#: subprojects/tuner-core/src/Models/Countries.vala:130
 msgctxt "Countries"
 msgid "Hungary"
 msgstr "匈牙利"
 
-#: src/Models/Countries.vala:131
+#: subprojects/tuner-core/src/Models/Countries.vala:131
 msgctxt "Countries"
 msgid "Iceland"
 msgstr "冰島"
 
-#: src/Models/Countries.vala:132
+#: subprojects/tuner-core/src/Models/Countries.vala:132
 msgctxt "Countries"
 msgid "India"
 msgstr "印度"
 
-#: src/Models/Countries.vala:133
+#: subprojects/tuner-core/src/Models/Countries.vala:133
 msgctxt "Countries"
 msgid "Indonesia"
 msgstr "印尼"
 
-#: src/Models/Countries.vala:134
+#: subprojects/tuner-core/src/Models/Countries.vala:134
 msgctxt "Countries"
 msgid "Iran"
 msgstr "伊朗"
 
-#: src/Models/Countries.vala:135
+#: subprojects/tuner-core/src/Models/Countries.vala:135
 msgctxt "Countries"
 msgid "Iraq"
 msgstr "伊拉克"
 
-#: src/Models/Countries.vala:136
+#: subprojects/tuner-core/src/Models/Countries.vala:136
 msgctxt "Countries"
 msgid "Ireland"
 msgstr "愛爾蘭"
 
-#: src/Models/Countries.vala:137
+#: subprojects/tuner-core/src/Models/Countries.vala:137
 msgctxt "Countries"
 msgid "Isle of Man"
 msgstr "曼恩島"
 
-#: src/Models/Countries.vala:138
+#: subprojects/tuner-core/src/Models/Countries.vala:138
 msgctxt "Countries"
 msgid "Israel"
 msgstr "以色列"
 
-#: src/Models/Countries.vala:139
+#: subprojects/tuner-core/src/Models/Countries.vala:139
 msgctxt "Countries"
 msgid "Italy"
 msgstr "意大利"
 
-#: src/Models/Countries.vala:140
+#: subprojects/tuner-core/src/Models/Countries.vala:140
 msgctxt "Countries"
 msgid "Jamaica"
 msgstr "牙買加"
 
-#: src/Models/Countries.vala:141
+#: subprojects/tuner-core/src/Models/Countries.vala:141
 msgctxt "Countries"
 msgid "Japan"
 msgstr "日本"
 
-#: src/Models/Countries.vala:142
+#: subprojects/tuner-core/src/Models/Countries.vala:142
 msgctxt "Countries"
 msgid "Jersey"
 msgstr "澤西島"
 
-#: src/Models/Countries.vala:143
+#: subprojects/tuner-core/src/Models/Countries.vala:143
 msgctxt "Countries"
 msgid "Jordan"
 msgstr "約旦"
 
-#: src/Models/Countries.vala:144
+#: subprojects/tuner-core/src/Models/Countries.vala:144
 msgctxt "Countries"
 msgid "Kazakhstan"
 msgstr "哈薩克"
 
-#: src/Models/Countries.vala:145
+#: subprojects/tuner-core/src/Models/Countries.vala:145
 msgctxt "Countries"
 msgid "Kenya"
 msgstr "肯亞"
 
-#: src/Models/Countries.vala:146
+#: subprojects/tuner-core/src/Models/Countries.vala:146
 msgctxt "Countries"
 msgid "Kiribati"
 msgstr "吉里巴斯"
 
-#: src/Models/Countries.vala:147
+#: subprojects/tuner-core/src/Models/Countries.vala:147
 msgctxt "Countries"
 msgid "Korea (Democratic People's Republic of)"
 msgstr "朝鮮（民主人民共和國）"
 
-#: src/Models/Countries.vala:148
+#: subprojects/tuner-core/src/Models/Countries.vala:148
 msgctxt "Countries"
 msgid "Korea, Republic of"
 msgstr "大韓民國"
 
-#: src/Models/Countries.vala:149
+#: subprojects/tuner-core/src/Models/Countries.vala:149
 msgctxt "Countries"
 msgid "Kuwait"
 msgstr "科威特"
 
-#: src/Models/Countries.vala:150
+#: subprojects/tuner-core/src/Models/Countries.vala:150
 msgctxt "Countries"
 msgid "Kyrgyzstan"
 msgstr "吉爾吉斯"
 
-#: src/Models/Countries.vala:151
+#: subprojects/tuner-core/src/Models/Countries.vala:151
 msgctxt "Countries"
 msgid "Lao People's Democratic Republic"
 msgstr "寮國人民民主共和國"
 
-#: src/Models/Countries.vala:152
+#: subprojects/tuner-core/src/Models/Countries.vala:152
 msgctxt "Countries"
 msgid "Latvia"
 msgstr "拉脫維亞"
 
-#: src/Models/Countries.vala:153
+#: subprojects/tuner-core/src/Models/Countries.vala:153
 msgctxt "Countries"
 msgid "Lebanon"
 msgstr "黎巴嫩"
 
-#: src/Models/Countries.vala:154
+#: subprojects/tuner-core/src/Models/Countries.vala:154
 msgctxt "Countries"
 msgid "Lesotho"
 msgstr "賴索托"
 
-#: src/Models/Countries.vala:155
+#: subprojects/tuner-core/src/Models/Countries.vala:155
 msgctxt "Countries"
 msgid "Liberia"
 msgstr "賴比瑞亞"
 
-#: src/Models/Countries.vala:156
+#: subprojects/tuner-core/src/Models/Countries.vala:156
 msgctxt "Countries"
 msgid "Libya"
 msgstr "利比亞"
 
-#: src/Models/Countries.vala:157
+#: subprojects/tuner-core/src/Models/Countries.vala:157
 msgctxt "Countries"
 msgid "Liechtenstein"
 msgstr "列支敦斯登"
 
-#: src/Models/Countries.vala:158
+#: subprojects/tuner-core/src/Models/Countries.vala:158
 msgctxt "Countries"
 msgid "Lithuania"
 msgstr "立陶宛"
 
-#: src/Models/Countries.vala:159
+#: subprojects/tuner-core/src/Models/Countries.vala:159
 msgctxt "Countries"
 msgid "Luxembourg"
 msgstr "盧森堡"
 
-#: src/Models/Countries.vala:160
+#: subprojects/tuner-core/src/Models/Countries.vala:160
 msgctxt "Countries"
 msgid "Macao"
 msgstr "澳門"
 
-#: src/Models/Countries.vala:161
+#: subprojects/tuner-core/src/Models/Countries.vala:161
 msgctxt "Countries"
 msgid "Madagascar"
 msgstr "馬達加斯加"
 
-#: src/Models/Countries.vala:162
+#: subprojects/tuner-core/src/Models/Countries.vala:162
 msgctxt "Countries"
 msgid "Malawi"
 msgstr "馬拉威"
 
-#: src/Models/Countries.vala:163
+#: subprojects/tuner-core/src/Models/Countries.vala:163
 msgctxt "Countries"
 msgid "Malaysia"
 msgstr "馬來西亞"
 
-#: src/Models/Countries.vala:164
+#: subprojects/tuner-core/src/Models/Countries.vala:164
 msgctxt "Countries"
 msgid "Maldives"
 msgstr "馬爾地夫"
 
-#: src/Models/Countries.vala:165
+#: subprojects/tuner-core/src/Models/Countries.vala:165
 msgctxt "Countries"
 msgid "Mali"
 msgstr "馬里"
 
-#: src/Models/Countries.vala:166
+#: subprojects/tuner-core/src/Models/Countries.vala:166
 msgctxt "Countries"
 msgid "Malta"
 msgstr "馬爾他"
 
-#: src/Models/Countries.vala:167
+#: subprojects/tuner-core/src/Models/Countries.vala:167
 msgctxt "Countries"
 msgid "Marshall Islands"
 msgstr "馬紹爾群島"
 
-#: src/Models/Countries.vala:168
+#: subprojects/tuner-core/src/Models/Countries.vala:168
 msgctxt "Countries"
 msgid "Martinique"
 msgstr "馬丁尼克"
 
-#: src/Models/Countries.vala:169
+#: subprojects/tuner-core/src/Models/Countries.vala:169
 msgctxt "Countries"
 msgid "Mauritania"
 msgstr "茅利塔尼亞"
 
-#: src/Models/Countries.vala:170
+#: subprojects/tuner-core/src/Models/Countries.vala:170
 msgctxt "Countries"
 msgid "Mauritius"
 msgstr "模里西斯"
 
-#: src/Models/Countries.vala:171
+#: subprojects/tuner-core/src/Models/Countries.vala:171
 msgctxt "Countries"
 msgid "Mayotte"
 msgstr "馬約特"
 
-#: src/Models/Countries.vala:172
+#: subprojects/tuner-core/src/Models/Countries.vala:172
 msgctxt "Countries"
 msgid "Mexico"
 msgstr "墨西哥"
 
-#: src/Models/Countries.vala:173
+#: subprojects/tuner-core/src/Models/Countries.vala:173
 msgctxt "Countries"
 msgid "Micronesia"
 msgstr "密克羅尼西亞"
 
-#: src/Models/Countries.vala:174
+#: subprojects/tuner-core/src/Models/Countries.vala:174
 msgctxt "Countries"
 msgid "Moldova"
 msgstr "摩爾多瓦"
 
-#: src/Models/Countries.vala:175
+#: subprojects/tuner-core/src/Models/Countries.vala:175
 msgctxt "Countries"
 msgid "Monaco"
 msgstr "摩納哥"
 
-#: src/Models/Countries.vala:176
+#: subprojects/tuner-core/src/Models/Countries.vala:176
 msgctxt "Countries"
 msgid "Mongolia"
 msgstr "蒙古"
 
-#: src/Models/Countries.vala:177
+#: subprojects/tuner-core/src/Models/Countries.vala:177
 msgctxt "Countries"
 msgid "Montenegro"
 msgstr "蒙特內哥羅"
 
-#: src/Models/Countries.vala:178
+#: subprojects/tuner-core/src/Models/Countries.vala:178
 msgctxt "Countries"
 msgid "Montserrat"
 msgstr "蒙塞拉特島"
 
-#: src/Models/Countries.vala:179
+#: subprojects/tuner-core/src/Models/Countries.vala:179
 msgctxt "Countries"
 msgid "Morocco"
 msgstr "摩洛哥"
 
-#: src/Models/Countries.vala:180
+#: subprojects/tuner-core/src/Models/Countries.vala:180
 msgctxt "Countries"
 msgid "Mozambique"
 msgstr "莫三比克"
 
-#: src/Models/Countries.vala:181
+#: subprojects/tuner-core/src/Models/Countries.vala:181
 msgctxt "Countries"
 msgid "Myanmar"
 msgstr "緬甸"
 
-#: src/Models/Countries.vala:182
+#: subprojects/tuner-core/src/Models/Countries.vala:182
 msgctxt "Countries"
 msgid "Namibia"
 msgstr "納米比亞"
 
-#: src/Models/Countries.vala:183
+#: subprojects/tuner-core/src/Models/Countries.vala:183
 msgctxt "Countries"
 msgid "Nauru"
 msgstr "諾魯"
 
-#: src/Models/Countries.vala:184
+#: subprojects/tuner-core/src/Models/Countries.vala:184
 msgctxt "Countries"
 msgid "Nepal"
 msgstr "尼泊爾"
 
-#: src/Models/Countries.vala:185
+#: subprojects/tuner-core/src/Models/Countries.vala:185
 msgctxt "Countries"
 msgid "Netherlands"
 msgstr "荷蘭"
 
-#: src/Models/Countries.vala:186
+#: subprojects/tuner-core/src/Models/Countries.vala:186
 msgctxt "Countries"
 msgid "New Caledonia"
 msgstr "新喀里多尼亞"
 
-#: src/Models/Countries.vala:187
+#: subprojects/tuner-core/src/Models/Countries.vala:187
 msgctxt "Countries"
 msgid "New Zealand"
 msgstr "紐西蘭"
 
-#: src/Models/Countries.vala:188
+#: subprojects/tuner-core/src/Models/Countries.vala:188
 msgctxt "Countries"
 msgid "Nicaragua"
 msgstr "尼加拉瓜"
 
-#: src/Models/Countries.vala:189
+#: subprojects/tuner-core/src/Models/Countries.vala:189
 msgctxt "Countries"
 msgid "Niger"
 msgstr "尼日爾"
 
-#: src/Models/Countries.vala:190
+#: subprojects/tuner-core/src/Models/Countries.vala:190
 msgctxt "Countries"
 msgid "Nigeria"
 msgstr "尼日利亞"
 
-#: src/Models/Countries.vala:191
+#: subprojects/tuner-core/src/Models/Countries.vala:191
 msgctxt "Countries"
 msgid "Niue"
 msgstr "紐埃島"
 
-#: src/Models/Countries.vala:192
+#: subprojects/tuner-core/src/Models/Countries.vala:192
 msgctxt "Countries"
 msgid "Norfolk Island"
 msgstr "諾福克島"
 
-#: src/Models/Countries.vala:193
+#: subprojects/tuner-core/src/Models/Countries.vala:193
 msgctxt "Countries"
 msgid "North Macedonia"
 msgstr "北馬其頓"
 
-#: src/Models/Countries.vala:194
+#: subprojects/tuner-core/src/Models/Countries.vala:194
 msgctxt "Countries"
 msgid "Northern Mariana Islands"
 msgstr "北馬利安納群島"
 
-#: src/Models/Countries.vala:195
+#: subprojects/tuner-core/src/Models/Countries.vala:195
 msgctxt "Countries"
 msgid "Norway"
 msgstr "挪威"
 
-#: src/Models/Countries.vala:196
+#: subprojects/tuner-core/src/Models/Countries.vala:196
 msgctxt "Countries"
 msgid "Oman"
 msgstr "阿曼"
 
-#: src/Models/Countries.vala:197
+#: subprojects/tuner-core/src/Models/Countries.vala:197
 msgctxt "Countries"
 msgid "Pakistan"
 msgstr "巴基斯坦"
 
-#: src/Models/Countries.vala:198
+#: subprojects/tuner-core/src/Models/Countries.vala:198
 msgctxt "Countries"
 msgid "Palau"
 msgstr "帛琉"
 
-#: src/Models/Countries.vala:199
+#: subprojects/tuner-core/src/Models/Countries.vala:199
 msgctxt "Countries"
 msgid "Palestine"
 msgstr "巴勒斯坦國"
 
-#: src/Models/Countries.vala:200
+#: subprojects/tuner-core/src/Models/Countries.vala:200
 msgctxt "Countries"
 msgid "Panama"
 msgstr "巴拿馬"
 
-#: src/Models/Countries.vala:201
+#: subprojects/tuner-core/src/Models/Countries.vala:201
 msgctxt "Countries"
 msgid "Papua New Guinea"
 msgstr "巴布亞新幾內亞"
 
-#: src/Models/Countries.vala:202
+#: subprojects/tuner-core/src/Models/Countries.vala:202
 msgctxt "Countries"
 msgid "Paraguay"
 msgstr "巴拉圭"
 
-#: src/Models/Countries.vala:203
+#: subprojects/tuner-core/src/Models/Countries.vala:203
 msgctxt "Countries"
 msgid "Peru"
 msgstr "秘魯"
 
-#: src/Models/Countries.vala:204
+#: subprojects/tuner-core/src/Models/Countries.vala:204
 msgctxt "Countries"
 msgid "Philippines"
 msgstr "菲律賓"
 
-#: src/Models/Countries.vala:205
+#: subprojects/tuner-core/src/Models/Countries.vala:205
 msgctxt "Countries"
 msgid "Pitcairn"
 msgstr "皮特凱恩群島"
 
-#: src/Models/Countries.vala:206
+#: subprojects/tuner-core/src/Models/Countries.vala:206
 msgctxt "Countries"
 msgid "Poland"
 msgstr "波蘭"
 
-#: src/Models/Countries.vala:207
+#: subprojects/tuner-core/src/Models/Countries.vala:207
 msgctxt "Countries"
 msgid "Portugal"
 msgstr "葡萄牙"
 
-#: src/Models/Countries.vala:208
+#: subprojects/tuner-core/src/Models/Countries.vala:208
 msgctxt "Countries"
 msgid "Puerto Rico"
 msgstr "波多黎各"
 
-#: src/Models/Countries.vala:209
+#: subprojects/tuner-core/src/Models/Countries.vala:209
 msgctxt "Countries"
 msgid "Qatar"
 msgstr "卡達"
 
-#: src/Models/Countries.vala:210
+#: subprojects/tuner-core/src/Models/Countries.vala:210
 msgctxt "Countries"
 msgid "Reunion"
 msgstr "團圓"
 
-#: src/Models/Countries.vala:211
+#: subprojects/tuner-core/src/Models/Countries.vala:211
 msgctxt "Countries"
 msgid "Romania"
 msgstr "羅馬尼亞"
 
-#: src/Models/Countries.vala:212
+#: subprojects/tuner-core/src/Models/Countries.vala:212
 msgctxt "Countries"
 msgid "Russian Federation"
 msgstr "俄羅斯聯邦"
 
-#: src/Models/Countries.vala:213
+#: subprojects/tuner-core/src/Models/Countries.vala:213
 msgctxt "Countries"
 msgid "Rwanda"
 msgstr "盧旺達"
 
-#: src/Models/Countries.vala:214
+#: subprojects/tuner-core/src/Models/Countries.vala:214
 msgctxt "Countries"
 msgid "Saint Barthelemy"
 msgstr "聖巴泰勒米島"
 
-#: src/Models/Countries.vala:215
+#: subprojects/tuner-core/src/Models/Countries.vala:215
 msgctxt "Countries"
 msgid "Saint Helena, Ascension and Tristan da Cunha"
 msgstr "聖赫勒拿、阿森松和特裡斯坦-達庫尼亞群島"
 
-#: src/Models/Countries.vala:216
+#: subprojects/tuner-core/src/Models/Countries.vala:216
 msgctxt "Countries"
 msgid "Saint Kitts and Nevis"
 msgstr "聖基茨和尼維斯"
 
-#: src/Models/Countries.vala:217
+#: subprojects/tuner-core/src/Models/Countries.vala:217
 msgctxt "Countries"
 msgid "Saint Lucia"
 msgstr "聖盧西亞"
 
-#: src/Models/Countries.vala:218
+#: subprojects/tuner-core/src/Models/Countries.vala:218
 msgctxt "Countries"
 msgid "Saint Martin"
 msgstr "法屬聖馬丁"
 
-#: src/Models/Countries.vala:219
+#: subprojects/tuner-core/src/Models/Countries.vala:219
 msgctxt "Countries"
 msgid "Saint Pierre and Miquelon"
 msgstr "聖皮埃爾和密克隆"
 
-#: src/Models/Countries.vala:220
+#: subprojects/tuner-core/src/Models/Countries.vala:220
 msgctxt "Countries"
 msgid "Saint Vincent and the Grenadines"
 msgstr "聖文森特和格林納丁斯群島"
 
-#: src/Models/Countries.vala:221
+#: subprojects/tuner-core/src/Models/Countries.vala:221
 msgctxt "Countries"
 msgid "Samoa"
 msgstr "薩摩亞"
 
-#: src/Models/Countries.vala:222
+#: subprojects/tuner-core/src/Models/Countries.vala:222
 msgctxt "Countries"
 msgid "San Marino"
 msgstr "聖馬力諾"
 
-#: src/Models/Countries.vala:223
+#: subprojects/tuner-core/src/Models/Countries.vala:223
 msgctxt "Countries"
 msgid "Sao Tome and Principe"
 msgstr "聖多美和普林西比"
 
-#: src/Models/Countries.vala:224
+#: subprojects/tuner-core/src/Models/Countries.vala:224
 msgctxt "Countries"
 msgid "Saudi Arabia"
 msgstr "沙特阿拉伯"
 
-#: src/Models/Countries.vala:225
+#: subprojects/tuner-core/src/Models/Countries.vala:225
 msgctxt "Countries"
 msgid "Senegal"
 msgstr "塞內加爾"
 
-#: src/Models/Countries.vala:226
+#: subprojects/tuner-core/src/Models/Countries.vala:226
 msgctxt "Countries"
 msgid "Serbia"
 msgstr "塞爾維亞"
 
-#: src/Models/Countries.vala:227
+#: subprojects/tuner-core/src/Models/Countries.vala:227
 msgctxt "Countries"
 msgid "Seychelles"
 msgstr "塞舌爾"
 
-#: src/Models/Countries.vala:228
+#: subprojects/tuner-core/src/Models/Countries.vala:228
 msgctxt "Countries"
 msgid "Sierra Leone"
 msgstr "塞拉利昂"
 
-#: src/Models/Countries.vala:229
+#: subprojects/tuner-core/src/Models/Countries.vala:229
 msgctxt "Countries"
 msgid "Singapore"
 msgstr "新加坡"
 
-#: src/Models/Countries.vala:230
+#: subprojects/tuner-core/src/Models/Countries.vala:230
 msgctxt "Countries"
 msgid "Sint Maarten"
 msgstr "聖馬丁島"
 
-#: src/Models/Countries.vala:231
+#: subprojects/tuner-core/src/Models/Countries.vala:231
 msgctxt "Countries"
 msgid "Slovakia"
 msgstr "斯洛伐克"
 
-#: src/Models/Countries.vala:232
+#: subprojects/tuner-core/src/Models/Countries.vala:232
 msgctxt "Countries"
 msgid "Slovenia"
 msgstr "斯洛文尼亞"
 
-#: src/Models/Countries.vala:233
+#: subprojects/tuner-core/src/Models/Countries.vala:233
 msgctxt "Countries"
 msgid "Solomon Islands"
 msgstr "所羅門群島"
 
-#: src/Models/Countries.vala:234
+#: subprojects/tuner-core/src/Models/Countries.vala:234
 msgctxt "Countries"
 msgid "Somalia"
 msgstr "索馬裡"
 
-#: src/Models/Countries.vala:235
+#: subprojects/tuner-core/src/Models/Countries.vala:235
 msgctxt "Countries"
 msgid "South Africa"
 msgstr "南非"
 
-#: src/Models/Countries.vala:236
+#: subprojects/tuner-core/src/Models/Countries.vala:236
 msgctxt "Countries"
 msgid "South Georgia and the South Sandwich Islands"
 msgstr "南喬治亞和南桑威奇群島"
 
-#: src/Models/Countries.vala:237
+#: subprojects/tuner-core/src/Models/Countries.vala:237
 msgctxt "Countries"
 msgid "South Sudan"
 msgstr "南蘇丹"
 
-#: src/Models/Countries.vala:238
+#: subprojects/tuner-core/src/Models/Countries.vala:238
 msgctxt "Countries"
 msgid "Spain"
 msgstr "西班牙"
 
-#: src/Models/Countries.vala:239
+#: subprojects/tuner-core/src/Models/Countries.vala:239
 msgctxt "Countries"
 msgid "Sri Lanka"
 msgstr "斯里蘭卡"
 
-#: src/Models/Countries.vala:240
+#: subprojects/tuner-core/src/Models/Countries.vala:240
 msgctxt "Countries"
 msgid "Sudan"
 msgstr "蘇丹"
 
-#: src/Models/Countries.vala:241
+#: subprojects/tuner-core/src/Models/Countries.vala:241
 msgctxt "Countries"
 msgid "Suriname"
 msgstr "蘇里南"
 
-#: src/Models/Countries.vala:242
+#: subprojects/tuner-core/src/Models/Countries.vala:242
 msgctxt "Countries"
 msgid "Svalbard and Jan Mayen"
 msgstr "斯瓦爾巴特群島和揚馬延島"
 
-#: src/Models/Countries.vala:243
+#: subprojects/tuner-core/src/Models/Countries.vala:243
 msgctxt "Countries"
 msgid "Sweden"
 msgstr "瑞典"
 
-#: src/Models/Countries.vala:244
+#: subprojects/tuner-core/src/Models/Countries.vala:244
 msgctxt "Countries"
 msgid "Switzerland"
 msgstr "瑞士"
 
-#: src/Models/Countries.vala:245
+#: subprojects/tuner-core/src/Models/Countries.vala:245
 msgctxt "Countries"
 msgid "Syrian Arab Republic"
 msgstr "阿拉伯敘利亞共和國"
 
-#: src/Models/Countries.vala:246
+#: subprojects/tuner-core/src/Models/Countries.vala:246
 msgctxt "Countries"
 msgid "Taiwan"
 msgstr "台灣"
 
-#: src/Models/Countries.vala:247
+#: subprojects/tuner-core/src/Models/Countries.vala:247
 msgctxt "Countries"
 msgid "Tajikistan"
 msgstr "塔吉克斯坦"
 
-#: src/Models/Countries.vala:248
+#: subprojects/tuner-core/src/Models/Countries.vala:248
 msgctxt "Countries"
 msgid "Tanzania"
 msgstr "坦桑尼亞"
 
-#: src/Models/Countries.vala:249
+#: subprojects/tuner-core/src/Models/Countries.vala:249
 msgctxt "Countries"
 msgid "Thailand"
 msgstr "泰國"
 
-#: src/Models/Countries.vala:250
+#: subprojects/tuner-core/src/Models/Countries.vala:250
 msgctxt "Countries"
 msgid "Timor-Leste"
 msgstr "東帝汶"
 
-#: src/Models/Countries.vala:251
+#: subprojects/tuner-core/src/Models/Countries.vala:251
 msgctxt "Countries"
 msgid "Togo"
 msgstr "多哥"
 
-#: src/Models/Countries.vala:252
+#: subprojects/tuner-core/src/Models/Countries.vala:252
 msgctxt "Countries"
 msgid "Tokelau"
 msgstr "托克勞"
 
-#: src/Models/Countries.vala:253
+#: subprojects/tuner-core/src/Models/Countries.vala:253
 msgctxt "Countries"
 msgid "Tonga"
 msgstr "湯加語"
 
-#: src/Models/Countries.vala:254
+#: subprojects/tuner-core/src/Models/Countries.vala:254
 msgctxt "Countries"
 msgid "Trinidad and Tobago"
 msgstr "特裡尼達和多巴哥"
 
-#: src/Models/Countries.vala:255
+#: subprojects/tuner-core/src/Models/Countries.vala:255
 msgctxt "Countries"
 msgid "Tunisia"
 msgstr "突尼斯"
 
-#: src/Models/Countries.vala:256
+#: subprojects/tuner-core/src/Models/Countries.vala:256
 msgctxt "Countries"
 msgid "Turkey"
 msgstr "土耳其"
 
-#: src/Models/Countries.vala:257
+#: subprojects/tuner-core/src/Models/Countries.vala:257
 msgctxt "Countries"
 msgid "Turkmenistan"
 msgstr "土庫曼斯坦"
 
-#: src/Models/Countries.vala:258
+#: subprojects/tuner-core/src/Models/Countries.vala:258
 msgctxt "Countries"
 msgid "Turks and Caicos Islands"
 msgstr "特克斯和凱科斯群島"
 
-#: src/Models/Countries.vala:259
+#: subprojects/tuner-core/src/Models/Countries.vala:259
 msgctxt "Countries"
 msgid "Tuvalu"
 msgstr "圖瓦魯"
 
-#: src/Models/Countries.vala:260
+#: subprojects/tuner-core/src/Models/Countries.vala:260
 msgctxt "Countries"
 msgid "Uganda"
 msgstr "烏干達"
 
-#: src/Models/Countries.vala:261
+#: subprojects/tuner-core/src/Models/Countries.vala:261
 msgctxt "Countries"
 msgid "Ukraine"
 msgstr "烏克蘭"
 
-#: src/Models/Countries.vala:262
+#: subprojects/tuner-core/src/Models/Countries.vala:262
 msgctxt "Countries"
 msgid "United Arab Emirates"
 msgstr "阿拉伯聯合酋長國"
 
-#: src/Models/Countries.vala:263
+#: subprojects/tuner-core/src/Models/Countries.vala:263
 msgctxt "Countries"
 msgid "United Kingdom of Great Britain and Northern Ireland"
 msgstr "大不列顛及北愛爾蘭聯合王國"
 
-#: src/Models/Countries.vala:264
+#: subprojects/tuner-core/src/Models/Countries.vala:264
 msgctxt "Countries"
 msgid "United States of America"
 msgstr "美國"
 
-#: src/Models/Countries.vala:265
+#: subprojects/tuner-core/src/Models/Countries.vala:265
 msgctxt "Countries"
 msgid "United States Minor Outlying Islands"
 msgstr "美國海外小島"
 
-#: src/Models/Countries.vala:266
+#: subprojects/tuner-core/src/Models/Countries.vala:266
 msgctxt "Countries"
 msgid "Uruguay"
 msgstr "烏拉圭"
 
-#: src/Models/Countries.vala:267
+#: subprojects/tuner-core/src/Models/Countries.vala:267
 msgctxt "Countries"
 msgid "Uzbekistan"
 msgstr "烏茲別克斯坦"
 
-#: src/Models/Countries.vala:268
+#: subprojects/tuner-core/src/Models/Countries.vala:268
 msgctxt "Countries"
 msgid "Vanuatu"
 msgstr "努瓦阿圖"
 
-#: src/Models/Countries.vala:269
+#: subprojects/tuner-core/src/Models/Countries.vala:269
 msgctxt "Countries"
 msgid "Venezuela"
 msgstr "委內瑞拉"
 
-#: src/Models/Countries.vala:270
+#: subprojects/tuner-core/src/Models/Countries.vala:270
 msgctxt "Countries"
 msgid "Vietnam"
 msgstr "越南"
 
-#: src/Models/Countries.vala:271
+#: subprojects/tuner-core/src/Models/Countries.vala:271
 msgctxt "Countries"
 msgid "Virgin Islands (UK)"
 msgstr "維京群島（英國）"
 
-#: src/Models/Countries.vala:272
+#: subprojects/tuner-core/src/Models/Countries.vala:272
 msgctxt "Countries"
 msgid "Virgin Islands (US)"
 msgstr "美屬維京群島"
 
-#: src/Models/Countries.vala:273
+#: subprojects/tuner-core/src/Models/Countries.vala:273
 msgctxt "Countries"
 msgid "Wallis and Futuna"
 msgstr "瓦利斯群島和富圖納群島"
 
-#: src/Models/Countries.vala:274
+#: subprojects/tuner-core/src/Models/Countries.vala:274
 msgctxt "Countries"
 msgid "Western Sahara"
 msgstr "西撒哈拉"
 
-#: src/Models/Countries.vala:275
+#: subprojects/tuner-core/src/Models/Countries.vala:275
 msgctxt "Countries"
 msgid "Yemen"
 msgstr "葉門"
 
-#: src/Models/Countries.vala:276
+#: subprojects/tuner-core/src/Models/Countries.vala:276
 msgctxt "Countries"
 msgid "Zambia"
 msgstr "贊比亞"
 
-#: src/Models/Countries.vala:277
+#: subprojects/tuner-core/src/Models/Countries.vala:277
 msgctxt "Countries"
 msgid "Zimbabwe"
 msgstr "津巴布韋"
 
-#: src/Models/Countries.vala:278
+#: subprojects/tuner-core/src/Models/Countries.vala:278
 msgctxt "Countries"
 msgid "Kosovo"
 msgstr "科索沃"
 
 #. Language code we have translations for which have a different name than the default one.
-#: src/Models/Languages.vala:52
+#: subprojects/tuner-core/src/Models/Languages.vala:52
 msgctxt "Languages"
 msgid "Spanish (Latin America)"
 msgstr "西班牙語（拉丁美洲）"
 
-#: src/Models/Languages.vala:53
+#: subprojects/tuner-core/src/Models/Languages.vala:53
 msgctxt "Languages"
 msgid "Norwegian (Bokmal)"
 msgstr "挪威語（書面挪威語）"
 
-#: src/Models/Languages.vala:54
+#: subprojects/tuner-core/src/Models/Languages.vala:54
 msgctxt "Languages"
 msgid "Portuguese (Brazil)"
 msgstr "葡萄牙語（巴西）"
 
-#: src/Models/Languages.vala:55
+#: subprojects/tuner-core/src/Models/Languages.vala:55
 msgctxt "Languages"
 msgid "Traditional Chinese"
 msgstr "正體中文"
 
 #. Populate the reference map with language codes and their corresponding translated names,
 #. which we may or may not have translations for, but we want to have a reference for the default name.
-#: src/Models/Languages.vala:59
+#: subprojects/tuner-core/src/Models/Languages.vala:59
 msgctxt "Languages"
 msgid "Afar"
 msgstr "阿法爾語"
 
-#: src/Models/Languages.vala:60
+#: subprojects/tuner-core/src/Models/Languages.vala:60
 msgctxt "Languages"
 msgid "Abkhazian"
 msgstr "阿布哈茲語"
 
-#: src/Models/Languages.vala:61
+#: subprojects/tuner-core/src/Models/Languages.vala:61
 msgctxt "Languages"
 msgid "Avestan"
 msgstr "阿維斯陀語"
 
-#: src/Models/Languages.vala:62
+#: subprojects/tuner-core/src/Models/Languages.vala:62
 msgctxt "Languages"
 msgid "Afrikaans"
 msgstr "南非荷蘭語"
 
-#: src/Models/Languages.vala:63
+#: subprojects/tuner-core/src/Models/Languages.vala:63
 msgctxt "Languages"
 msgid "Akan"
 msgstr "阿坎語"
 
-#: src/Models/Languages.vala:64
+#: subprojects/tuner-core/src/Models/Languages.vala:64
 msgctxt "Languages"
 msgid "Amharic"
 msgstr "阿姆哈拉語"
 
-#: src/Models/Languages.vala:65
+#: subprojects/tuner-core/src/Models/Languages.vala:65
 msgctxt "Languages"
 msgid "Aragonese"
 msgstr "亞拉岡語"
 
-#: src/Models/Languages.vala:66
+#: subprojects/tuner-core/src/Models/Languages.vala:66
 msgctxt "Languages"
 msgid "Arabic"
 msgstr "阿拉伯文"
 
-#: src/Models/Languages.vala:67
+#: subprojects/tuner-core/src/Models/Languages.vala:67
 msgctxt "Languages"
 msgid "Assamese"
 msgstr "阿薩姆語"
 
-#: src/Models/Languages.vala:68
+#: subprojects/tuner-core/src/Models/Languages.vala:68
 msgctxt "Languages"
 msgid "Avaric"
 msgstr "阿瓦爾語"
 
-#: src/Models/Languages.vala:69
+#: subprojects/tuner-core/src/Models/Languages.vala:69
 msgctxt "Languages"
 msgid "Aymara"
 msgstr "艾馬拉語"
 
-#: src/Models/Languages.vala:70
+#: subprojects/tuner-core/src/Models/Languages.vala:70
 msgctxt "Languages"
 msgid "Azerbaijani"
 msgstr "亞塞拜然語"
 
-#: src/Models/Languages.vala:72
+#: subprojects/tuner-core/src/Models/Languages.vala:72
 msgctxt "Languages"
 msgid "Bashkir"
 msgstr "巴什基爾語"
 
-#: src/Models/Languages.vala:73
+#: subprojects/tuner-core/src/Models/Languages.vala:73
 msgctxt "Languages"
 msgid "Belarusian"
 msgstr "白羅斯語"
 
-#: src/Models/Languages.vala:74
+#: subprojects/tuner-core/src/Models/Languages.vala:74
 msgctxt "Languages"
 msgid "Bulgarian"
 msgstr "保加利亞語"
 
-#: src/Models/Languages.vala:75
+#: subprojects/tuner-core/src/Models/Languages.vala:75
 msgctxt "Languages"
 msgid "Bihari"
 msgstr "比哈爾語"
 
-#: src/Models/Languages.vala:76
+#: subprojects/tuner-core/src/Models/Languages.vala:76
 msgctxt "Languages"
 msgid "Bislama"
 msgstr "比斯拉馬語"
 
-#: src/Models/Languages.vala:77
+#: subprojects/tuner-core/src/Models/Languages.vala:77
 msgctxt "Languages"
 msgid "Bambara"
 msgstr "班巴拉語"
 
-#: src/Models/Languages.vala:78
+#: subprojects/tuner-core/src/Models/Languages.vala:78
 msgctxt "Languages"
 msgid "Bengali"
 msgstr "孟加拉文"
 
-#: src/Models/Languages.vala:79
+#: subprojects/tuner-core/src/Models/Languages.vala:79
 msgctxt "Languages"
 msgid "Tibetan"
 msgstr "藏語"
 
-#: src/Models/Languages.vala:80
+#: subprojects/tuner-core/src/Models/Languages.vala:80
 msgctxt "Languages"
 msgid "Breton"
 msgstr "布列塔尼語"
 
-#: src/Models/Languages.vala:81
+#: subprojects/tuner-core/src/Models/Languages.vala:81
 msgctxt "Languages"
 msgid "Bosnian"
 msgstr "波士尼亞語"
 
-#: src/Models/Languages.vala:83
+#: subprojects/tuner-core/src/Models/Languages.vala:83
 msgctxt "Languages"
 msgid "Catalan"
 msgstr "加泰羅尼亞語"
 
-#: src/Models/Languages.vala:84
+#: subprojects/tuner-core/src/Models/Languages.vala:84
 msgctxt "Languages"
 msgid "Chechen"
 msgstr "車臣語"
 
-#: src/Models/Languages.vala:85
+#: subprojects/tuner-core/src/Models/Languages.vala:85
 msgctxt "Languages"
 msgid "Chamorro"
 msgstr "查莫羅語"
 
-#: src/Models/Languages.vala:86
+#: subprojects/tuner-core/src/Models/Languages.vala:86
 msgctxt "Languages"
 msgid "Corsican"
 msgstr "科西嘉語"
 
-#: src/Models/Languages.vala:87
+#: subprojects/tuner-core/src/Models/Languages.vala:87
 msgctxt "Languages"
 msgid "Cree"
 msgstr "克里語"
 
-#: src/Models/Languages.vala:88
+#: subprojects/tuner-core/src/Models/Languages.vala:88
 msgctxt "Languages"
 msgid "Czech"
 msgstr "捷克語"
 
-#: src/Models/Languages.vala:89
+#: subprojects/tuner-core/src/Models/Languages.vala:89
 msgctxt "Languages"
 msgid "Church Slavic"
 msgstr "古教會斯拉夫語"
 
-#: src/Models/Languages.vala:90
+#: subprojects/tuner-core/src/Models/Languages.vala:90
 msgctxt "Languages"
 msgid "Chuvash"
 msgstr "楚瓦什語"
 
-#: src/Models/Languages.vala:91
+#: subprojects/tuner-core/src/Models/Languages.vala:91
 msgctxt "Languages"
 msgid "Welsh"
 msgstr "威爾斯語"
 
-#: src/Models/Languages.vala:93
+#: subprojects/tuner-core/src/Models/Languages.vala:93
 msgctxt "Languages"
 msgid "Danish"
 msgstr "丹麥語"
 
-#: src/Models/Languages.vala:94
+#: subprojects/tuner-core/src/Models/Languages.vala:94
 msgctxt "Languages"
 msgid "German"
 msgstr "德文"
 
-#: src/Models/Languages.vala:95
+#: subprojects/tuner-core/src/Models/Languages.vala:95
 msgctxt "Languages"
 msgid "Divehi"
 msgstr ""
 
-#: src/Models/Languages.vala:96
+#: subprojects/tuner-core/src/Models/Languages.vala:96
 msgctxt "Languages"
 msgid "Dzongkha"
 msgstr "不丹語"
 
-#: src/Models/Languages.vala:98
+#: subprojects/tuner-core/src/Models/Languages.vala:98
 msgctxt "Languages"
 msgid "Ewe"
 msgstr "埃維語"
 
-#: src/Models/Languages.vala:99
+#: subprojects/tuner-core/src/Models/Languages.vala:99
 msgctxt "Languages"
 msgid "Greek"
 msgstr "希臘料理"
 
-#: src/Models/Languages.vala:100
+#: subprojects/tuner-core/src/Models/Languages.vala:100
 msgctxt "Languages"
 msgid "English"
 msgstr "英語"
 
-#: src/Models/Languages.vala:101
+#: subprojects/tuner-core/src/Models/Languages.vala:101
 msgctxt "Languages"
 msgid "Esperanto"
 msgstr "世界語"
 
-#: src/Models/Languages.vala:102
+#: subprojects/tuner-core/src/Models/Languages.vala:102
 msgctxt "Languages"
 msgid "Spanish"
 msgstr "西班牙文"
 
-#: src/Models/Languages.vala:103
+#: subprojects/tuner-core/src/Models/Languages.vala:103
 msgctxt "Languages"
 msgid "Estonian"
 msgstr "愛沙尼亞語"
 
-#: src/Models/Languages.vala:104
+#: subprojects/tuner-core/src/Models/Languages.vala:104
 msgctxt "Languages"
 msgid "Basque"
 msgstr "巴斯克語"
 
-#: src/Models/Languages.vala:106
+#: subprojects/tuner-core/src/Models/Languages.vala:106
 msgctxt "Languages"
 msgid "Persian"
 msgstr "波斯料理"
 
-#: src/Models/Languages.vala:107
+#: subprojects/tuner-core/src/Models/Languages.vala:107
 msgctxt "Languages"
 msgid "Fulah"
 msgstr "富拉語"
 
-#: src/Models/Languages.vala:108
+#: subprojects/tuner-core/src/Models/Languages.vala:108
 msgctxt "Languages"
 msgid "Finnish"
 msgstr "芬蘭語"
 
-#: src/Models/Languages.vala:109
+#: subprojects/tuner-core/src/Models/Languages.vala:109
 msgctxt "Languages"
 msgid "Fijian"
 msgstr "斐濟語"
 
-#: src/Models/Languages.vala:110
+#: subprojects/tuner-core/src/Models/Languages.vala:110
 msgctxt "Languages"
 msgid "Faroese"
 msgstr "法羅語"
 
-#: src/Models/Languages.vala:111
+#: subprojects/tuner-core/src/Models/Languages.vala:111
 msgctxt "Languages"
 msgid "French"
 msgstr "法文"
 
-#: src/Models/Languages.vala:112
+#: subprojects/tuner-core/src/Models/Languages.vala:112
 msgctxt "Languages"
 msgid "Western Frisian"
 msgstr "西菲士蘭語（西弗里西亞語）"
 
-#: src/Models/Languages.vala:114
+#: subprojects/tuner-core/src/Models/Languages.vala:114
 msgctxt "Languages"
 msgid "Irish"
 msgstr "愛爾蘭料理"
 
-#: src/Models/Languages.vala:115
+#: subprojects/tuner-core/src/Models/Languages.vala:115
 msgctxt "Languages"
 msgid "Scottish Gaelic"
 msgstr "蘇格蘭蓋爾語"
 
-#: src/Models/Languages.vala:116
+#: subprojects/tuner-core/src/Models/Languages.vala:116
 msgctxt "Languages"
 msgid "Galician"
 msgstr "加利西亞語"
 
-#: src/Models/Languages.vala:117
+#: subprojects/tuner-core/src/Models/Languages.vala:117
 msgctxt "Languages"
 msgid "Guarani"
 msgstr "瓜拉尼語"
 
-#: src/Models/Languages.vala:118
+#: subprojects/tuner-core/src/Models/Languages.vala:118
 msgctxt "Languages"
 msgid "Gujarati"
 msgstr "古吉拉特語"
 
-#: src/Models/Languages.vala:119
+#: subprojects/tuner-core/src/Models/Languages.vala:119
 msgctxt "Languages"
 msgid "Manx"
 msgstr "曼島蓋爾語"
 
-#: src/Models/Languages.vala:121
+#: subprojects/tuner-core/src/Models/Languages.vala:121
 msgctxt "Languages"
 msgid "Hausa"
 msgstr "豪撒語"
 
-#: src/Models/Languages.vala:122
+#: subprojects/tuner-core/src/Models/Languages.vala:122
 msgctxt "Languages"
 msgid "Hebrew"
 msgstr "希伯來文"
 
-#: src/Models/Languages.vala:123
+#: subprojects/tuner-core/src/Models/Languages.vala:123
 msgctxt "Languages"
 msgid "Hindi"
 msgstr "印地文"
 
-#: src/Models/Languages.vala:124
+#: subprojects/tuner-core/src/Models/Languages.vala:124
 msgctxt "Languages"
 msgid "Hiri Motu"
 msgstr "希里摩圖語"
 
-#: src/Models/Languages.vala:125
+#: subprojects/tuner-core/src/Models/Languages.vala:125
 msgctxt "Languages"
 msgid "Croatian"
 msgstr "克羅埃西亞料理"
 
-#: src/Models/Languages.vala:126
+#: subprojects/tuner-core/src/Models/Languages.vala:126
 msgctxt "Languages"
 msgid "Haitian"
 msgstr "海地克里奧爾語"
 
-#: src/Models/Languages.vala:127
+#: subprojects/tuner-core/src/Models/Languages.vala:127
 msgctxt "Languages"
 msgid "Hungarian"
 msgstr "匈牙利料理"
 
-#: src/Models/Languages.vala:128
+#: subprojects/tuner-core/src/Models/Languages.vala:128
 msgctxt "Languages"
 msgid "Armenian"
 msgstr "亞美尼亞語"
 
-#: src/Models/Languages.vala:129
+#: subprojects/tuner-core/src/Models/Languages.vala:129
 msgctxt "Languages"
 msgid "Herero"
 msgstr "赫雷羅語"
 
-#: src/Models/Languages.vala:131
+#: subprojects/tuner-core/src/Models/Languages.vala:131
 msgctxt "Languages"
 msgid "Interlingua"
 msgstr "拉丁國際語"
 
-#: src/Models/Languages.vala:132
+#: subprojects/tuner-core/src/Models/Languages.vala:132
 msgctxt "Languages"
 msgid "Indonesian"
 msgstr "印尼文"
 
-#: src/Models/Languages.vala:133
+#: subprojects/tuner-core/src/Models/Languages.vala:133
 msgctxt "Languages"
 msgid "Interlingue"
 msgstr ""
 
-#: src/Models/Languages.vala:134
+#: subprojects/tuner-core/src/Models/Languages.vala:134
 msgctxt "Languages"
 msgid "Igbo"
 msgstr "伊博語"
 
-#: src/Models/Languages.vala:135
+#: subprojects/tuner-core/src/Models/Languages.vala:135
 msgctxt "Languages"
 msgid "Sichuan Yi"
 msgstr "彝語北部方言"
 
-#: src/Models/Languages.vala:136
+#: subprojects/tuner-core/src/Models/Languages.vala:136
 msgctxt "Languages"
 msgid "Inupiaq"
 msgstr "依努庇克語"
 
-#: src/Models/Languages.vala:137
+#: subprojects/tuner-core/src/Models/Languages.vala:137
 msgctxt "Languages"
 msgid "Ido"
 msgstr ""
 
-#: src/Models/Languages.vala:138
+#: subprojects/tuner-core/src/Models/Languages.vala:138
 msgctxt "Languages"
 msgid "Icelandic"
 msgstr "冰島語"
 
-#: src/Models/Languages.vala:139
+#: subprojects/tuner-core/src/Models/Languages.vala:139
 msgctxt "Languages"
 msgid "Italian"
 msgstr "義大利料理"
 
-#: src/Models/Languages.vala:140
+#: subprojects/tuner-core/src/Models/Languages.vala:140
 msgctxt "Languages"
 msgid "Inuktitut"
 msgstr "因紐特語"
 
-#: src/Models/Languages.vala:142
+#: subprojects/tuner-core/src/Models/Languages.vala:142
 msgctxt "Languages"
 msgid "Japanese"
 msgstr "日文"
 
-#: src/Models/Languages.vala:143
+#: subprojects/tuner-core/src/Models/Languages.vala:143
 msgctxt "Languages"
 msgid "Javanese"
 msgstr "爪哇語"
 
-#: src/Models/Languages.vala:145
+#: subprojects/tuner-core/src/Models/Languages.vala:145
 msgctxt "Languages"
 msgid "Georgian"
 msgstr "喬治亞料理"
 
-#: src/Models/Languages.vala:146
+#: subprojects/tuner-core/src/Models/Languages.vala:146
 msgctxt "Languages"
 msgid "Kongo"
 msgstr "剛果語"
 
-#: src/Models/Languages.vala:147
+#: subprojects/tuner-core/src/Models/Languages.vala:147
 msgctxt "Languages"
 msgid "Kikuyu"
 msgstr "基庫尤語"
 
-#: src/Models/Languages.vala:148
+#: subprojects/tuner-core/src/Models/Languages.vala:148
 msgctxt "Languages"
 msgid "Kwanyama"
 msgstr "貢耶瑪語"
 
-#: src/Models/Languages.vala:149
+#: subprojects/tuner-core/src/Models/Languages.vala:149
 msgctxt "Languages"
 msgid "Kazakh"
 msgstr "哈薩克語"
 
-#: src/Models/Languages.vala:150
+#: subprojects/tuner-core/src/Models/Languages.vala:150
 msgctxt "Languages"
 msgid "Kalaallisut"
 msgstr "格陵蘭語"
 
-#: src/Models/Languages.vala:151
+#: subprojects/tuner-core/src/Models/Languages.vala:151
 msgctxt "Languages"
 msgid "Khmer"
 msgstr "高棉語(Khmer)"
 
-#: src/Models/Languages.vala:152
+#: subprojects/tuner-core/src/Models/Languages.vala:152
 msgctxt "Languages"
 msgid "Kannada"
 msgstr "坎拿達語"
 
-#: src/Models/Languages.vala:153
+#: subprojects/tuner-core/src/Models/Languages.vala:153
 msgctxt "Languages"
 msgid "Korean"
 msgstr "韓文"
 
-#: src/Models/Languages.vala:154
+#: subprojects/tuner-core/src/Models/Languages.vala:154
 msgctxt "Languages"
 msgid "Kanuri"
 msgstr "卡努里語"
 
-#: src/Models/Languages.vala:155
+#: subprojects/tuner-core/src/Models/Languages.vala:155
 msgctxt "Languages"
 msgid "Kashmiri"
 msgstr "克什米爾語"
 
-#: src/Models/Languages.vala:156
+#: subprojects/tuner-core/src/Models/Languages.vala:156
 msgctxt "Languages"
 msgid "Kurdish"
 msgstr "庫德語"
 
-#: src/Models/Languages.vala:157
+#: subprojects/tuner-core/src/Models/Languages.vala:157
 msgctxt "Languages"
 msgid "Komi"
 msgstr "科米語"
 
-#: src/Models/Languages.vala:158
+#: subprojects/tuner-core/src/Models/Languages.vala:158
 msgctxt "Languages"
 msgid "Cornish"
 msgstr "康瓦爾語"
 
-#: src/Models/Languages.vala:159
+#: subprojects/tuner-core/src/Models/Languages.vala:159
 msgctxt "Languages"
 msgid "Kirghiz"
 msgstr "吉爾吉斯語"
 
-#: src/Models/Languages.vala:161
+#: subprojects/tuner-core/src/Models/Languages.vala:161
 msgctxt "Languages"
 msgid "Latin"
 msgstr "拉丁風"
 
-#: src/Models/Languages.vala:162
+#: subprojects/tuner-core/src/Models/Languages.vala:162
 msgctxt "Languages"
 msgid "Luxembourgish"
 msgstr "盧森堡語"
 
-#: src/Models/Languages.vala:163
+#: subprojects/tuner-core/src/Models/Languages.vala:163
 msgctxt "Languages"
 msgid "Ganda"
 msgstr "盧干達語"
 
-#: src/Models/Languages.vala:164
+#: subprojects/tuner-core/src/Models/Languages.vala:164
 msgctxt "Languages"
 msgid "Limburgish"
 msgstr "林堡語"
 
-#: src/Models/Languages.vala:165
+#: subprojects/tuner-core/src/Models/Languages.vala:165
 msgctxt "Languages"
 msgid "Lingala"
 msgstr "林加拉語"
 
-#: src/Models/Languages.vala:166
+#: subprojects/tuner-core/src/Models/Languages.vala:166
 msgctxt "Languages"
 msgid "Lao"
 msgstr "寮國料理"
 
-#: src/Models/Languages.vala:167
+#: subprojects/tuner-core/src/Models/Languages.vala:167
 msgctxt "Languages"
 msgid "Lithuanian"
 msgstr "立陶宛語"
 
-#: src/Models/Languages.vala:168
+#: subprojects/tuner-core/src/Models/Languages.vala:168
 msgctxt "Languages"
 msgid "Latvian"
 msgstr "拉脫維亞語"
 
-#: src/Models/Languages.vala:170
+#: subprojects/tuner-core/src/Models/Languages.vala:170
 msgctxt "Languages"
 msgid "Malagasy"
 msgstr "馬達加斯加料理"
 
-#: src/Models/Languages.vala:171
+#: subprojects/tuner-core/src/Models/Languages.vala:171
 msgctxt "Languages"
 msgid "Marshallese"
 msgstr "馬紹爾語"
 
-#: src/Models/Languages.vala:172
+#: subprojects/tuner-core/src/Models/Languages.vala:172
 msgctxt "Languages"
 msgid "Maori"
 msgstr "毛利語"
 
-#: src/Models/Languages.vala:173
+#: subprojects/tuner-core/src/Models/Languages.vala:173
 msgctxt "Languages"
 msgid "Macedonian"
 msgstr "馬其頓語"
 
-#: src/Models/Languages.vala:174
+#: subprojects/tuner-core/src/Models/Languages.vala:174
 msgctxt "Languages"
 msgid "Malayalam"
 msgstr "馬來亞拉姆文"
 
-#: src/Models/Languages.vala:175
+#: subprojects/tuner-core/src/Models/Languages.vala:175
 msgctxt "Languages"
 msgid "Mongolian"
 msgstr "蒙古語"
 
-#: src/Models/Languages.vala:176
+#: subprojects/tuner-core/src/Models/Languages.vala:176
 msgctxt "Languages"
 msgid "Marathi"
 msgstr "馬拉地文"
 
-#: src/Models/Languages.vala:177
+#: subprojects/tuner-core/src/Models/Languages.vala:177
 msgctxt "Languages"
 msgid "Malay"
 msgstr "馬來語"
 
-#: src/Models/Languages.vala:178
+#: subprojects/tuner-core/src/Models/Languages.vala:178
 msgctxt "Languages"
 msgid "Maltese"
 msgstr "馬爾他語"
 
-#: src/Models/Languages.vala:179
+#: subprojects/tuner-core/src/Models/Languages.vala:179
 msgctxt "Languages"
 msgid "Burmese"
 msgstr "緬甸語"
 
-#: src/Models/Languages.vala:181
+#: subprojects/tuner-core/src/Models/Languages.vala:181
 msgctxt "Languages"
 msgid "Nauru"
 msgstr "諾魯"
 
-#: src/Models/Languages.vala:182
+#: subprojects/tuner-core/src/Models/Languages.vala:182
 msgctxt "Languages"
 msgid "Norwegian Bokmal"
 msgstr "挪威書面語"
 
-#: src/Models/Languages.vala:183
+#: subprojects/tuner-core/src/Models/Languages.vala:183
 msgctxt "Languages"
 msgid "North Ndebele"
 msgstr "北方 Ndebele 語"
 
-#: src/Models/Languages.vala:184
+#: subprojects/tuner-core/src/Models/Languages.vala:184
 msgctxt "Languages"
 msgid "Nepali"
 msgstr "尼泊爾語"
 
-#: src/Models/Languages.vala:185
+#: subprojects/tuner-core/src/Models/Languages.vala:185
 msgctxt "Languages"
 msgid "Ndonga"
 msgstr "恩敦加語"
 
-#: src/Models/Languages.vala:186
+#: subprojects/tuner-core/src/Models/Languages.vala:186
 msgctxt "Languages"
 msgid "Dutch"
 msgstr "荷蘭語"
 
-#: src/Models/Languages.vala:187
+#: subprojects/tuner-core/src/Models/Languages.vala:187
 msgctxt "Languages"
 msgid "Norwegian Nynorsk"
 msgstr "新挪威語"
 
-#: src/Models/Languages.vala:188
+#: subprojects/tuner-core/src/Models/Languages.vala:188
 msgctxt "Languages"
 msgid "Norwegian"
 msgstr "挪威語"
 
-#: src/Models/Languages.vala:189
+#: subprojects/tuner-core/src/Models/Languages.vala:189
 msgctxt "Languages"
 msgid "South Ndebele"
 msgstr "南方 Ndebele 語"
 
-#: src/Models/Languages.vala:190
+#: subprojects/tuner-core/src/Models/Languages.vala:190
 msgctxt "Languages"
 msgid "Navajo"
 msgstr "納瓦霍語"
 
-#: src/Models/Languages.vala:191
+#: subprojects/tuner-core/src/Models/Languages.vala:191
 msgctxt "Languages"
 msgid "Chichewa"
 msgstr "齊切瓦語"
 
-#: src/Models/Languages.vala:193
+#: subprojects/tuner-core/src/Models/Languages.vala:193
 msgctxt "Languages"
 msgid "Occitan"
 msgstr "奧克西坦語"
 
-#: src/Models/Languages.vala:194
+#: subprojects/tuner-core/src/Models/Languages.vala:194
 msgctxt "Languages"
 msgid "Ojibwa"
 msgstr "歐及布威語"
 
-#: src/Models/Languages.vala:195
+#: subprojects/tuner-core/src/Models/Languages.vala:195
 msgctxt "Languages"
 msgid "Oromo"
 msgstr "奧羅莫語"
 
-#: src/Models/Languages.vala:196
+#: subprojects/tuner-core/src/Models/Languages.vala:196
 msgctxt "Languages"
 msgid "Oriya"
 msgstr "歐利亞語"
 
-#: src/Models/Languages.vala:197
+#: subprojects/tuner-core/src/Models/Languages.vala:197
 msgctxt "Languages"
 msgid "Ossetian"
 msgstr "奧塞梯語"
 
-#: src/Models/Languages.vala:199
+#: subprojects/tuner-core/src/Models/Languages.vala:199
 msgctxt "Languages"
 msgid "Punjabi"
 msgstr "旁遮普文"
 
-#: src/Models/Languages.vala:200
+#: subprojects/tuner-core/src/Models/Languages.vala:200
 msgctxt "Languages"
 msgid "Pali"
 msgstr "巴利語"
 
-#: src/Models/Languages.vala:201
+#: subprojects/tuner-core/src/Models/Languages.vala:201
 msgctxt "Languages"
 msgid "Polish"
 msgstr "波蘭料理"
 
-#: src/Models/Languages.vala:202
+#: subprojects/tuner-core/src/Models/Languages.vala:202
 msgctxt "Languages"
 msgid "Pashto"
 msgstr "普什圖語"
 
-#: src/Models/Languages.vala:203
+#: subprojects/tuner-core/src/Models/Languages.vala:203
 msgctxt "Languages"
 msgid "Portuguese"
 msgstr "葡萄牙語"
 
-#: src/Models/Languages.vala:205
+#: subprojects/tuner-core/src/Models/Languages.vala:205
 msgctxt "Languages"
 msgid "Quechua"
 msgstr "克丘亞語"
 
-#: src/Models/Languages.vala:207
+#: subprojects/tuner-core/src/Models/Languages.vala:207
 msgctxt "Languages"
 msgid "Romansh"
 msgstr "羅曼什語"
 
-#: src/Models/Languages.vala:208
+#: subprojects/tuner-core/src/Models/Languages.vala:208
 msgctxt "Languages"
 msgid "Rundi"
 msgstr "隆迪語"
 
-#: src/Models/Languages.vala:209
+#: subprojects/tuner-core/src/Models/Languages.vala:209
 msgctxt "Languages"
 msgid "Romanian"
 msgstr "羅馬尼亞語"
 
-#: src/Models/Languages.vala:210
+#: subprojects/tuner-core/src/Models/Languages.vala:210
 msgctxt "Languages"
 msgid "Russian"
 msgstr "俄羅斯文"
 
-#: src/Models/Languages.vala:211
+#: subprojects/tuner-core/src/Models/Languages.vala:211
 msgctxt "Languages"
 msgid "Kinyarwanda"
 msgstr "盧安達語"
 
-#: src/Models/Languages.vala:213
+#: subprojects/tuner-core/src/Models/Languages.vala:213
 msgctxt "Languages"
 msgid "Sanskrit"
 msgstr "梵語"
 
-#: src/Models/Languages.vala:214
+#: subprojects/tuner-core/src/Models/Languages.vala:214
 msgctxt "Languages"
 msgid "Sardinian"
 msgstr "薩丁尼亞語"
 
-#: src/Models/Languages.vala:215
+#: subprojects/tuner-core/src/Models/Languages.vala:215
 msgctxt "Languages"
 msgid "Sindhi"
 msgstr "信德語"
 
-#: src/Models/Languages.vala:216
+#: subprojects/tuner-core/src/Models/Languages.vala:216
 msgctxt "Languages"
 msgid "Northern Sami"
 msgstr "北方薩米語"
 
-#: src/Models/Languages.vala:217
+#: subprojects/tuner-core/src/Models/Languages.vala:217
 msgctxt "Languages"
 msgid "Sango"
 msgstr "桑戈語"
 
-#: src/Models/Languages.vala:218
+#: subprojects/tuner-core/src/Models/Languages.vala:218
 msgctxt "Languages"
 msgid "Sinhala"
 msgstr "僧伽羅語"
 
-#: src/Models/Languages.vala:219
+#: subprojects/tuner-core/src/Models/Languages.vala:219
 msgctxt "Languages"
 msgid "Slovak"
 msgstr "斯洛伐克語"
 
-#: src/Models/Languages.vala:220
+#: subprojects/tuner-core/src/Models/Languages.vala:220
 msgctxt "Languages"
 msgid "Slovenian"
 msgstr "斯洛維尼亞語"
 
-#: src/Models/Languages.vala:221
+#: subprojects/tuner-core/src/Models/Languages.vala:221
 msgctxt "Languages"
 msgid "Samoan"
 msgstr "薩摩亞語"
 
-#: src/Models/Languages.vala:222
+#: subprojects/tuner-core/src/Models/Languages.vala:222
 msgctxt "Languages"
 msgid "Shona"
 msgstr "修納語"
 
-#: src/Models/Languages.vala:223
+#: subprojects/tuner-core/src/Models/Languages.vala:223
 msgctxt "Languages"
 msgid "Somali"
 msgstr "索馬利語"
 
-#: src/Models/Languages.vala:224
+#: subprojects/tuner-core/src/Models/Languages.vala:224
 msgctxt "Languages"
 msgid "Albanian"
 msgstr "阿爾巴尼亞語"
 
-#: src/Models/Languages.vala:225
+#: subprojects/tuner-core/src/Models/Languages.vala:225
 msgctxt "Languages"
 msgid "Serbian"
 msgstr "塞爾維亞語"
 
-#: src/Models/Languages.vala:226
+#: subprojects/tuner-core/src/Models/Languages.vala:226
 msgctxt "Languages"
 msgid "Swati"
 msgstr "斯瓦特語"
 
-#: src/Models/Languages.vala:227
+#: subprojects/tuner-core/src/Models/Languages.vala:227
 msgctxt "Languages"
 msgid "Southern Sotho"
 msgstr "南方塞索托語"
 
-#: src/Models/Languages.vala:228
+#: subprojects/tuner-core/src/Models/Languages.vala:228
 msgctxt "Languages"
 msgid "Sundanese"
 msgstr "巽他語"
 
-#: src/Models/Languages.vala:229
+#: subprojects/tuner-core/src/Models/Languages.vala:229
 msgctxt "Languages"
 msgid "Swedish"
 msgstr "瑞典語"
 
-#: src/Models/Languages.vala:230
+#: subprojects/tuner-core/src/Models/Languages.vala:230
 msgctxt "Languages"
 msgid "Swahili"
 msgstr "斯瓦希里語"
 
-#: src/Models/Languages.vala:232
+#: subprojects/tuner-core/src/Models/Languages.vala:232
 msgctxt "Languages"
 msgid "Tamil"
 msgstr "坦米爾語"
 
-#: src/Models/Languages.vala:233
+#: subprojects/tuner-core/src/Models/Languages.vala:233
 msgctxt "Languages"
 msgid "Telugu"
 msgstr "泰盧固文"
 
-#: src/Models/Languages.vala:234
+#: subprojects/tuner-core/src/Models/Languages.vala:234
 msgctxt "Languages"
 msgid "Tajik"
 msgstr "塔吉克語"
 
-#: src/Models/Languages.vala:235
+#: subprojects/tuner-core/src/Models/Languages.vala:235
 msgctxt "Languages"
 msgid "Thai"
 msgstr "泰語"
 
-#: src/Models/Languages.vala:236
+#: subprojects/tuner-core/src/Models/Languages.vala:236
 msgctxt "Languages"
 msgid "Tigrinya"
 msgstr "提格里尼亞語"
 
-#: src/Models/Languages.vala:237
+#: subprojects/tuner-core/src/Models/Languages.vala:237
 msgctxt "Languages"
 msgid "Turkmen"
 msgstr "土庫曼語"
 
-#: src/Models/Languages.vala:238
+#: subprojects/tuner-core/src/Models/Languages.vala:238
 msgctxt "Languages"
 msgid "Tagalog"
 msgstr "塔加拉語"
 
-#: src/Models/Languages.vala:239
+#: subprojects/tuner-core/src/Models/Languages.vala:239
 msgctxt "Languages"
 msgid "Tswana"
 msgstr "茨瓦納語"
 
-#: src/Models/Languages.vala:240
+#: subprojects/tuner-core/src/Models/Languages.vala:240
 msgctxt "Languages"
 msgid "Tonga"
 msgstr "湯加語"
 
-#: src/Models/Languages.vala:241
+#: subprojects/tuner-core/src/Models/Languages.vala:241
 msgctxt "Languages"
 msgid "Turkish"
 msgstr "土耳其文"
 
-#: src/Models/Languages.vala:242
+#: subprojects/tuner-core/src/Models/Languages.vala:242
 msgctxt "Languages"
 msgid "Tsonga"
 msgstr "聰加語"
 
-#: src/Models/Languages.vala:243
+#: subprojects/tuner-core/src/Models/Languages.vala:243
 msgctxt "Languages"
 msgid "Tatar"
 msgstr "韃靼語"
 
-#: src/Models/Languages.vala:244
+#: subprojects/tuner-core/src/Models/Languages.vala:244
 msgctxt "Languages"
 msgid "Twi"
 msgstr "契維語"
 
-#: src/Models/Languages.vala:245
+#: subprojects/tuner-core/src/Models/Languages.vala:245
 msgctxt "Languages"
 msgid "Tahitian"
 msgstr "大溪地語"
 
-#: src/Models/Languages.vala:247
+#: subprojects/tuner-core/src/Models/Languages.vala:247
 msgctxt "Languages"
 msgid "Uighur"
 msgstr "維吾爾語"
 
-#: src/Models/Languages.vala:248
+#: subprojects/tuner-core/src/Models/Languages.vala:248
 msgctxt "Languages"
 msgid "Ukrainian"
 msgstr "烏克蘭文"
 
-#: src/Models/Languages.vala:249
+#: subprojects/tuner-core/src/Models/Languages.vala:249
 msgctxt "Languages"
 msgid "Urdu"
 msgstr "烏爾都文"
 
-#: src/Models/Languages.vala:250
+#: subprojects/tuner-core/src/Models/Languages.vala:250
 msgctxt "Languages"
 msgid "Uzbek"
 msgstr "烏茲別克語"
 
-#: src/Models/Languages.vala:252
+#: subprojects/tuner-core/src/Models/Languages.vala:252
 msgctxt "Languages"
 msgid "Venda"
 msgstr "文達語"
 
-#: src/Models/Languages.vala:253
+#: subprojects/tuner-core/src/Models/Languages.vala:253
 msgctxt "Languages"
 msgid "Vietnamese"
 msgstr "越南料理"
 
-#: src/Models/Languages.vala:254
+#: subprojects/tuner-core/src/Models/Languages.vala:254
 msgctxt "Languages"
 msgid "Volapuk"
 msgstr ""
 
-#: src/Models/Languages.vala:256
+#: subprojects/tuner-core/src/Models/Languages.vala:256
 msgctxt "Languages"
 msgid "Walloon"
 msgstr "華隆語"
 
-#: src/Models/Languages.vala:257
+#: subprojects/tuner-core/src/Models/Languages.vala:257
 msgctxt "Languages"
 msgid "Wolof"
 msgstr "沃洛夫語"
 
-#: src/Models/Languages.vala:259
+#: subprojects/tuner-core/src/Models/Languages.vala:259
 msgctxt "Languages"
 msgid "Xhosa"
 msgstr "科薩語"
 
-#: src/Models/Languages.vala:261
+#: subprojects/tuner-core/src/Models/Languages.vala:261
 msgctxt "Languages"
 msgid "Yiddish"
 msgstr "意第緒語"
 
-#: src/Models/Languages.vala:262
+#: subprojects/tuner-core/src/Models/Languages.vala:262
 msgctxt "Languages"
 msgid "Yoruba"
 msgstr "約魯巴語"
 
-#: src/Models/Languages.vala:264
+#: subprojects/tuner-core/src/Models/Languages.vala:264
 msgctxt "Languages"
 msgid "Zhuang"
 msgstr "壯語"
 
-#: src/Models/Languages.vala:265
+#: subprojects/tuner-core/src/Models/Languages.vala:265
 msgctxt "Languages"
 msgid "Chinese"
 msgstr "中文（華語）"
 
-#: src/Models/Languages.vala:266
+#: subprojects/tuner-core/src/Models/Languages.vala:266
 msgctxt "Languages"
 msgid "Zulu"
 msgstr "祖魯語"
