@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-17 15:53-0800\n"
-"PO-Revision-Date: 2026-12-03 21:03+0000\n"
+"PO-Revision-Date: 2026-12-04 21:51+0000\n"
 "Last-Translator: Masowick <masowick@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/tuner/extra/de/>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: data/io.github.tuner_labs.tuner.gtk4.desktop.in:9
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:21
@@ -74,97 +74,100 @@ msgstr "Tuner über die Lautstärkeanzeige steuern"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:80
 msgid "Tuner with light theme, Discover"
-msgstr ""
+msgstr "Tuner im hellen Design, Sender entdecken"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:84
 msgid "Tuner history and favorite tracks"
-msgstr ""
+msgstr "Tuner-Verlauf und Lieblingstitel"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:88
 msgid "Tuner Jukebox playing, looking at saved search"
 msgstr ""
+"Tuner-Jukebox bei der Wiedergabe, Ansicht einer gespeicherten Suchanfrage"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:92
 msgid "Tuner offline"
-msgstr ""
+msgstr "Tuner offline"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:96
 msgid "Tuner search bar"
-msgstr ""
+msgstr "Tuner-Suchleiste"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:100
 msgid "Tuner starred stations with the preferences menu open"
-msgstr ""
+msgstr "Favorisierte Sender in Tuner mit geöffnetem Einstellungsmenü"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:104
 msgid "Tuner showing trending stations"
-msgstr ""
+msgstr "Tuner zeigt angesagte Sender"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:108
 msgid "Tuner with the dark theme"
-msgstr ""
+msgstr "Tuner im dunklen Design"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:116
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:130
 msgid "Feature release:"
-msgstr ""
+msgstr "Funktionsupdate:"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:118
 msgid "Station streams sharable via QR Code"
-msgstr ""
+msgstr "Senderstreams lassen sich per QR-Code teilen"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:119
 msgid "Right Clicking tracks in History offers MusicBrainz Search"
 msgstr ""
+"Per Rechtsklick auf Titel im Verlauf lässt sich nach ihnen auf MusicBrainz "
+"suchen"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:120
 msgid "Hearted tracks can be saved for All Time"
-msgstr ""
+msgstr "Mit Herz markierte Titel lassen sich in „Für immer“ speichern"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:121
 msgid "Add notes on Starred Stations"
-msgstr ""
+msgstr "Notizen bei favorisierten Sendern hinzufügen"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:122
 msgid "MPRIS implementation improved"
-msgstr ""
+msgstr "MPRIS-Implementierung verbessert"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:123
 msgid "Preferences enhanced"
-msgstr ""
+msgstr "Einstellungen erweitert"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:132
 msgid "Station change crossfade added"
-msgstr ""
+msgstr "Überblendung beim Senderwechsel hinzugefügt"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:133
 msgid "History view revamped"
-msgstr ""
+msgstr "Verlaufsansicht überarbeitet"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:134
 msgid "Icon animations added"
-msgstr ""
+msgstr "Symbolanimationen hinzugefügt"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:135
 msgid "Networking improvements"
-msgstr ""
+msgstr "Verbesserungen bei der Netzwerkverbindung"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:136
 msgid "Refactored audio player and removed use of deprecated GstPlayer"
-msgstr ""
+msgstr "Audioplayer überarbeitet und veralteten GstPlayer entfernt"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:137
 msgid "Refactored metadata processing and title transitions"
-msgstr ""
+msgstr "Metadatenverarbeitung und Titelübergänge überarbeitet"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:138
 msgid "Jingle preferences added"
-msgstr ""
+msgstr "Jingle-Einstellungen hinzugefügt"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:139
 msgid "Translations updated and expanded"
-msgstr ""
+msgstr "Übersetzungen aktualisiert und erweitert"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:140
 msgid "Updated freedesktop platform from 25.08 to 26.08"
-msgstr ""
+msgstr "Freedesktop-Plattform von 25.08 auf 26.08 aktualisiert"
