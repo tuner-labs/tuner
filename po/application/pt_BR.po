@@ -10,8 +10,8 @@ msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-17 19:23-0800\n"
-"PO-Revision-Date: 2026-12-03 19:17+0000\n"
-"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
+"PO-Revision-Date: 2026-12-05 17:09+0000\n"
+"Last-Translator: technosf <535060+technosf@users.noreply.github.com>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "tuner/tuner-ui/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: src/App.vala:173
 #, fuzzy
@@ -56,9 +56,8 @@ msgid "Preferences"
 msgstr "Preferências"
 
 #: src/windows/MainWindow.vala:288
-#, fuzzy
 msgid "Search for Stations (Ctrl+F)"
-msgstr "Search for Stations (Ctrl+F)"
+msgstr "Procurar Estações (Ctrl+F)"
 
 #. Selections
 #. TRANSLATORS: Side menu entry: a random selection of stations to discover
@@ -67,9 +66,8 @@ msgid "Discover"
 msgstr "Descobrir"
 
 #: src/windows/MainWindow.vala:417
-#, fuzzy
 msgid "Stations to discover"
-msgstr "Stations to discover"
+msgstr "Estações para descobrir"
 
 #. TRANSLATORS: Side menu entry: stations that are trending in the directory
 #: src/windows/MainWindow.vala:420
@@ -88,9 +86,8 @@ msgid "Jukebox"
 msgstr "Jukebox"
 
 #: src/windows/MainWindow.vala:428
-#, fuzzy
 msgid "Double click to play random stations, one after another"
-msgstr "Double click to play random stations, one after another"
+msgstr "Clique duas vezes para jogar estações aleatórias, uma após a outra"
 
 #. TRANSLATORS: Side menu section heading
 #: src/windows/MainWindow.vala:442
@@ -104,9 +101,10 @@ msgid "Starred by You"
 msgstr "Estrelado por você"
 
 #: src/windows/MainWindow.vala:451
-#, fuzzy
 msgid "Your starred stations; then type in the search box to filter them"
-msgstr "Your starred stations; then type in the search box to filter them"
+msgstr ""
+"Suas estações estreladas; em seguida, digite na caixa de pesquisa para "
+"filtrar-los"
 
 #: src/windows/MainWindow.vala:459
 msgid "Latest Search"
@@ -146,9 +144,8 @@ msgid "Talk, News, Sport"
 msgstr "Conversa, Notícias, Desporto"
 
 #: src/windows/MainWindow.vala:537
-#, fuzzy
 msgid "Search stations"
-msgstr "Search stations"
+msgstr "Estações de pesquisa"
 
 #. As in the GTK3 app: a panel that slides down under the header, the entry centred in it
 #: src/windows/MainWindow.vala:564
@@ -165,9 +162,8 @@ msgstr "Descobrir mais estações"
 
 #. The listening time
 #: src/windows/MainWindow.vala:690
-#, fuzzy
 msgid "Listening time: this station, and in total"
-msgstr "Listening time: this station, and in total"
+msgstr "Tempo de escuta: esta estação, e no total"
 
 #. TRANSLATORS: Heading shown when the station directory cannot be reached
 #. Once the first set is on show it sets its own heading; later, back online, the message just goes
@@ -181,9 +177,8 @@ msgstr "Offline"
 #. A "Connecting…" or "Offline" message fades out before the first heading comes in
 #: src/windows/MainWindow.vala:826 src/windows/MainWindow.vala:830
 #: src/windows/MainWindow.vala:1861
-#, fuzzy
 msgid "Connecting to the station directory…"
-msgstr "Connecting to the station directory…"
+msgstr "Conectando-se ao diretório da estação.."
 
 #. Theme
 #. TRANSLATORS: Theme choice: follow the system light or dark setting
@@ -237,18 +232,16 @@ msgstr ""
 "última estação tocada"
 
 #: src/windows/MainWindow.vala:996
-#, fuzzy
 msgid "Save all Hearted tracks for All Time"
-msgstr "Save all Hearted tracks for All Time"
+msgstr "Salvar todas as faixas Hearted para todo o tempo"
 
 #: src/windows/MainWindow.vala:997
-#, fuzzy
 msgid ""
 "If enabled, hearted tracks are also kept in the All Time list in History, "
 "which survives restarts and clearing the history"
 msgstr ""
-"If enabled, hearted tracks are also kept in the All Time list in History, "
-"which survives restarts and clearing the history"
+"Se ativado, faixas de coração também são mantidas na lista All Time in "
+"History, que sobrevive a reinicializações e clareirando a história"
 
 #. Playback
 #: src/windows/MainWindow.vala:1002
@@ -264,34 +257,30 @@ msgstr ""
 "por uma saída de rede"
 
 #: src/windows/MainWindow.vala:1004
-#, fuzzy
 msgid "Keep playing when the window is closed"
-msgstr "Keep playing when the window is closed"
+msgstr "Continue jogando quando a janela estiver fechada"
 
 #: src/windows/MainWindow.vala:1005
-#, fuzzy
 msgid ""
 "If disabled, closing the window quits Tuner and stops playback instead of "
 "continuing to play in the background"
 msgstr ""
-"If disabled, closing the window quits Tuner and stops playback instead of "
-"continuing to play in the background"
+"Se desativado, fechar a janela sai do Tuner e pára a reprodução em vez de "
+"continuar a jogar em segundo plano"
 
 #: src/windows/MainWindow.vala:1007
-#, fuzzy
 msgid "Keep the computer awake while playing"
-msgstr "Keep the computer awake while playing"
+msgstr "Mantenha o computador acordado enquanto joga"
 
 #: src/windows/MainWindow.vala:1008
-#, fuzzy
 msgid ""
 "If enabled, Tuner stops the computer suspending while a station plays, so it "
 "keeps playing with the screen locked. If disabled, the computer may suspend "
 "when idle and playback will stop"
 msgstr ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
+"Se ativado, Tuner pára o computador suspendendo enquanto uma estação joga, "
+"então ele continua jogando com a tela bloqueada. Se desativado, o computador "
+"pode suspender quando ocioso e a reprodução irá parar"
 
 #. Stream info: the options that refine it are indented beneath it
 #: src/windows/MainWindow.vala:1013
@@ -323,20 +312,18 @@ msgid "Show a movable popup with images discovered in the stream metadata"
 msgstr "Mostrar um popup móvel com imagens descobertas nos metadados do fluxo"
 
 #: src/windows/MainWindow.vala:1021
-#, fuzzy
 msgid "Keep the image popup behind when it is sent back"
-msgstr "Keep the image popup behind when it is sent back"
+msgstr "Mantenha a imagem popup para trás quando for enviada de volta"
 
 #: src/windows/MainWindow.vala:1022
-#, fuzzy
 msgid ""
 "If you send the popup behind other windows (double click it), it stays there "
 "when its image changes or comes back after a station change, instead of "
 "coming to the front"
 msgstr ""
-"If you send the popup behind other windows (double click it), it stays there "
-"when its image changes or comes back after a station change, instead of "
-"coming to the front"
+"Se você enviar o pop-up atrás de outras janelas (clique duas vezes), ele "
+"fica lá quando sua imagem muda ou volta após uma mudança de estação, em vez "
+"de vir para a frente"
 
 #: src/windows/MainWindow.vala:1025
 msgid "Shrink title dynamically with the text"
@@ -390,9 +377,8 @@ msgstr "Selecionar um arquivo"
 
 #. The presentation layer's version is the main one
 #: src/windows/MainWindow.vala:1105
-#, fuzzy
 msgid "Find & listen to Internet radio stations"
-msgstr "Find & listen to Internet radio stations"
+msgstr "Encontrar e ouvir estações de rádio de Internet"
 
 #. TRANSLATORS: The two %s are version numbers
 #: src/windows/MainWindow.vala:1107
@@ -419,9 +405,8 @@ msgid "Tuner on Github"
 msgstr "Tuner on Github"
 
 #: src/windows/MainWindow.vala:1171
-#, fuzzy
 msgid "An error occurred during playback."
-msgstr "An error occurred during playback."
+msgstr "Um erro ocorreu durante a reprodução."
 
 #. TRANSLATORS: Window title: the app name before the name of the playing station
 #: src/windows/MainWindow.vala:1211
@@ -431,10 +416,9 @@ msgstr "Tuner: "
 
 #. TRANSLATORS: First entry of the country drop-down: no country chosen
 #: src/windows/MainWindow.vala:1295
-#, fuzzy
 msgctxt "country drop-down"
 msgid "Country"
-msgstr "Country"
+msgstr "Pais"
 
 #: src/windows/MainWindow.vala:1350 src/windows/MainWindow.vala:1882
 msgid "Stations to Discover"
@@ -442,24 +426,22 @@ msgstr "Estações para descobrir"
 
 #. TRANSLATORS: Heading; %d is the number of starred stations
 #: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1540
-#, fuzzy
 msgid "No starred stations yet"
-msgstr "No starred stations yet"
+msgstr "Nenhuma estação estrelada ainda"
 
 #. TRANSLATORS: Heading; %d is the number of starred stations
 #: src/windows/MainWindow.vala:1378 src/windows/MainWindow.vala:1546
-#, c-format, fuzzy
+#, c-format
 msgid "Starred by You:  %d"
-msgstr "Starred by You:  %d"
+msgstr "Estrelado por Você: %d"
 
 #: src/windows/MainWindow.vala:1462 src/windows/MainWindow.vala:1464
 msgid "Trending Stations in the last 24 hours"
 msgstr "Estações de Tendência nas últimas 24 horas"
 
 #: src/windows/MainWindow.vala:1469 src/windows/MainWindow.vala:1471
-#, fuzzy
 msgid "Most listened to Stations"
-msgstr "Most listened to Stations"
+msgstr "A maioria das estações ouvidas"
 
 #. TRANSLATORS: Heading; %s is the text that was searched for
 #: src/windows/MainWindow.vala:1481 src/windows/MainWindow.vala:1883
@@ -467,14 +449,13 @@ msgid "Search Results"
 msgstr "Resultados da pesquisa"
 
 #: src/windows/MainWindow.vala:1481
-#, c-format, fuzzy
+#, c-format
 msgid "Search Results: '%s'"
-msgstr "Search Results: '%s'"
+msgstr "Resultados da pesquisa: '%s'"
 
 #: src/windows/MainWindow.vala:1503
-#, fuzzy
 msgid "No search result yet..."
-msgstr "No search result yet..."
+msgstr "Nenhum resultado de pesquisa ainda..."
 
 #. TRANSLATORS: Heading; the first %d is how many starred stations match the filter, the second how many are starred
 #: src/windows/MainWindow.vala:1543
