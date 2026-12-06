@@ -8,11 +8,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: application\n"
-"Report-Msgid-Bugs-To: \n"
+"Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-17 19:23-0800\n"
-"PO-Revision-Date: 2026-11-07 08:17+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"PO-Revision-Date: 2026-12-06 06:45+0000\n"
+"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "ca/>\n"
 "Language: ca\n"
@@ -20,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.11.2.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: src/App.vala:173
 #, fuzzy
@@ -184,9 +183,10 @@ msgstr ""
 #. Once the first set is on show it sets its own heading; later, back online, the message just goes
 #: src/windows/MainWindow.vala:823 src/windows/MainWindow.vala:830
 #: src/windows/MainWindow.vala:1861 src/windows/MainWindow.vala:1921
+#, fuzzy
 msgctxt "connection status"
 msgid "Offline"
-msgstr ""
+msgstr "Offline"
 
 #. A "Connecting…" or "Offline" message fades out before the first heading comes in
 #: src/windows/MainWindow.vala:826 src/windows/MainWindow.vala:830
@@ -197,9 +197,10 @@ msgstr ""
 #. Theme
 #. TRANSLATORS: Theme choice: follow the system light or dark setting
 #: src/windows/MainWindow.vala:928
+#, fuzzy
 msgctxt "theme choice"
 msgid "System"
-msgstr ""
+msgstr "System"
 
 #: src/windows/MainWindow.vala:929
 #, fuzzy
@@ -453,9 +454,10 @@ msgstr ""
 
 #. TRANSLATORS: First entry of the country drop-down: no country chosen
 #: src/windows/MainWindow.vala:1295
+#, fuzzy
 msgctxt "country drop-down"
 msgid "Country"
-msgstr ""
+msgstr "Country"
 
 #: src/windows/MainWindow.vala:1350 src/windows/MainWindow.vala:1882
 #, fuzzy
@@ -539,14 +541,16 @@ msgstr ""
 
 #. TRANSLATORS: Buttons of the confirmation dialog
 #: src/windows/NoteWindow.vala:43 src/widgets/HistoryButton.vala:265
+#, fuzzy
 msgctxt "button"
 msgid "Cancel"
-msgstr ""
+msgstr "Cancel"
 
 #: src/windows/NoteWindow.vala:46
+#, fuzzy
 msgctxt "button"
 msgid "Save"
-msgstr ""
+msgstr "Save"
 
 #: src/windows/PreferencesWindow.vala:36
 msgid "Play the last station when Tuner starts"
@@ -577,9 +581,10 @@ msgid "These settings are shared with the GTK3 app."
 msgstr ""
 
 #: src/windows/PreferencesWindow.vala:72
+#, fuzzy
 msgctxt "button"
 msgid "Close"
-msgstr ""
+msgstr "Close"
 
 #: src/windows/ShareStreamWindow.vala:50 src/widgets/StationRow.vala:359
 #, fuzzy
@@ -629,9 +634,10 @@ msgstr "Tracks"
 
 #. TRANSLATORS: History summary tile: the number of stations played this session
 #: src/widgets/HistoryButton.vala:129
+#, fuzzy
 msgctxt "history summary"
 msgid "Stations"
-msgstr ""
+msgstr "Stations"
 
 #. TRANSLATORS: History summary tile: the number of tracks marked with a heart this session
 #: src/widgets/HistoryButton.vala:131
@@ -685,9 +691,10 @@ msgid "This permanently removes all hearted tracks saved for All Time."
 msgstr "This permanently removes all hearted tracks saved for All Time."
 
 #: src/widgets/HistoryButton.vala:265
+#, fuzzy
 msgctxt "button"
 msgid "Clear"
-msgstr ""
+msgstr "Clear"
 
 #: src/widgets/HistoryButton.vala:293
 #, fuzzy
@@ -758,9 +765,10 @@ msgstr ""
 
 #. TRANSLATORS: Button that removes a saved search from the list
 #: src/widgets/StationRow.vala:500
+#, fuzzy
 msgctxt "saved search"
 msgid "Remove"
-msgstr ""
+msgstr "Remove"
 
 #: subprojects/tuner-core/src/Models/History.vala:127
 #, fuzzy
