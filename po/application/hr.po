@@ -6,13 +6,14 @@
 # Weblate Translation Memory <noreply-mt-weblate-translation-memory@weblate.org>, 2026.
 # Milo Ivir <mail@milotype.de>, 2026.
 # Milo Ivir <milotype@users.noreply.hosted.weblate.org>, 2026.
+# Automatic translation add-on <noreply-addon-autotranslate@weblate.org>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: application\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-17 19:23-0800\n"
-"PO-Revision-Date: 2026-12-03 19:19+0000\n"
-"Last-Translator: Prefill add-on <noreply-addon-prefill@weblate.org>\n"
+"PO-Revision-Date: 2026-12-09 17:45+0000\n"
+"Last-Translator: Milo Ivir <milotype@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Croatian <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "hr/>\n"
 "Language: hr\n"
@@ -21,12 +22,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.1.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: src/App.vala:173
-#, fuzzy
 msgid "Playing radio"
-msgstr "Playing radio"
+msgstr "Radio svira"
 
 #: src/windows/MainWindow.vala:189
 #, fuzzy
@@ -148,15 +148,13 @@ msgid "Talk, News, Sport"
 msgstr "Razgovor, Vijesti, Sport"
 
 #: src/windows/MainWindow.vala:537
-#, fuzzy
 msgid "Search stations"
-msgstr "Search stations"
+msgstr "Traži stanice"
 
 #. As in the GTK3 app: a panel that slides down under the header, the entry centred in it
 #: src/windows/MainWindow.vala:564
-#, fuzzy
 msgid "Station Search"
-msgstr "Station Search"
+msgstr "Pretraga stanica"
 
 #: src/windows/MainWindow.vala:627
 msgid "Save this search"
@@ -168,15 +166,13 @@ msgstr "Otkrij još stanica"
 
 #. The listening time
 #: src/windows/MainWindow.vala:690
-#, fuzzy
 msgid "Listening time: this station, and in total"
-msgstr "Listening time: this station, and in total"
+msgstr "Vrijeme slušanja: ova stanica i ukupno"
 
 #. TRANSLATORS: Heading shown when the station directory cannot be reached
 #. Once the first set is on show it sets its own heading; later, back online, the message just goes
 #: src/windows/MainWindow.vala:823 src/windows/MainWindow.vala:830
 #: src/windows/MainWindow.vala:1861 src/windows/MainWindow.vala:1921
-#, fuzzy
 msgctxt "connection status"
 msgid "Offline"
 msgstr "Offline"
@@ -184,17 +180,15 @@ msgstr "Offline"
 #. A "Connecting…" or "Offline" message fades out before the first heading comes in
 #: src/windows/MainWindow.vala:826 src/windows/MainWindow.vala:830
 #: src/windows/MainWindow.vala:1861
-#, fuzzy
 msgid "Connecting to the station directory…"
-msgstr "Connecting to the station directory…"
+msgstr "Povezivanje s direktorijem stanice …"
 
 #. Theme
 #. TRANSLATORS: Theme choice: follow the system light or dark setting
 #: src/windows/MainWindow.vala:928
-#, fuzzy
 msgctxt "theme choice"
 msgid "System"
-msgstr "System"
+msgstr "Sustav"
 
 #: src/windows/MainWindow.vala:929
 msgid "Light mode"
@@ -622,10 +616,9 @@ msgstr "Tracks"
 
 #. TRANSLATORS: History summary tile: the number of stations played this session
 #: src/widgets/HistoryButton.vala:129
-#, fuzzy
 msgctxt "history summary"
 msgid "Stations"
-msgstr "Stations"
+msgstr "Stanice"
 
 #. TRANSLATORS: History summary tile: the number of tracks marked with a heart this session
 #: src/widgets/HistoryButton.vala:131
