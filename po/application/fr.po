@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-17 19:23-0800\n"
-"PO-Revision-Date: 2026-12-09 09:51+0000\n"
+"PO-Revision-Date: 2026-12-10 19:18+0000\n"
 "Last-Translator: \"David D.\" <dadu042@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "fr/>\n"
@@ -34,15 +34,15 @@ msgstr "Volume (Ctrl+Haut, Ctrl+Bas)"
 
 #. TRANSLATORS: Tooltip of the directory icon. %s is the directory name, the first %d how many stations it has, the second %d how many tags. Keep the line breaks and tab
 #: src/windows/MainWindow.vala:197
-#, c-format, fuzzy
+#, c-format
 msgid ""
 "Data Provider: %s\n"
 "\n"
 "%d Stations,\t%d Tags"
 msgstr ""
-"Data Provider: %s\n"
+"Fournisseur de données : %s\n"
 "\n"
-"%d Stations,\t%d Tags"
+"%d Stations,\t%d Balises"
 
 #: src/windows/MainWindow.vala:211
 msgid "Star this station"
@@ -239,8 +239,8 @@ msgid ""
 "which survives restarts and clearing the history"
 msgstr ""
 "Si cette option est activée, les pistes étoilées de cœur sont également "
-"conservées dans la liste Tout le temps dans l’historique, qui redémarre et "
-"efface l’historique."
+"conservées dans la liste \"Tout le temps\" dans l’historique, qui redémarre "
+"et efface l’historique"
 
 #. Playback
 #: src/windows/MainWindow.vala:1002
@@ -280,7 +280,7 @@ msgstr ""
 "Si activée, Tuner arrête l’ordinateur pendant la lecture d’une station, il "
 "continue donc à jouer avec l’écran verrouillé. Si cette option est "
 "désactivée, l’ordinateur peut être suspendu lorsque la lecture s’arrêtera et "
-"qu’il est inactif."
+"qu’il est inactif"
 
 #. Stream info: the options that refine it are indented beneath it
 #: src/windows/MainWindow.vala:1013
@@ -353,7 +353,7 @@ msgstr ""
 
 #: src/windows/MainWindow.vala:1033
 msgid "Play startup jingle"
-msgstr "Play startup jingle"
+msgstr "Jouer jingle au démarrage"
 
 #: src/windows/MainWindow.vala:1034
 msgid "If enabled, Tuner plays a short sound when it starts"
@@ -386,7 +386,7 @@ msgstr "Rechercher et écouter des stations de radio sur Internet"
 
 #. TRANSLATORS: The two %s are version numbers
 #: src/windows/MainWindow.vala:1107
-#, c-format, fuzzy
+#, c-format
 msgid ""
 "Tuner GTK4 v%s\n"
 "Tuner core v%s"
@@ -541,9 +541,8 @@ msgid "Close"
 msgstr "Fermer"
 
 #: src/windows/ShareStreamWindow.vala:50 src/widgets/StationRow.vala:359
-#, fuzzy
 msgid "Share stream URI"
-msgstr "Share stream URI"
+msgstr "Partager l'URI de flux"
 
 #: src/windows/ShareStreamWindow.vala:77
 msgid "Click to copy the QR code image to the clipboard"
@@ -613,24 +612,23 @@ msgstr "Durée de lecture totale"
 
 #. The two lists; only the visible one sizes the popover
 #: src/widgets/HistoryButton.vala:180
-#, fuzzy
 msgid ""
 "No tracks yet this session. Click All Time ♥ above to see your hearted "
 "tracks."
 msgstr ""
-"No tracks yet this session. Click All Time ♥ above to see your hearted "
-"tracks."
+"Pas encore de morceaux pour cette session. Cliquez sur Tout le temps ♥ ci-"
+"dessus pour voir vos morceaux préférés."
 
 #. The All Time list is permanent, so confirm before wiping it
 #: src/widgets/HistoryButton.vala:262
-#, fuzzy
 msgid "Clear the All Time list?"
-msgstr "Clear the All Time list?"
+msgstr "Effacer la liste \"Tout le temps\" ?"
 
 #: src/widgets/HistoryButton.vala:263
-#, fuzzy
 msgid "This permanently removes all hearted tracks saved for All Time."
-msgstr "This permanently removes all hearted tracks saved for All Time."
+msgstr ""
+"Cela supprime définitivement toutes les pistes favorites enregistrées pour "
+"\"Tout le temps\"."
 
 #: src/widgets/HistoryButton.vala:265
 msgctxt "button"
@@ -638,24 +636,20 @@ msgid "Clear"
 msgstr "Vider"
 
 #: src/widgets/HistoryButton.vala:293
-#, fuzzy
 msgid "Copy All Time list to clipboard"
-msgstr "Copy All Time list to clipboard"
+msgstr "Copier la liste \"Tout le temps\" dans le presse-papiers"
 
 #: src/widgets/HistoryButton.vala:294
-#, fuzzy
 msgid "Clear All Time list"
-msgstr "Clear All Time list"
+msgstr "Vider la liste \"Tout le temps\""
 
 #: src/widgets/HistoryButton.vala:295
-#, fuzzy
 msgid "Total All Time play time"
-msgstr "Total All Time play time"
+msgstr "Temps de lecture total pour \"Tout le temps\""
 
 #: src/widgets/HistoryButton.vala:458
-#, fuzzy
 msgid "Remove from All Time"
-msgstr "Remove from All Time"
+msgstr "Retirer de \"Tout le temps\""
 
 #: src/widgets/HistoryButton.vala:572
 msgid "Search for track on MusicBrainz"
