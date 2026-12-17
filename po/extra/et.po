@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-17 15:53-0800\n"
-"PO-Revision-Date: 2026-04-20 20:19+0000\n"
+"PO-Revision-Date: 2026-12-15 08:51+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Estonian <https://hosted.weblate.org/projects/tuner/extra/et/"
-">\n"
+"Language-Team: Estonian <https://hosted.weblate.org/projects/tuner/extra/et/>"
+"\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/io.github.tuner_labs.tuner.gtk4.desktop.in:9
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:21
@@ -38,12 +38,13 @@ msgstr "Radio;Receiver;FM;Music;Talk;Sport;News;raadio;veebiraadio;kuulamine;jaa
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:26
 msgid "Discover, stream, save your favorite Internet radio station"
-msgstr ""
+msgstr "Otsi, voogedasta ja salvesta oma lemmikveebiraadioid"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:28
 msgid ""
 "Make finding and listening to Internet radio station and music fun again!"
 msgstr ""
+"Tee internetiraadiojaamade ja muusika otsimine ning kuulamine jälle lõbusaks!"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:29
 msgid ""
@@ -51,22 +52,27 @@ msgid ""
 "new selection of stations from all over the world every time you hit the "
 "Shuffle button."
 msgstr ""
+"Selle asemel, et näidata kõiki veebiraadiojaamu, mida sa juba tead, pakub "
+"Tuner sulle iga kord, kui vajutad nuppu „Sega“, uut valikut jaamu kogu "
+"maailmast."
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:32
 msgid "Tuner uses the community-driven station catalog radio-browser.info."
 msgstr ""
+"Tuner kasutab kogukonna loodud veebiraadiojaamade kataloogi radio-"
+"browser.info."
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:34
 msgid "Discover new stations every day"
-msgstr ""
+msgstr "Avasta uusi raadiojaamu iga päev"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:35
 msgid "Star stations you like and visit their website"
-msgstr ""
+msgstr "Võid lemmikjaamad märkida tähekesega ja vaadata nende veebisaiti"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:36
 msgid "Control Tuner from your volume indicator"
-msgstr ""
+msgstr "Tunerit saad juhtuda oma süsteemi helivaljuse näidikust"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:80
 msgid "Tuner with light theme, Discover"
