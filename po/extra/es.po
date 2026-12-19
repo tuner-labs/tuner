@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-17 15:53-0800\n"
-"PO-Revision-Date: 2026-04-29 00:05+0000\n"
-"Last-Translator: Francisco Serrador <fserrador@gmail.com>\n"
-"Language-Team: Spanish <https://hosted.weblate.org/projects/tuner/extra/es/"
-">\n"
+"PO-Revision-Date: 2026-12-17 18:51+0000\n"
+"Last-Translator: Arka Khorchidian <arkakhorchidianbrand@gmail.com>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/tuner/extra/es/>"
+"\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/io.github.tuner_labs.tuner.gtk4.desktop.in:9
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:21
@@ -38,12 +38,14 @@ msgstr "radio;receptor;FM;música;habla;deporte;noticias"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:26
 msgid "Discover, stream, save your favorite Internet radio station"
-msgstr ""
+msgstr "Descubre, escucha y guarda tus emisoras de radio por Internet favoritas"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:28
 msgid ""
 "Make finding and listening to Internet radio station and music fun again!"
 msgstr ""
+"¡Haz que buscar y escuchar emisoras de radio por Internet y música vuelva a "
+"ser divertido!"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:29
 msgid ""
@@ -55,34 +57,36 @@ msgstr ""
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:32
 msgid "Tuner uses the community-driven station catalog radio-browser.info."
 msgstr ""
+"Tuner usa el catálogo de emisoras radio-browser.info, mantenido por la "
+"comunidad."
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:34
 msgid "Discover new stations every day"
-msgstr ""
+msgstr "Descubre nuevas emisoras cada día"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:35
 msgid "Star stations you like and visit their website"
-msgstr ""
+msgstr "Marca con estrella las emisoras que te gustan y visita su sitio web"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:36
 msgid "Control Tuner from your volume indicator"
-msgstr ""
+msgstr "Controla Tuner desde el indicador de volumen"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:80
 msgid "Tuner with light theme, Discover"
-msgstr ""
+msgstr "Tuner con tema claro, Descubrir"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:84
 msgid "Tuner history and favorite tracks"
-msgstr ""
+msgstr "Historial y pistas favoritas de Tuner"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:88
 msgid "Tuner Jukebox playing, looking at saved search"
-msgstr ""
+msgstr "Tuner Jukebox reproduciendo, viendo una búsqueda guardada"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:92
 msgid "Tuner offline"
-msgstr ""
+msgstr "Tuner sin conexión"
 
 #: data/io.github.tuner_labs.tuner.gtk4.metainfo.xml.in:96
 msgid "Tuner search bar"
