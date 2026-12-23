@@ -5,6 +5,7 @@
 #
 
 src/App.vala
+src/macos/MacMenu.vala
 src/widgets/AnimatedIcons.vala
 src/widgets/HistoryButton.vala
 src/widgets/LevelMeter.vala
