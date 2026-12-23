@@ -88,6 +88,8 @@ gtk4_sources = files (
     'src/windows/ShareStreamWindow.vala'
 )
 
+rsvg_dep = dependency ('librsvg-2.0', version: '>= 2.52')
+
 # Dev-only language selector in Preferences: local debug builds, or when asked for explicitly (development Flatpak)
 gtk4_vala_args = [
     '--pkg',
@@ -95,6 +97,31 @@ gtk4_vala_args = [
     '--vapidir',
     join_paths (meson.current_source_dir (), 'vapi')
     ]
+
+# Some distributions (e.g. Homebrew on macOS) ship Rsvg-2.0.gir without librsvg-2.0.vapi; generate it on the fly
+rsvg_prefix = rsvg_dep.get_variable (pkgconfig: 'prefix', default_value: '')
+rsvg_vapi = join_paths (rsvg_prefix, 'share', 'vala', 'vapi', 'librsvg-2.0.vapi')
+rsvg_gir = join_paths (rsvg_prefix, 'share', 'gir-1.0', 'Rsvg-2.0.gir')
+if rsvg_prefix != '' and not fs.exists (rsvg_vapi) and fs.exists (rsvg_gir)
+    vapigen = find_program ('vapigen')
+    rsvg_gen = run_command (
+        vapigen,
+        '--library=librsvg-2.0',
+        '--pkg=gio-2.0',
+        '--pkg=cairo',
+        '--pkg=gdk-pixbuf-2.0',
+        '--directory=' + meson.current_build_dir (),
+        rsvg_gir,
+        check: false
+    )
+    if rsvg_gen.returncode () != 0
+        error ('vapigen failed for librsvg-2.0 (status @0@):\n@1@\n@2@'.format (
+            rsvg_gen.returncode (), rsvg_gen.stdout (), rsvg_gen.stderr ()
+        ))
+    endif
+    gtk4_vala_args += ['--vapidir', meson.current_build_dir ()]
+endif
+
 # Local debug builds (the same condition as the core's DEBUG_LOCAL): the screenshot mode, see scripts/screenshots.sh
 if get_option ('debug') and get_option ('prefix') != '/app'
     gtk4_vala_args += ['--define=DEBUG_LOCAL']
@@ -112,7 +139,7 @@ executable (
     dependencies: [
         core_dep, 
         dependency ('gtk4'), 
-        dependency ('librsvg-2.0', version: '>= 2.52'), 
+        rsvg_dep, 
         dependency ('libqrencode')
         ],
     # vapi/libqrencode.vapi: libqrencode ships no Vala binding (copied from the GTK3 app)

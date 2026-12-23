@@ -14,6 +14,8 @@ __pycache__/
 # The core checkout (a symbolic link while developing, or a fetched wrap)
 /subprojects/tuner-core
 /subprojects/packagecache/
+/subprojects/.wraplock
+.DS_Store
 CLAUDE.md
 .claude/
 

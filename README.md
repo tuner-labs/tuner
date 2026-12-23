@@ -62,6 +62,33 @@ Join in or start [discussion about tuner](https://github.com/orgs/tuner-labs/dis
 
 Building, developing and maintaining **Tuner** is detailed separately and in detail in the [DEVELOP](doc/DEVELOP.md) markdown.
 
+#### Building on macOS (Apple Silicon / Intel)
+
+1. Install Xcode Command Line Tools (`xcode-select --install`) and [Homebrew](https://brew.sh/).
+2. Install the required build tools and libraries:
+
+```bash
+brew install meson ninja pkg-config vala gettext gtk4 librsvg qrencode libgee libsoup json-glib gstreamer adwaita-icon-theme
+```
+
+3. Provide the `tuner-core` subproject (either clone directly or symlink a neighbouring checkout, see [subprojects/README.md](subprojects/README.md)):
+
+```bash
+git clone https://github.com/tuner-labs/tuner-core.git subprojects/tuner-core
+```
+
+4. Configure, compile, and run Tuner:
+
+```bash
+./scripts/check-build.sh
+./scripts/run.sh
+```
+
+Notes:
+- Homebrew's `librsvg` ships `Rsvg-2.0.gir` without a `.vapi` file; `meson.build` automatically generates `librsvg-2.0.vapi` via `vapigen` during configuration.
+- The very first launch may take a few seconds while GStreamer builds its plugin registry cache; subsequent launches start immediately.
+- A warning about `org.mpris.MediaPlayer2` / D-Bus is expected on macOS and can be ignored.
+
 ### Known Issues
 
 #### If AAC/AAC+ streams don't play (found on Elementary OS 6) install the following dependency

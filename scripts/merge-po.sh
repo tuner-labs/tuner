@@ -67,7 +67,7 @@ clean_po_dir
 normalize_linguas() {
     local file="$1"
     sed -e 's/#.*//' \
-        -e 's/[[:space:]]\+/ /g' \
+        -e 's/[[:space:]][[:space:]]*/ /g' \
         -e 's/^ *//;s/ *$//' \
         -e '/^$/d' "$file" | tr ' ' '\n' | sort -u
 }

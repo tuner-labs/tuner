@@ -18,7 +18,7 @@ log="$root/build.log"
 
 cd "$root"
 {
-    echo "== $(date -Is)  $(git rev-parse --short HEAD 2>/dev/null)  $dir"
+    echo "== $(date '+%Y-%m-%dT%H:%M:%S%z')  $(git rev-parse --short HEAD 2>/dev/null)  $dir"
     if [ -d "$dir" ]; then
         meson setup --reconfigure "$dir" --buildtype=debug ${extra[@]+"${extra[@]}"}
     else
