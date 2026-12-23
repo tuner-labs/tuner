@@ -109,6 +109,14 @@ namespace TunerGtk4
         private const uint ROW_WIDTH_SETTLE_MS = 400;
         /** @brief The tuner icon at the far left of the header bar: lit while online */
         private TunerStatus _tuner_status;
+#if MACOS
+        /** @brief Reserves left header-bar space for the native macOS traffic lights (hidden in fullscreen) */
+        private Gtk.Box? _traffic_light_spacer = null;
+        private const int MACOS_TRAFFIC_LIGHTS_PX = 78;
+
+        [CCode (cname = "tuner_macos_enable_native_window_controls")]
+        private extern static void macos_enable_native_window_controls (Gtk.Window window);
+#endif
         /** @brief The faint tuner (or jukebox) behind the station list */
         private Backdrop _backdrop;
         /** @brief The number of starred stations, beside the sidebar entry */
@@ -233,6 +241,14 @@ namespace TunerGtk4
             shown = map.connect (() =>
             {
                 disconnect (shown);
+#if MACOS
+                macos_enable_native_window_controls (this);
+                Idle.add (() =>
+                {
+                    macos_enable_native_window_controls (this);
+                    return Source.REMOVE;
+                });
+#endif
                 Fade.to (this, 1.0, STARTUP_FADE_MS);
             });
 
@@ -310,6 +326,17 @@ namespace TunerGtk4
         private void build_header ()
         {
             var header = new Gtk.HeaderBar ();
+#if MACOS
+            header.show_title_buttons = false;
+            _traffic_light_spacer = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 0);
+            _traffic_light_spacer.set_size_request (MACOS_TRAFFIC_LIGHTS_PX, -1);
+            header.pack_start (_traffic_light_spacer);
+            notify["fullscreened"].connect (() =>
+            {
+                if (_traffic_light_spacer != null)
+                    _traffic_light_spacer.visible = !fullscreened;
+            });
+#endif
 
             // The volume slider is vertical, as the GTK3 volume button's popup is
             _volume = new Gtk.Scale.with_range (Gtk.Orientation.VERTICAL, 0.0, 1.0, 0.01);

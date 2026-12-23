@@ -145,7 +145,8 @@ if host_machine.system () == 'darwin'
     gtk4_extra_sources += files (
         'src/macos/MacIcon.m',
         'src/macos/MacNowPlaying.m',
-        'src/macos/MacNowPlaying.vala'
+        'src/macos/MacNowPlaying.vala',
+        'src/macos/MacWindow.m'
     )
     gtk4_deps += dependency ('appleframeworks', modules: ['AppKit', 'MediaPlayer'])
     gtk4_vala_args += ['--define=MACOS']

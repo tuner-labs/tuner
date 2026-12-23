@@ -25,9 +25,11 @@ This document tracks what is already working on the `macos` branch and collects 
 - **macOS Now Playing & Media Keys** (`15a15bf`):
   - Integrates playback state, track metadata, live-stream status, and artwork (stream image → station favicon → Tuner/Jukebox icon) with `MPNowPlayingInfoCenter` (Menu Bar, Control Center, Lock Screen) via `src/macos/MacNowPlaying.m` + `src/macos/MacNowPlaying.vala`.
   - Handles hardware media keys and Control Center buttons via `MPRemoteCommandCenter` (Play/Pause/Stop, Next → Jukebox, Previous → station history).
-- **Native macOS San Francisco typography**:
+- **Native macOS San Francisco typography** (`0fb4105`):
   - Uses `.AppleSystemUIFont 13` (matching `NSFont.systemFontSize`) across all GTK4 controls and the QR share card (`src/Style.vala`, `src/windows/ShareStreamWindow.vala`).
   - Adjusts CSS `pt` sizes for macOS 72 DPI, removes Linux negative `letter-spacing` so CoreText optical tracking applies cleanly, and uses tabular numerals (`tnum`) for history timers.
+- **Native macOS window controls (Traffic Lights)**:
+  - Enables the native AppKit `Close`, `Miniaturize`, and `Zoom` buttons with `NSWindowToolbarStyleUnified` via `src/macos/MacWindow.m`, disables GTK4 CSD title buttons, reserves matching left header-bar space (collapsed in fullscreen), and preserves button visibility across fullscreen transitions.
 
 ---
 
