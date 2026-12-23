@@ -279,7 +279,11 @@ namespace TunerGtk4
         {
             var layout = Pango.cairo_create_layout (cr);
             var font = new Pango.FontDescription ();
+#if MACOS
+            font.set_family (".AppleSystemUIFont");
+#else
             font.set_family ("Sans");
+#endif
             font.set_weight (Pango.Weight.BOLD);
             font.set_absolute_size (header * NAME_FONT_RATIO * Pango.SCALE);
             layout.set_font_description (font);

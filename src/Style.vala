@@ -117,11 +117,41 @@ popover.station-menu label.station-menu-head { margin: 0; padding: 0 14px; }
 .star-favorited image { color: #e5a50a; }
 """;
 
+#if MACOS
+        /**
+         * @brief macOS typography adjustments on top of CSS.
+         *
+         * GTK4 runs at 72 DPI on macOS (1pt == 1px vs 1.33px at 96 DPI on Linux), and Apple's San Francisco
+         * (.AppleSystemUIFont) provides its own optical tracking, so negative letter-spacing compresses glyphs.
+         */
+        private const string MACOS_CSS = """
+* { font-family: ".AppleSystemUIFont", system-ui; }
+.station-label { font-weight: 600; font-size: 14px; letter-spacing: 0px; }
+.station-label.idle { font-size: 22px; margin-top: 4px; }
+.track-info { font-size: 12.5px; letter-spacing: 0px; }
+.stack-label { font-weight: 300; font-size: 22px; letter-spacing: 0px; }
+.big-search, .big-search text { font-size: 16px; }
+.station-button-description { font-size: 12px; }
+.tag { font-size: 11px; }
+.history-summary-value { font-size: 16px; }
+.history-summary-caption { font-size: 11px; }
+.history-heart-badge { font-size: 16px; }
+.history-play-time, .history-total-time { font-family: ".AppleSystemUIFont", system-ui; font-feature-settings: "tnum"; }
+""";
+#endif
+
         /** @brief Installs the application's CSS for every window */
         public static void load ()
         {
+            var css = CSS.replace ("@IDLE_TITLE_PT@", IDLE_TITLE_PT.to_string ());
+#if MACOS
+            var gtk_settings = Gtk.Settings.get_default ();
+            if (gtk_settings != null)
+                gtk_settings.gtk_font_name = ".AppleSystemUIFont 13";
+            css += "\n" + MACOS_CSS;
+#endif
             var provider = new Gtk.CssProvider ();
-            provider.load_from_string (CSS.replace ("@IDLE_TITLE_PT@", IDLE_TITLE_PT.to_string ()));
+            provider.load_from_string (css);
             add_provider_for_display (Gdk.Display.get_default (), provider, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION);
         } // load
 
