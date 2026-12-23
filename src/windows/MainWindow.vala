@@ -174,6 +174,15 @@ namespace TunerGtk4
         /** @brief The sidebar's width before it is first dragged */
         private const int PANE_DEFAULT_PX = 230;
         private const uint STARTUP_FADE_MS = 600;     // How long the window takes to fade in at startup
+        private const int FALLBACK_WIDTH_PX = 1040;    // Initial size when no monitor geometry is available
+        private const int FALLBACK_HEIGHT_PX = 680;
+        private const int MIN_INITIAL_WIDTH_PX = 960;  // Comfortable first-run size (sidebar + 2 station columns)
+        private const int MIN_INITIAL_HEIGHT_PX = 620;
+        private const int MAX_INITIAL_WIDTH_PX = 1440; // Avoid oversized defaults on 5K / ultrawide screens
+        private const int MAX_INITIAL_HEIGHT_PX = 960;
+        private const int SCREEN_MARGIN_X_PX = 80;     // Keep breathing room around the window on smaller screens
+        private const int SCREEN_MARGIN_Y_PX = 100;    // Leave room for menu bar / panel and dock
+        private const double SCREEN_FILL_RATIO = 0.65; // Fraction of the primary monitor used on first start
 
         /**
          * @brief Builds the window and connects it to the core.
@@ -186,8 +195,10 @@ namespace TunerGtk4
             _app = app;
             title = "Tuner (GTK4 prototype)";
             var settings = app.core.settings;
-            default_width = settings.window_width > 0 ? settings.window_width : 1000;
-            default_height = settings.window_height > 0 ? settings.window_height : 700;
+            int init_w, init_h;
+            choose_initial_size (settings, out init_w, out init_h);
+            default_width = init_w;
+            default_height = init_h;
 
             _image_popup = new MetadataImagePopup (this);
             settings.bind_property ("stream-info-image-popup", _image_popup, "enabled", GLib.BindingFlags.SYNC_CREATE);
@@ -2390,6 +2401,68 @@ along with Tuner.  If not, see <http://www.gnu.org/licenses/>.""";
             return null;
         } // first_label
 #endif
+
+
+        /**
+         * @brief Picks the initial window size: restores a user-saved size or sizes dynamically to the primary monitor.
+         *
+         * The core settings schema ships a flat legacy default (1040x400), so until the user has explicitly saved
+         * a window size (`get_user_value` is non-null), the window is sized as a comfortable share of the primary
+         * monitor's logical geometry. Any restored size is also clamped to fit the current monitor.
+         */
+        private static void choose_initial_size (Tuner.Settings settings, out int width, out int height)
+        {
+            int mon_w = 0;
+            int mon_h = 0;
+
+            var display = Gdk.Display.get_default ();
+            if (display != null)
+            {
+                var monitors = display.get_monitors ();
+                if (monitors.get_n_items () > 0)
+                {
+                    var monitor = monitors.get_item (0) as Gdk.Monitor;
+                    if (monitor != null)
+                    {
+                        var geom = monitor.get_geometry ();
+                        mon_w = geom.width;
+                        mon_h = geom.height;
+                    }
+                }
+            }
+
+            bool has_saved_w = settings.get_user_value ("window-width") != null && settings.window_width > 0;
+            bool has_saved_h = settings.get_user_value ("window-height") != null && settings.window_height > 0;
+
+            if (has_saved_w && has_saved_h)
+            {
+                width = settings.window_width;
+                height = settings.window_height;
+            }
+            else if (mon_w > 0 && mon_h > 0)
+            {
+                width = ((int) Math.round (mon_w * SCREEN_FILL_RATIO)).clamp (MIN_INITIAL_WIDTH_PX, MAX_INITIAL_WIDTH_PX);
+                height = ((int) Math.round (mon_h * SCREEN_FILL_RATIO)).clamp (MIN_INITIAL_HEIGHT_PX, MAX_INITIAL_HEIGHT_PX);
+            }
+            else
+            {
+                width = FALLBACK_WIDTH_PX;
+                height = FALLBACK_HEIGHT_PX;
+            }
+
+            if (mon_w > SCREEN_MARGIN_X_PX * 2 && mon_h > SCREEN_MARGIN_Y_PX * 2)
+            {
+                int max_w = mon_w - SCREEN_MARGIN_X_PX;
+                int max_h = mon_h - SCREEN_MARGIN_Y_PX;
+                if (width > max_w)
+                    width = max_w;
+                if (height > max_h)
+                    height = max_h;
+            }
+
+            debug ("Initial window size: %dx%d (monitor: %dx%d, saved: %s)",
+                   width, height, mon_w, mon_h, (has_saved_w && has_saved_h).to_string ());
+        } // choose_initial_size
 
 
         /** @brief Saves the window's size, for the next start */
