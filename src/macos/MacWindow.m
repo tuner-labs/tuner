@@ -5,9 +5,16 @@
  */
 
 #import <AppKit/AppKit.h>
+#import <mach-o/dyld.h>
 #import <objc/runtime.h>
 #import <gtk/gtk.h>
 #import <gdk/macos/gdkmacos.h>
+#include <limits.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include <errno.h>
 
 static const char kNativeControlsConfiguredKey = 0;
 
@@ -77,10 +84,11 @@ void tuner_macos_enable_native_window_controls (GtkWindow *window)
                                       queue:[NSOperationQueue mainQueue]
                                  usingBlock:^(NSNotification *note) {
                                      (void) note;
-                                     [nc removeObserver:exitFsToken];
-                                     [nc removeObserver:deminiToken];
+                                     NSNotificationCenter *center = [NSNotificationCenter defaultCenter];
+                                     [center removeObserver:exitFsToken];
+                                     [center removeObserver:deminiToken];
                                      if (closeToken != nil) {
-                                         [nc removeObserver:closeToken];
+                                         [center removeObserver:closeToken];
                                          closeToken = nil;
                                      }
                                  }];
@@ -107,5 +115,40 @@ void tuner_macos_polish_app_menu (void)
                 item.title = [item.title stringByReplacingOccurrencesOfString:procName withString:@"Tuner"];
             }
         }
+    }
+}
+
+int tuner_macos_relaunch (void)
+{
+    @autoreleasepool {
+        NSArray<NSString *> *args = [[NSProcessInfo processInfo] arguments];
+        NSUInteger count = args.count;
+
+        char raw_path[PATH_MAX];
+        uint32_t size = sizeof (raw_path);
+        char resolved_path[PATH_MAX];
+        const char *exe = NULL;
+        if (_NSGetExecutablePath (raw_path, &size) == 0) {
+            exe = realpath (raw_path, resolved_path) != NULL ? resolved_path : raw_path;
+        }
+
+        NSUInteger argc = count > 0 ? count : 1;
+        char **argv = g_new0 (char *, argc + 1);
+        if (exe != NULL && exe[0] != '\0') {
+            argv[0] = g_strdup (exe);
+        } else if (count > 0) {
+            argv[0] = g_strdup (args[0].UTF8String);
+        } else {
+            argv[0] = g_strdup (g_get_prgname ());
+        }
+        for (NSUInteger i = 1; i < count; i++) {
+            argv[i] = g_strdup (args[i].UTF8String);
+        }
+
+        fflush (NULL);
+        execv (argv[0], argv);
+        g_warning ("Restart execv(%s) failed: %s", argv[0], strerror (errno));
+        g_strfreev (argv);
+        return 0;
     }
 }

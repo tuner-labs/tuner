@@ -34,8 +34,10 @@ This document tracks what is already working on the `macos` branch and collects 
   - Uses `<Meta>` (`GDK_META_MASK` → `⌘`) under `#if MACOS` and `<Control>` on Linux (Homebrew's multi-backend GTK4 maps `<Primary>` to `Control`), added `⌘W` (close window, including `ShareStreamWindow` and `NoteWindow`) and `⌘M` (minimize), and formatted shortcut tooltips to display `⌘` on macOS while keeping gettext msgids intact.
 - **Native macOS global menu bar** (`f4ecedd`):
   - Builds native macOS menus via `src/macos/MacMenu.vala` (`Tuner` app menu with *About Tuner*, *Settings… ⌘,*, *Hide*, *Quit Tuner ⌘Q*; plus *Controls*, *View*, and *Window* menus with `⌘` accelerators and live enabled-state bindings).
-- **macOS System Light/Dark Mode tracking**:
+- **macOS System Light/Dark Mode tracking** (`bf2ff92`):
   - Resolves macOS system appearance via `NSApp.effectiveAppearance` (`src/macos/MacTheme.m`) and watches it live via KVO when `theme-mode` is `"system"` (also syncs `NSApp.appearance` when Light/Dark is explicitly selected).
+- **macOS language switch & relaunch**:
+  - Replaces Linux-only `/proc/self/{cmdline,exe}` in `App.restart()` with `_NSGetExecutablePath` + `NSProcessInfo.arguments` (`tuner_macos_relaunch` in `src/macos/MacWindow.m`), unsets `LANGUAGE` when returning to `"System"`, and clears `C`/`C.UTF-8` `LANG` so GNU `libintl` honors the selected language.
 
 ---
 
@@ -48,11 +50,6 @@ This document tracks what is already working on the `macos` branch and collects 
   - Clicking the Tuner icon in the Dock triggers `activate ()` → re-shows and focuses the window.
   - `⌘Q` or *Dock → Quit* calls `core.quit_cleanly ()` and exits cleanly.
   - Verify `applicationShouldHandleReopen:hasVisibleWindows:` behavior with GTK4's macOS backend.
-
-### Language Switch Restart on macOS
-- **Where:** `src/App.vala` (`restart ()`)
-- **Problem:** Currently reads Linux-only `/proc/self/cmdline` and `/proc/self/exe`, which fails on macOS.
-- **Fix:** Under `#if MACOS`, obtain the executable path via `_NSGetExecutablePath` (or `[[NSBundle mainBundle] executablePath]` / `[[NSProcessInfo processInfo] arguments]`) and re-spawn cleanly (using `open -n <bundle>` if running inside an `.app` bundle).
 
 ### Sleep Inhibition Verification (`inhibit-sleep`)
 - **Where:** `src/App.vala` (`update_inhibit ()`)

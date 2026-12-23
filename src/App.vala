@@ -24,6 +24,8 @@ namespace TunerGtk4
 #if MACOS
         /** @brief macOS Now Playing / Media Keys bridge (Menu Bar & Control Center) */
         private MacNowPlaying? _mac_now_playing = null;
+        /** @brief Set when a language change requests an in-place execv restart after clean shutdown */
+        public bool restart_requested { get; private set; default = false; }
 #endif
         private uint _inhibit_cookie = 0;           // Suspend inhibitor while playing, or 0
         /** @brief A station is playing, so suspend is inhibited when that preference is on */
@@ -53,11 +55,25 @@ namespace TunerGtk4
             core = new Tuner.CoreSession (this, APP_ID);
 
             // Language: the saved choice (empty: the system's) must be in the environment before any text is looked up
+#if MACOS
+            if (core.settings.language != "")
+            {
+                // GNU libintl ignores LANGUAGE when LANG is C / C.UTF-8 / POSIX
+                var env_lang = Environment.get_variable ("LANG");
+                if (env_lang == "C" || env_lang == "C.UTF-8" || env_lang == "POSIX")
+                {
+                    Environment.unset_variable ("LANG");
+                    Intl.setlocale (LocaleCategory.ALL, "");
+                }
+            }
+#endif
             Intl.bindtextdomain (GETTEXT_PACKAGE, LOCALEDIR);
             Intl.bind_textdomain_codeset (GETTEXT_PACKAGE, "UTF-8");
             Intl.textdomain (GETTEXT_PACKAGE);
             if (core.settings.language != "")
                 Environment.set_variable (Tuner.Locales.ENV_LANG, core.settings.language, true);
+            else
+                Environment.unset_variable (Tuner.Locales.ENV_LANG);
 
             // Keep the computer from suspending while a station plays, if the user wants that
             core.events.player_state_changed_sig.connect ((station, state) =>
@@ -80,7 +96,10 @@ namespace TunerGtk4
                 return;
             core.settings.language = code;
             core.settings.save ();
-            Environment.set_variable (Tuner.Locales.ENV_LANG, code, true);
+            if (code != "")
+                Environment.set_variable (Tuner.Locales.ENV_LANG, code, true);
+            else
+                Environment.unset_variable (Tuner.Locales.ENV_LANG);
             if (_window != null)
                 _window.hide ();
             restart ();
@@ -90,6 +109,10 @@ namespace TunerGtk4
         /** @brief Starts Tuner again with the same arguments, for a language change, then quits this one */
         private void restart ()
         {
+#if MACOS
+            save_view_state ();
+            restart_requested = true;
+#else
             try
             {
                 // The arguments as started (NUL separated, so read as bytes), with the real path of the executable
@@ -119,6 +142,7 @@ namespace TunerGtk4
             {
                 warning ("Restart failed: %s", e.message);
             }
+#endif
             quit ();
         } // restart
 
@@ -357,6 +381,15 @@ namespace TunerGtk4
 
         [CCode (cname = "tuner_macos_theme_apply")]
         private extern static int macos_theme_apply (int mode);
+
+        [CCode (cname = "tuner_macos_relaunch")]
+        private extern static int macos_relaunch ();
+
+        /** @brief Replaces the current process image with a fresh Tuner instance after clean shutdown. */
+        public static void exec_relaunch ()
+        {
+            macos_relaunch ();
+        } // exec_relaunch
 
         private void on_macos_appearance_changed ()
         {

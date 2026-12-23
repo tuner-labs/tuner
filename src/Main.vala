@@ -20,5 +20,10 @@ public static int main (string[] args)
     Gst.init (ref args);
 
     var app = new TunerGtk4.App ();
-    return app.run (args);
+    int status = app.run (args);
+#if MACOS
+    if (app.restart_requested)
+        TunerGtk4.App.exec_relaunch ();
+#endif
+    return status;
 }
