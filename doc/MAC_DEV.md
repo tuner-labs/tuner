@@ -36,8 +36,10 @@ This document tracks what is already working on the `macos` branch and collects 
   - Builds native macOS menus via `src/macos/MacMenu.vala` (`Tuner` app menu with *About Tuner*, *Settings… ⌘,*, *Hide*, *Quit Tuner ⌘Q*; plus *Controls*, *View*, and *Window* menus with `⌘` accelerators and live enabled-state bindings).
 - **macOS System Light/Dark Mode tracking** (`bf2ff92`):
   - Resolves macOS system appearance via `NSApp.effectiveAppearance` (`src/macos/MacTheme.m`) and watches it live via KVO when `theme-mode` is `"system"` (also syncs `NSApp.appearance` when Light/Dark is explicitly selected).
-- **macOS language switch & relaunch**:
+- **macOS language switch & relaunch** (`37fcd34`):
   - Replaces Linux-only `/proc/self/{cmdline,exe}` in `App.restart()` with `_NSGetExecutablePath` + `NSProcessInfo.arguments` (`tuner_macos_relaunch` in `src/macos/MacWindow.m`), unsets `LANGUAGE` when returning to `"System"`, and clears `C`/`C.UTF-8` `LANG` so GNU `libintl` honors the selected language.
+- **macOS GitHub Actions CI workflow**:
+  - `.github/workflows/macos.yml` builds and verifies `tuner-gtk4` on `macos-15` (Apple Silicon) via Homebrew on pushes/PRs.
 
 ---
 
@@ -128,9 +130,8 @@ Checklist for a self-contained GTK4 + GStreamer `.app` bundle:
 
 ### CI & Distribution Channels
 - **GitHub Actions (`.github/workflows/macos.yml`):**
-  - Build on `macos-15` (ARM64) on pushes/PRs to verify compilation and bundle creation.
-  - Upload `.dmg` artifacts on tagged releases.
-  - Optional Intel (`x86_64`) or Universal2 build if needed.
+  - Basic Apple Silicon (`macos-15`) compile check is already in place.
+  - Next step: extend it to build and upload `.dmg` artifacts on tagged releases (and optional Intel `x86_64` or Universal2 builds if needed).
 - **Homebrew Cask:**
   - Create a `homebrew-tuner` tap (or submit to `homebrew-cask` once signed releases exist) so users can install with `brew install --cask tuner`.
 

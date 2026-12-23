@@ -1,0 +1,97 @@
+# Copyright © 2026 Louis Brauer <louis@openbooking.ch>
+# SPDX-FileCopyrightText: © 2026 Louis Brauer <louis@openbooking.ch>
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Check-build of tuner-gtk4 on macOS (Apple Silicon) using Homebrew dependencies against the
+# tuner-core repository of the same owner (main branch, or the ref chosen when started by hand).
+
+name: macOS CI
+
+on:
+  push:
+    paths:
+      - '**.vala'
+      - '**.vala.in'
+      - '**.m'
+      - 'vapi/**'
+      - '**/meson.build'
+      - 'meson_options.txt'
+      - 'po/**/POTFILES'
+      - 'po/**/LINGUAS'
+      - 'scripts/merge-po.sh'
+      - 'scripts/check-build.sh'
+      - 'data/**'
+      - '.github/workflows/macos.yml'
+  pull_request:
+    paths:
+      - '**.vala'
+      - '**.vala.in'
+      - '**.m'
+      - 'vapi/**'
+      - '**/meson.build'
+      - 'meson_options.txt'
+      - 'po/**/POTFILES'
+      - 'po/**/LINGUAS'
+      - 'scripts/merge-po.sh'
+      - 'scripts/check-build.sh'
+      - 'data/**'
+      - '.github/workflows/macos.yml'
+  workflow_dispatch:
+    inputs:
+      core_ref:
+        description: 'tuner-core branch, tag or commit to build against'
+        default: 'main'
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build (macOS Apple Silicon)
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - name: Check out tuner-gtk4
+        uses: actions/checkout@v4
+
+      - name: Check out tuner-core
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/tuner-core
+          ref: ${{ inputs.core_ref || 'main' }}
+          path: subprojects/tuner-core
+
+      - name: Install Homebrew dependencies
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: '1'
+          HOMEBREW_NO_INSTALL_CLEANUP: '1'
+        run: |
+          brew install \
+            meson ninja pkg-config vala gettext \
+            gtk4 librsvg qrencode libgee libsoup json-glib gstreamer adwaita-icon-theme
+          echo "/opt/homebrew/opt/gettext/bin" >> "$GITHUB_PATH"
+
+      - name: Configure and compile
+        run: ./scripts/check-build.sh
+
+      - name: Verify Mach-O binary and linked frameworks
+        run: |
+          test -x build/tuner-gtk4
+          file build/tuner-gtk4
+          otool -L build/tuner-gtk4
+          otool -L build/tuner-gtk4 | grep -q 'AppKit.framework'
+          otool -L build/tuner-gtk4 | grep -q 'MediaPlayer.framework'
+
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: macos-build-log
+          path: build.log
+          if-no-files-found: ignore
