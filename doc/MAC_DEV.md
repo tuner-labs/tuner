@@ -28,18 +28,14 @@ This document tracks what is already working on the `macos` branch and collects 
 - **Native macOS San Francisco typography** (`0fb4105`):
   - Uses `.AppleSystemUIFont 13` (matching `NSFont.systemFontSize`) across all GTK4 controls and the QR share card (`src/Style.vala`, `src/windows/ShareStreamWindow.vala`).
   - Adjusts CSS `pt` sizes for macOS 72 DPI, removes Linux negative `letter-spacing` so CoreText optical tracking applies cleanly, and uses tabular numerals (`tnum`) for history timers.
-- **Native macOS window controls (Traffic Lights)**:
+- **Native macOS window controls (Traffic Lights)** (`d124933`):
   - Enables the native AppKit `Close`, `Miniaturize`, and `Zoom` buttons with `NSWindowToolbarStyleUnified` via `src/macos/MacWindow.m`, disables GTK4 CSD title buttons, reserves matching left header-bar space (collapsed in fullscreen), and preserves button visibility across fullscreen transitions.
+- **Native macOS keyboard shortcuts (`⌘`)**:
+  - Uses `<Meta>` (`GDK_META_MASK` → `⌘`) under `#if MACOS` and `<Control>` on Linux (Homebrew's multi-backend GTK4 maps `<Primary>` to `Control`), added `⌘W` (close window, including `ShareStreamWindow` and `NoteWindow`) and `⌘M` (minimize), and formatted shortcut tooltips to display `⌘` on macOS while keeping gettext msgids intact.
 
 ---
 
 ## 1. Native macOS UX & Desktop Integration
-
-### Keyboard Shortcuts (`<Primary>` instead of `<Control>`)
-- **Where:** `src/windows/MainWindow.vala` (`add_shortcuts`)
-- **Idea:** Replace `<Control>f`, `<Control>p`, `<Control>Up`, `<Control>Down`, `<Control>r`, `<Control>comma`, `<Control>q` with `<Primary>...`.
-- GTK4 maps `<Primary>` automatically to `⌘` on macOS and `Ctrl` on Linux/Windows.
-- Also add standard macOS shortcuts: `⌘W` (close/hide window) and `⌘H` / `⌘M` (hide/minimize via menu bar).
 
 ### Native macOS Menu Bar (`Gtk.Application.menubar`)
 - **Where:** `src/App.vala` (and optional `src/macos/MacMenu.vala`)

@@ -152,10 +152,14 @@ namespace TunerGtk4
             overlay.add_overlay (_message_revealer);
             child = overlay;
 
-            // Escape closes it
+            // Escape (and Cmd+W on macOS) closes it
             var keys = new Gtk.ShortcutController ();
             keys.add_shortcut (new Gtk.Shortcut (Gtk.ShortcutTrigger.parse_string ("Escape"),
                                                  new Gtk.CallbackAction ((w, a) => { close (); return true; })));
+#if MACOS
+            keys.add_shortcut (new Gtk.Shortcut (Gtk.ShortcutTrigger.parse_string ("<Meta>w"),
+                                                 new Gtk.CallbackAction ((w, a) => { close (); return true; })));
+#endif
             ((Gtk.Widget) this).add_controller (keys);
 
             close_request.connect (() =>

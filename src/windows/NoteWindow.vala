@@ -73,6 +73,15 @@ namespace TunerGtk4
             box.append (buttons);
 
             child = box;
+
+#if MACOS
+            var keys = new Gtk.ShortcutController ();
+            keys.add_shortcut (new Gtk.Shortcut (Gtk.ShortcutTrigger.parse_string ("Escape"),
+                                                 new Gtk.CallbackAction ((w, a) => { close (); return true; })));
+            keys.add_shortcut (new Gtk.Shortcut (Gtk.ShortcutTrigger.parse_string ("<Meta>w"),
+                                                 new Gtk.CallbackAction ((w, a) => { close (); return true; })));
+            ((Gtk.Widget) this).add_controller (keys);
+#endif
         } // NoteWindow
     } // NoteWindow
 } // TunerGtk4

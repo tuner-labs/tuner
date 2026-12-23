@@ -358,7 +358,7 @@ namespace TunerGtk4
             volume_button.popover = volume_popover;
             new FadingPopover (volume_popover);
             volume_button.valign = Gtk.Align.CENTER;
-            volume_button.tooltip_text = _("Volume (Ctrl+Up, Ctrl+Down)");
+            volume_button.tooltip_text = shortcut_tooltip (_("Volume (Ctrl+Up, Ctrl+Down)"));
             _tuner_status = new TunerStatus ();
             _tuner_status.has_tooltip = true;
             _tuner_status.query_tooltip.connect ((x, y, keyboard, tooltip) =>
@@ -521,7 +521,7 @@ namespace TunerGtk4
             _search_toggle.icon_name = "system-search-symbolic";
             _search_toggle.valign = Gtk.Align.CENTER;
             _search_toggle.add_css_class ("raised");
-            _search_toggle.tooltip_text = _("Search for Stations (Ctrl+F)");
+            _search_toggle.tooltip_text = shortcut_tooltip (_("Search for Stations (Ctrl+F)"));
             _search_toggle.margin_start = HEADER_GAP_PX;
             header.pack_end (_search_toggle);
 
@@ -1222,7 +1222,7 @@ namespace TunerGtk4
             else
                 _volume_button.remove_css_class ("volume-muted");
             _volume_button.tooltip_text = muted ? _("Muted in the desktop's sound settings")
-                                                : _("Volume (Ctrl+Up, Ctrl+Down)");
+                                                : shortcut_tooltip (_("Volume (Ctrl+Up, Ctrl+Down)"));
         } // show_muted
 
 
@@ -1979,35 +1979,59 @@ along with Tuner.  If not, see <http://www.gnu.org/licenses/>.""";
         // ----------------------------------------------------------
 
         /**
-         * @brief Adds the keyboard shortcuts: Ctrl+F search, Ctrl+P play or stop, Ctrl+Up and Ctrl+Down the volume, Ctrl+R discover, Ctrl+, preferences, Ctrl+Q quit
+         * @brief Adds the keyboard shortcuts: F search, P play or stop, Up/Down volume, R discover, , preferences, Q quit (Cmd via <Meta> on macOS, Ctrl on Linux)
          */
         private void add_shortcuts ()
         {
+#if MACOS
+            // Homebrew's GTK4 builds both macOS and X11 backends, so "<Primary>" resolves to Control; "<Meta>" is Command (⌘)
+            string mod = "<Meta>";
+#else
+            string mod = "<Control>";
+#endif
             var keys = new Gtk.ShortcutController ();
             keys.propagation_phase = Gtk.PropagationPhase.CAPTURE;
 
-            add_key (keys, "<Control>f", (w, a) => { _search_toggle.active = true; _search.grab_focus (); return true; });
-            add_key (keys, "<Control>p", (w, a) =>
+            add_key (keys, mod + "f", (w, a) => { _search_toggle.active = true; _search.grab_focus (); return true; });
+            add_key (keys, mod + "p", (w, a) =>
             {
                 if (_play.sensitive)
                     _app.core.player.play_pause ();
                 return true;
             });
-            add_key (keys, "<Control>Up", (w, a) => { nudge_volume (0.05); return true; });
-            add_key (keys, "<Control>Down", (w, a) => { nudge_volume (-0.05); return true; });
-            add_key (keys, "<Control>r", (w, a) => { show_random (); return true; });
-            add_key (keys, "<Control>comma", (w, a) =>
+            add_key (keys, mod + "Up", (w, a) => { nudge_volume (0.05); return true; });
+            add_key (keys, mod + "Down", (w, a) => { nudge_volume (-0.05); return true; });
+            add_key (keys, mod + "r", (w, a) => { show_random (); return true; });
+            add_key (keys, mod + "comma", (w, a) =>
             {
                 _menu_button.popup ();
                 return true;
             });
-            add_key (keys, "<Control>q", (w, a) =>
+            add_key (keys, mod + "q", (w, a) =>
             {
                 _app.core.quit_cleanly ("quit shortcut");
                 return true;
             });
+#if MACOS
+            add_key (keys, mod + "w", (w, a) => { close (); return true; });
+            add_key (keys, mod + "m", (w, a) => { minimize (); return true; });
+#endif
             ((Gtk.Widget) this).add_controller (keys);
         } // add_shortcuts
+
+
+        /** @brief Formats translated shortcut tooltips for macOS (⌘ instead of Ctrl/Strg) while keeping gettext msgids intact. */
+        private static string shortcut_tooltip (string text)
+        {
+#if MACOS
+            return text
+                .replace ("Ctrl+", "⌘")
+                .replace ("CTRL+", "⌘")
+                .replace ("Strg+", "⌘");
+#else
+            return text;
+#endif
+        } // shortcut_tooltip
 
 
         /**
