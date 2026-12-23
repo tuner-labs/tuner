@@ -70,6 +70,11 @@ namespace TunerGtk4
         private Gtk.Button _jukebox;
         /** @brief The Discover entry of the sidebar */
         private Gtk.Button _discover;
+        /** @brief Sidebar entries wired to menu actions */
+        private Gtk.Button _trending;
+        private Gtk.Button _popular;
+        private Gtk.Button _starred;
+        private Gtk.Button _saved_searches;
         /** @brief The listening time: this station, and in total */
         private Gtk.Label _tape;
         /** @brief The sidebar entry last chosen, highlighted; null for none */
@@ -692,9 +697,11 @@ namespace TunerGtk4
             discover.clicked.connect (() => { show_random (); });
             // TRANSLATORS: Side menu entry: stations that are trending in the directory
             var trending = side_item (_("Trending"), "tuner:playlist-queue");
+            _trending = trending;
             trending.clicked.connect (() => { show_trending (); });
             // TRANSLATORS: Side menu entry: the most listened to stations
             var popular = side_item (_("Popular"), "tuner:playlist-similar");
+            _popular = popular;
             popular.clicked.connect (() => { show_popular (); });
             // Jukebox starts on a double click, as in the GTK3 app (a single click only selects it)
             // TRANSLATORS: Side menu entry: plays random stations one after another
@@ -719,6 +726,7 @@ namespace TunerGtk4
             var library = new Gtk.Box (Gtk.Orientation.VERTICAL, 0);
             // TRANSLATORS: Side menu entry: the stations the user has starred
             var starred = side_item (_("Starred by You"), "starred");
+            _starred = starred;
             _starred_count = new Gtk.Label ("");
             _starred_count.add_css_class ("dim-label");
             ((Gtk.Box) starred.child).append (_starred_count);
@@ -733,6 +741,7 @@ namespace TunerGtk4
             var latest = side_item (_("Latest Search"), "system-search");
             latest.clicked.connect (show_latest_search);
             var saved = side_item (_("Saved Searches"), "folder-music");
+            _saved_searches = saved;
             saved.clicked.connect (() => { show_saved_searches (); });
             library.append (starred);
             library.append (latest);
@@ -1637,7 +1646,7 @@ namespace TunerGtk4
 
 
         /** The About box: Gtk.AboutDialog, with the credits (authors, artists, translators) and the license text as in GTK3. */
-        private void show_about ()
+        public void show_about ()
         {
             var about = new Gtk.AboutDialog ();
             about.transient_for = this;
@@ -1978,46 +1987,159 @@ along with Tuner.  If not, see <http://www.gnu.org/licenses/>.""";
         // Keyboard
         // ----------------------------------------------------------
 
+        /** @brief Opens the Preferences popover in the header bar. */
+        public void open_preferences ()
+        {
+            _menu_button.popup ();
+        } // open_preferences
+
+
         /**
-         * @brief Adds the keyboard shortcuts: F search, P play or stop, Up/Down volume, R discover, , preferences, Q quit (Cmd via <Meta> on macOS, Ctrl on Linux)
+         * @brief Adds keyboard shortcuts (Linux) or registers window actions wired to the native macOS menu bar.
          */
         private void add_shortcuts ()
         {
 #if MACOS
-            // Homebrew's GTK4 builds both macOS and X11 backends, so "<Primary>" resolves to Control; "<Meta>" is Command (⌘)
-            string mod = "<Meta>";
+            add_macos_window_actions ();
 #else
-            string mod = "<Control>";
-#endif
             var keys = new Gtk.ShortcutController ();
             keys.propagation_phase = Gtk.PropagationPhase.CAPTURE;
 
-            add_key (keys, mod + "f", (w, a) => { _search_toggle.active = true; _search.grab_focus (); return true; });
-            add_key (keys, mod + "p", (w, a) =>
+            add_key (keys, "<Control>f", (w, a) => { _search_toggle.active = true; _search.grab_focus (); return true; });
+            add_key (keys, "<Control>p", (w, a) =>
             {
                 if (_play.sensitive)
                     _app.core.player.play_pause ();
                 return true;
             });
-            add_key (keys, mod + "Up", (w, a) => { nudge_volume (0.05); return true; });
-            add_key (keys, mod + "Down", (w, a) => { nudge_volume (-0.05); return true; });
-            add_key (keys, mod + "r", (w, a) => { show_random (); return true; });
-            add_key (keys, mod + "comma", (w, a) =>
+            add_key (keys, "<Control>Up", (w, a) => { nudge_volume (0.05); return true; });
+            add_key (keys, "<Control>Down", (w, a) => { nudge_volume (-0.05); return true; });
+            add_key (keys, "<Control>r", (w, a) => { show_random (); return true; });
+            add_key (keys, "<Control>comma", (w, a) =>
             {
                 _menu_button.popup ();
                 return true;
             });
-            add_key (keys, mod + "q", (w, a) =>
+            add_key (keys, "<Control>q", (w, a) =>
             {
                 _app.core.quit_cleanly ("quit shortcut");
                 return true;
             });
-#if MACOS
-            add_key (keys, mod + "w", (w, a) => { close (); return true; });
-            add_key (keys, mod + "m", (w, a) => { minimize (); return true; });
-#endif
             ((Gtk.Widget) this).add_controller (keys);
+#endif
         } // add_shortcuts
+
+
+#if MACOS
+        /** @brief Registers `win.*` actions bound to the native macOS menu bar items and their ⌘ accelerators. */
+        private void add_macos_window_actions ()
+        {
+            var play_act = new SimpleAction ("play", null);
+            play_act.activate.connect (() =>
+            {
+                if (_play.sensitive)
+                    _app.core.player.play_pause ();
+            });
+            _play.bind_property ("sensitive", play_act, "enabled", GLib.BindingFlags.SYNC_CREATE);
+            add_action (play_act);
+
+            var star_act = new SimpleAction ("star", null);
+            star_act.activate.connect (() =>
+            {
+                if (_star_head.sensitive)
+                    _star_head.active = !_star_head.active;
+            });
+            _star_head.bind_property ("sensitive", star_act, "enabled", GLib.BindingFlags.SYNC_CREATE);
+            add_action (star_act);
+
+            var heart_act = new SimpleAction ("heart", null);
+            heart_act.activate.connect (() =>
+            {
+                if (_heart.sensitive)
+                    toggle_heart ();
+            });
+            _heart.bind_property ("sensitive", heart_act, "enabled", GLib.BindingFlags.SYNC_CREATE);
+            add_action (heart_act);
+
+            var jukebox_act = new SimpleAction ("jukebox", null);
+            jukebox_act.activate.connect (() =>
+            {
+                if (_app.core.is_online)
+                {
+                    mark_selected (_jukebox);
+                    _app.core.jukebox.enable ();
+                    _app.core.events.shuffle_mode_sig (true);
+                }
+            });
+            jukebox_act.set_enabled (_app.core.is_online);
+            _app.core.events.connectivity_changed_sig.connect ((is_online) => { jukebox_act.set_enabled (is_online); });
+            add_action (jukebox_act);
+
+            var vol_up_act = new SimpleAction ("volume-up", null);
+            vol_up_act.activate.connect (() => { nudge_volume (0.05); });
+            add_action (vol_up_act);
+
+            var vol_down_act = new SimpleAction ("volume-down", null);
+            vol_down_act.activate.connect (() => { nudge_volume (-0.05); });
+            add_action (vol_down_act);
+
+            var search_act = new SimpleAction ("search", null);
+            search_act.activate.connect (() => { _search_toggle.active = true; _search.grab_focus (); });
+            add_action (search_act);
+
+            var discover_act = new SimpleAction ("discover", null);
+            discover_act.activate.connect (() => { _discover.clicked (); });
+            add_action (discover_act);
+
+            var trending_act = new SimpleAction ("trending", null);
+            trending_act.activate.connect (() => { _trending.clicked (); });
+            add_action (trending_act);
+
+            var popular_act = new SimpleAction ("popular", null);
+            popular_act.activate.connect (() => { _popular.clicked (); });
+            add_action (popular_act);
+
+            var starred_act = new SimpleAction ("starred", null);
+            starred_act.activate.connect (() => { _starred.clicked (); });
+            add_action (starred_act);
+
+            var saved_act = new SimpleAction ("saved-searches", null);
+            saved_act.activate.connect (() => { _saved_searches.clicked (); });
+            add_action (saved_act);
+
+            var history_act = new SimpleAction ("history", null);
+            history_act.activate.connect (() => { _history_button.popup (); });
+            add_action (history_act);
+
+            var fs_act = new SimpleAction ("fullscreen", null);
+            fs_act.activate.connect (() =>
+            {
+                if (fullscreened)
+                    unfullscreen ();
+                else
+                    fullscreen ();
+            });
+            add_action (fs_act);
+
+            var min_act = new SimpleAction ("minimize", null);
+            min_act.activate.connect (() => { minimize (); });
+            add_action (min_act);
+
+            var zoom_act = new SimpleAction ("zoom", null);
+            zoom_act.activate.connect (() =>
+            {
+                if (maximized)
+                    unmaximize ();
+                else
+                    maximize ();
+            });
+            add_action (zoom_act);
+
+            var close_act = new SimpleAction ("close", null);
+            close_act.activate.connect (() => { close (); });
+            add_action (close_act);
+        } // add_macos_window_actions
+#endif
 
 
         /** @brief Formats translated shortcut tooltips for macOS (⌘ instead of Ctrl/Strg) while keeping gettext msgids intact. */
@@ -2034,6 +2156,7 @@ along with Tuner.  If not, see <http://www.gnu.org/licenses/>.""";
         } // shortcut_tooltip
 
 
+#if !MACOS
         /**
          * @brief Adds one keyboard shortcut.
          *
@@ -2046,6 +2169,7 @@ along with Tuner.  If not, see <http://www.gnu.org/licenses/>.""";
             keys.add_shortcut (new Gtk.Shortcut (Gtk.ShortcutTrigger.parse_string (accelerator),
                                                  new Gtk.CallbackAction ((owned) func)));
         } // add_shortcut
+#endif
 
 
         /**

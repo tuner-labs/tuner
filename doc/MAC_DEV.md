@@ -30,20 +30,14 @@ This document tracks what is already working on the `macos` branch and collects 
   - Adjusts CSS `pt` sizes for macOS 72 DPI, removes Linux negative `letter-spacing` so CoreText optical tracking applies cleanly, and uses tabular numerals (`tnum`) for history timers.
 - **Native macOS window controls (Traffic Lights)** (`d124933`):
   - Enables the native AppKit `Close`, `Miniaturize`, and `Zoom` buttons with `NSWindowToolbarStyleUnified` via `src/macos/MacWindow.m`, disables GTK4 CSD title buttons, reserves matching left header-bar space (collapsed in fullscreen), and preserves button visibility across fullscreen transitions.
-- **Native macOS keyboard shortcuts (`⌘`)**:
+- **Native macOS keyboard shortcuts (`⌘`)** (`99bd00c`):
   - Uses `<Meta>` (`GDK_META_MASK` → `⌘`) under `#if MACOS` and `<Control>` on Linux (Homebrew's multi-backend GTK4 maps `<Primary>` to `Control`), added `⌘W` (close window, including `ShareStreamWindow` and `NoteWindow`) and `⌘M` (minimize), and formatted shortcut tooltips to display `⌘` on macOS while keeping gettext msgids intact.
+- **Native macOS global menu bar**:
+  - Builds native macOS menus via `src/macos/MacMenu.vala` (`Tuner` app menu with *About Tuner*, *Settings… ⌘,*, *Hide*, *Quit Tuner ⌘Q*; plus *Controls*, *View*, and *Window* menus with `⌘` accelerators and live enabled-state bindings).
 
 ---
 
 ## 1. Native macOS UX & Desktop Integration
-
-### Native macOS Menu Bar (`Gtk.Application.menubar`)
-- **Where:** `src/App.vala` (and optional `src/macos/MacMenu.vala`)
-- **Idea:** Populate the global macOS top menu bar using `GLib.Menu` + `set_menubar()` (GTK4 renders this natively as `NSMenu` on macOS while Linux ignores it unless shown):
-  - **Tuner** (App menu): *About Tuner*, *Settings… (`⌘,`)*, *Hide Tuner (`⌘H`)*, *Quit Tuner (`⌘Q`)*
-  - **Controls**: *Play / Stop (`⌘P`)*, *Star Station*, *Heart Track*, *Jukebox*, *Volume Up (`⌘↑`)*, *Volume Down (`⌘↓`)*
-  - **View**: *Search (`⌘F`)*, *Discover (`⌘R`)*, *Trending*, *Popular*, *Starred*, *History*
-  - **Window**: *Minimize (`⌘M`)*, *Zoom*, *Close (`⌘W`)*
 
 ### Close-to-Background & Dock Re-open Behavior
 - **Where:** `src/windows/MainWindow.vala` (`close_request`), `src/App.vala`

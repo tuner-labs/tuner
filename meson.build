@@ -144,6 +144,7 @@ if host_machine.system () == 'darwin'
     add_project_arguments ('-fobjc-arc', language: 'objc')
     gtk4_extra_sources += files (
         'src/macos/MacIcon.m',
+        'src/macos/MacMenu.vala',
         'src/macos/MacNowPlaying.m',
         'src/macos/MacNowPlaying.vala',
         'src/macos/MacWindow.m'

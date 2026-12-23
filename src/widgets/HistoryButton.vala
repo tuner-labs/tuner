@@ -75,6 +75,13 @@ namespace TunerGtk4
         private bool _all_time_stale = true;
 
 
+        /** @brief Opens the history popover. */
+        public void popup ()
+        {
+            _button.popup ();
+        } // popup
+
+
 #if DEBUG_LOCAL
         /** @brief Development-only: open the popover, shifted sideways by dx pixels (negative is left), for screenshots */
         public void open (int dx)

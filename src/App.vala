@@ -123,6 +123,38 @@ namespace TunerGtk4
         } // restart
 
 
+        /** @brief Sets up macOS global menu bar during application startup */
+        protected override void startup ()
+        {
+            base.startup ();
+#if MACOS
+            MacMenu.setup (this);
+#endif
+        } // startup
+
+
+        /** @brief Opens the About dialog on the main window */
+        public void show_about ()
+        {
+            if (_window != null)
+            {
+                _window.present ();
+                _window.show_about ();
+            }
+        } // show_about
+
+
+        /** @brief Opens the Preferences popover on the main window */
+        public void open_preferences ()
+        {
+            if (_window != null)
+            {
+                _window.present ();
+                _window.open_preferences ();
+            }
+        } // open_preferences
+
+
         /** @brief Shows the main window, building it and starting the core the first time */
         protected override void activate ()
         {
@@ -148,6 +180,9 @@ namespace TunerGtk4
 #endif
             }
             _window.present ();
+#if MACOS
+            MacMenu.polish ();
+#endif
         } // activate
 
 

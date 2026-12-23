@@ -86,3 +86,26 @@ void tuner_macos_enable_native_window_controls (GtkWindow *window)
                                  }];
     }
 }
+
+void tuner_macos_polish_app_menu (void)
+{
+    @autoreleasepool {
+        NSMenu *mainMenu = [NSApp mainMenu];
+        if (mainMenu == nil || mainMenu.itemArray.count == 0)
+            return;
+
+        NSMenu *appMenu = mainMenu.itemArray[0].submenu;
+        if (appMenu == nil)
+            return;
+
+        NSString *procName = [[NSProcessInfo processInfo] processName];
+        if (procName == nil || procName.length == 0 || [procName isEqualToString:@"Tuner"])
+            return;
+
+        for (NSMenuItem *item in appMenu.itemArray) {
+            if (item.title != nil && [item.title containsString:procName]) {
+                item.title = [item.title stringByReplacingOccurrencesOfString:procName withString:@"Tuner"];
+            }
+        }
+    }
+}
