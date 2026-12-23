@@ -168,6 +168,7 @@ namespace TunerGtk4
                 Style.load ();
                 Gtk.Window.set_default_icon_name ("tuner:tuner-on");
 #if MACOS
+                macos_theme_watch (on_macos_appearance_changed);
                 var dock_png = set_macos_dock_icon ();
                 _mac_now_playing = new MacNowPlaying (this, dock_png);
 #endif
@@ -272,6 +273,22 @@ namespace TunerGtk4
             const int SCHEME_DARK    = 2;
             const int SCHEME_LIGHT   = 3;
 
+#if MACOS
+            // GTK4's macOS backend reports gtk-interface-color-scheme as UNSUPPORTED, so resolve system appearance via AppKit
+            int mode = 0;
+            if (core.settings.theme_mode == "light")
+                mode = 1;
+            else if (core.settings.theme_mode == "dark")
+                mode = 2;
+            bool dark = macos_theme_apply (mode) != 0;
+            if (new_property)
+            {
+                gtk_settings.set ("gtk-interface-color-scheme", dark ? SCHEME_DARK : SCHEME_LIGHT);
+                return;
+            }
+            gtk_settings.gtk_application_prefer_dark_theme = dark;
+            return;
+#else
             if (new_property)
             {
                 int scheme;
@@ -309,6 +326,7 @@ namespace TunerGtk4
                     gtk_settings.gtk_application_prefer_dark_theme = _system_prefers_dark;
                     break;
             }
+#endif
         } // apply_theme
 
 
@@ -321,6 +339,7 @@ namespace TunerGtk4
         protected override void shutdown ()
         {
 #if MACOS
+            macos_theme_unwatch ();
             if (_mac_now_playing != null)
                 _mac_now_playing.clear ();
 #endif
@@ -328,6 +347,23 @@ namespace TunerGtk4
         }
 
 #if MACOS
+        private delegate void MacThemeCallback ();
+
+        [CCode (cname = "tuner_macos_theme_watch")]
+        private extern static void macos_theme_watch (MacThemeCallback callback);
+
+        [CCode (cname = "tuner_macos_theme_unwatch")]
+        private extern static void macos_theme_unwatch ();
+
+        [CCode (cname = "tuner_macos_theme_apply")]
+        private extern static int macos_theme_apply (int mode);
+
+        private void on_macos_appearance_changed ()
+        {
+            if (core.settings.theme_mode == "system")
+                apply_theme ();
+        } // on_macos_appearance_changed
+
         [CCode (cname = "tuner_macos_set_app_icon_png")]
         private extern static void macos_set_app_icon_png (
             [CCode (array_length_type = "unsigned long")] uint8[] data);

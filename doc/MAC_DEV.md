@@ -32,8 +32,10 @@ This document tracks what is already working on the `macos` branch and collects 
   - Enables the native AppKit `Close`, `Miniaturize`, and `Zoom` buttons with `NSWindowToolbarStyleUnified` via `src/macos/MacWindow.m`, disables GTK4 CSD title buttons, reserves matching left header-bar space (collapsed in fullscreen), and preserves button visibility across fullscreen transitions.
 - **Native macOS keyboard shortcuts (`⌘`)** (`99bd00c`):
   - Uses `<Meta>` (`GDK_META_MASK` → `⌘`) under `#if MACOS` and `<Control>` on Linux (Homebrew's multi-backend GTK4 maps `<Primary>` to `Control`), added `⌘W` (close window, including `ShareStreamWindow` and `NoteWindow`) and `⌘M` (minimize), and formatted shortcut tooltips to display `⌘` on macOS while keeping gettext msgids intact.
-- **Native macOS global menu bar**:
+- **Native macOS global menu bar** (`f4ecedd`):
   - Builds native macOS menus via `src/macos/MacMenu.vala` (`Tuner` app menu with *About Tuner*, *Settings… ⌘,*, *Hide*, *Quit Tuner ⌘Q*; plus *Controls*, *View*, and *Window* menus with `⌘` accelerators and live enabled-state bindings).
+- **macOS System Light/Dark Mode tracking**:
+  - Resolves macOS system appearance via `NSApp.effectiveAppearance` (`src/macos/MacTheme.m`) and watches it live via KVO when `theme-mode` is `"system"` (also syncs `NSApp.appearance` when Light/Dark is explicitly selected).
 
 ---
 
@@ -59,7 +61,6 @@ This document tracks what is already working on the `macos` branch and collects 
 
 ### Window Title, Traffic Lights & Appearance Polish
 - **Title:** Change `"Tuner (GTK4 prototype)"` to `"Tuner"` (or keep prototype suffix only in debug builds).
-- **Theme live switching:** Verify `theme-mode = "system"` follows automatic macOS Light/Dark mode transitions (sunrise/sunset or Control Center toggle) in real time via `gtk-interface-color-scheme`.
 - **CSS & Layout polish (`src/Style.vala`):**
   - Check header bar left padding next to macOS traffic-light buttons (close/minimize/zoom).
   - Review tooltip and popover borders (`border: 1px solid black`) against native macOS Light/Dark appearance.

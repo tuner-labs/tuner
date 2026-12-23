@@ -147,6 +147,7 @@ if host_machine.system () == 'darwin'
         'src/macos/MacMenu.vala',
         'src/macos/MacNowPlaying.m',
         'src/macos/MacNowPlaying.vala',
+        'src/macos/MacTheme.m',
         'src/macos/MacWindow.m'
     )
     gtk4_deps += dependency ('appleframeworks', modules: ['AppKit', 'MediaPlayer'])
