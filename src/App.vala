@@ -130,6 +130,10 @@ namespace TunerGtk4
 #endif
                 apply_theme ();
                 Style.load ();
+                Gtk.Window.set_default_icon_name ("tuner:tuner-on");
+#if MACOS
+                set_macos_dock_icon ();
+#endif
                 _window = new MainWindow (this);
                 add_window (_window);
                 core.start ();                  // Directory connection, MPRIS, starred stations, start-up flows
@@ -273,5 +277,77 @@ namespace TunerGtk4
         {
             quit ();
         }
+
+#if MACOS
+        [CCode (cname = "tuner_macos_set_app_icon_png")]
+        private extern static void macos_set_app_icon_png (
+            [CCode (array_length_type = "unsigned long")] uint8[] data);
+
+        /**
+         * @brief Renders the embedded SVG app icon to PNG and sets it as the macOS Dock and Cmd+Tab icon.
+         *
+         * Works both from a packaged `.app` bundle and when running the raw binary directly via `scripts/run.sh`.
+         */
+        private static void set_macos_dock_icon ()
+        {
+            const int ICON_PX = 512;
+            const double TARGET_PX = 440.0;     // Visual width/height inside 512px canvas (~86%, matching macOS Dock icons)
+            try
+            {
+                var bytes = resources_lookup_data ("/io/github/tuner_labs/tuner/gtk4/icons/tuner:tuner-on.svg",
+                                                   ResourceLookupFlags.NONE);
+                var handle = new Rsvg.Handle.from_data (bytes.get_data ());
+
+                double doc_w, doc_h;
+                if (!handle.get_intrinsic_size_in_pixels (out doc_w, out doc_h) || doc_w <= 0.0 || doc_h <= 0.0)
+                {
+                    doc_w = 128.0;
+                    doc_h = 128.0;
+                }
+
+                var doc_rect = Rsvg.Rectangle () { x = 0.0, y = 0.0, width = doc_w, height = doc_h };
+                Rsvg.Rectangle ink, logical;
+                double scale, offset_x, offset_y;
+                if (handle.get_geometry_for_layer (null, doc_rect, out ink, out logical)
+                    && ink.width > 0.0 && ink.height > 0.0)
+                {
+                    scale = TARGET_PX / Math.fmax (ink.width, ink.height);
+                    offset_x = (ICON_PX - ink.width * scale) / 2.0 - ink.x * scale;
+                    offset_y = (ICON_PX - ink.height * scale) / 2.0 - ink.y * scale;
+                }
+                else
+                {
+                    scale = TARGET_PX / Math.fmax (doc_w, doc_h);
+                    offset_x = (ICON_PX - doc_w * scale) / 2.0;
+                    offset_y = (ICON_PX - doc_h * scale) / 2.0;
+                }
+
+                var surface = new Cairo.ImageSurface (Cairo.Format.ARGB32, ICON_PX, ICON_PX);
+                var cr = new Cairo.Context (surface);
+                var viewport = Rsvg.Rectangle ()
+                {
+                    x = offset_x,
+                    y = offset_y,
+                    width = doc_w * scale,
+                    height = doc_h * scale
+                };
+                handle.render_document (cr, viewport);
+                surface.flush ();
+
+                var png = new ByteArray ();
+                surface.write_to_png_stream ((chunk) =>
+                {
+                    png.append (chunk);
+                    return Cairo.Status.SUCCESS;
+                });
+                if (png.len > 0)
+                    macos_set_app_icon_png (png.data);
+            }
+            catch (Error e)
+            {
+                warning ("Could not set macOS app icon: %s", e.message);
+            }
+        } // set_macos_dock_icon
+#endif
     } // App
 } // TunerGtk4

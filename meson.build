@@ -131,17 +131,28 @@ if (get_option ('debug') and get_option ('prefix') != '/app') or get_option ('la
     gtk4_vala_args += ['--define=RECORDING']       # stream recording: native development builds only, for now
 endif
 
+gtk4_deps = [
+    core_dep,
+    dependency ('gtk4'),
+    rsvg_dep,
+    dependency ('libqrencode')
+]
+gtk4_extra_sources = []
+
+if host_machine.system () == 'darwin'
+    add_languages ('objc', native: false)
+    gtk4_extra_sources += files ('src/macos/MacIcon.m')
+    gtk4_deps += dependency ('appleframeworks', modules: ['AppKit'])
+    gtk4_vala_args += ['--define=MACOS']
+endif
+
 executable (
     'tuner-gtk4',
     gtk4_sources,
+    gtk4_extra_sources,
     version_file,
     gtk4_resources,
-    dependencies: [
-        core_dep, 
-        dependency ('gtk4'), 
-        rsvg_dep, 
-        dependency ('libqrencode')
-        ],
+    dependencies: gtk4_deps,
     # vapi/libqrencode.vapi: libqrencode ships no Vala binding (copied from the GTK3 app)
     vala_args: gtk4_vala_args,
     install: true
