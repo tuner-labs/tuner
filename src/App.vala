@@ -21,6 +21,10 @@ namespace TunerGtk4
 
         /** @brief The main window, once activated */
         private MainWindow? _window = null;
+#if MACOS
+        /** @brief macOS Now Playing / Media Keys bridge (Menu Bar & Control Center) */
+        private MacNowPlaying? _mac_now_playing = null;
+#endif
         private uint _inhibit_cookie = 0;           // Suspend inhibitor while playing, or 0
         /** @brief A station is playing, so suspend is inhibited when that preference is on */
         private bool _playing = false;
@@ -132,7 +136,8 @@ namespace TunerGtk4
                 Style.load ();
                 Gtk.Window.set_default_icon_name ("tuner:tuner-on");
 #if MACOS
-                set_macos_dock_icon ();
+                var dock_png = set_macos_dock_icon ();
+                _mac_now_playing = new MacNowPlaying (this, dock_png);
 #endif
                 _window = new MainWindow (this);
                 add_window (_window);
@@ -278,24 +283,30 @@ namespace TunerGtk4
             quit ();
         }
 
+        protected override void shutdown ()
+        {
+#if MACOS
+            if (_mac_now_playing != null)
+                _mac_now_playing.clear ();
+#endif
+            base.shutdown ();
+        }
+
 #if MACOS
         [CCode (cname = "tuner_macos_set_app_icon_png")]
         private extern static void macos_set_app_icon_png (
             [CCode (array_length_type = "unsigned long")] uint8[] data);
 
         /**
-         * @brief Renders the embedded SVG app icon to PNG and sets it as the macOS Dock and Cmd+Tab icon.
-         *
-         * Works both from a packaged `.app` bundle and when running the raw binary directly via `scripts/run.sh`.
+         * @brief Renders an embedded SVG resource centered into a 512x512 PNG for macOS Dock and Now Playing artwork.
          */
-        private static void set_macos_dock_icon ()
+        public static uint8[]? render_svg_resource_png (string resource_path)
         {
             const int ICON_PX = 512;
             const double TARGET_PX = 440.0;     // Visual width/height inside 512px canvas (~86%, matching macOS Dock icons)
             try
             {
-                var bytes = resources_lookup_data ("/io/github/tuner_labs/tuner/gtk4/icons/tuner:tuner-on.svg",
-                                                   ResourceLookupFlags.NONE);
+                var bytes = resources_lookup_data (resource_path, ResourceLookupFlags.NONE);
                 var handle = new Rsvg.Handle.from_data (bytes.get_data ());
 
                 double doc_w, doc_h;
@@ -341,12 +352,26 @@ namespace TunerGtk4
                     return Cairo.Status.SUCCESS;
                 });
                 if (png.len > 0)
-                    macos_set_app_icon_png (png.data);
+                    return png.data;
             }
             catch (Error e)
             {
-                warning ("Could not set macOS app icon: %s", e.message);
+                warning ("Could not render SVG icon %s: %s", resource_path, e.message);
             }
+            return null;
+        } // render_svg_resource_png
+
+        /**
+         * @brief Renders the embedded SVG app icon to PNG and sets it as the macOS Dock and Cmd+Tab icon.
+         *
+         * Works both from a packaged `.app` bundle and when running the raw binary directly via `scripts/run.sh`.
+         */
+        private static uint8[]? set_macos_dock_icon ()
+        {
+            var png = render_svg_resource_png ("/io/github/tuner_labs/tuner/gtk4/icons/tuner:tuner-on.svg");
+            if (png != null)
+                macos_set_app_icon_png (png);
+            return png;
         } // set_macos_dock_icon
 #endif
     } // App

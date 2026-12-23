@@ -141,8 +141,13 @@ gtk4_extra_sources = []
 
 if host_machine.system () == 'darwin'
     add_languages ('objc', native: false)
-    gtk4_extra_sources += files ('src/macos/MacIcon.m')
-    gtk4_deps += dependency ('appleframeworks', modules: ['AppKit'])
+    add_project_arguments ('-fobjc-arc', language: 'objc')
+    gtk4_extra_sources += files (
+        'src/macos/MacIcon.m',
+        'src/macos/MacNowPlaying.m',
+        'src/macos/MacNowPlaying.vala'
+    )
+    gtk4_deps += dependency ('appleframeworks', modules: ['AppKit', 'MediaPlayer'])
     gtk4_vala_args += ['--define=MACOS']
 endif
 
