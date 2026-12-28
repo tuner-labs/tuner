@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: io.github.tuner_labs.tuner 2.0.2-BETA\n"
 "Report-Msgid-Bugs-To: 535060+technosf@users.noreply.github.com\n"
 "POT-Creation-Date: 2026-11-17 19:23-0800\n"
-"PO-Revision-Date: 2026-12-15 08:51+0000\n"
+"PO-Revision-Date: 2026-12-27 00:39+0000\n"
 "Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <https://hosted.weblate.org/projects/tuner/tuner-ui/"
 "et/>\n"
@@ -83,9 +83,8 @@ msgid "Jukebox"
 msgstr "Muusikaautomaat"
 
 #: src/windows/MainWindow.vala:428
-#, fuzzy
 msgid "Double click to play random stations, one after another"
-msgstr "Double click to play random stations, one after another"
+msgstr "Topeltklõpsa kuulamaks juhuslikke raadiojaamu üksteise järel"
 
 #. TRANSLATORS: Side menu section heading
 #: src/windows/MainWindow.vala:442
@@ -225,9 +224,8 @@ msgstr ""
 "kuulamine"
 
 #: src/windows/MainWindow.vala:996
-#, fuzzy
 msgid "Save all Hearted tracks for All Time"
-msgstr "Save all Hearted tracks for All Time"
+msgstr "Salvesta Läbi aegade lemmikuks märgitud lood"
 
 #: src/windows/MainWindow.vala:997
 msgid ""
@@ -264,20 +262,19 @@ msgstr ""
 "vastasel juhul jätkub taasesitus taustal"
 
 #: src/windows/MainWindow.vala:1007
-#, fuzzy
 msgid "Keep the computer awake while playing"
-msgstr "Keep the computer awake while playing"
+msgstr "Kuulamise ajal väldi arvuti väljalülitamist"
 
 #: src/windows/MainWindow.vala:1008
-#, fuzzy
 msgid ""
 "If enabled, Tuner stops the computer suspending while a station plays, so it "
 "keeps playing with the screen locked. If disabled, the computer may suspend "
 "when idle and playback will stop"
 msgstr ""
-"If enabled, Tuner stops the computer suspending while a station plays, so it "
-"keeps playing with the screen locked. If disabled, the computer may suspend "
-"when idle and playback will stop"
+"Kui see eelistus on sisse lülitatud, takistab Tuner arvuti ooteolekusse "
+"minekut raadiojaama kuulamise ajal, mistõttu jätkub taasesitus ka lukustatud "
+"ekraani korral. Kui see eelistus on välja lülitatud, võib arvuti "
+"puhkeolekusse minna ning taasesitus peatub"
 
 #. Stream info: the options that refine it are indented beneath it
 #: src/windows/MainWindow.vala:1013
@@ -309,20 +306,18 @@ msgid "Show a movable popup with images discovered in the stream metadata"
 msgstr "Näita liikuvat hüpikakent voogedastuses leiduvate piltidega"
 
 #: src/windows/MainWindow.vala:1021
-#, fuzzy
 msgid "Keep the image popup behind when it is sent back"
-msgstr "Keep the image popup behind when it is sent back"
+msgstr "Kui pilt saadetakse tagasi, jäta selle hüpikaken ekraani taha"
 
 #: src/windows/MainWindow.vala:1022
-#, fuzzy
 msgid ""
 "If you send the popup behind other windows (double click it), it stays there "
 "when its image changes or comes back after a station change, instead of "
 "coming to the front"
 msgstr ""
-"If you send the popup behind other windows (double click it), it stays there "
-"when its image changes or comes back after a station change, instead of "
-"coming to the front"
+"Kui saadad hüpikakna teiste akende taha (topeltklõpsad seda), jääb see "
+"sinna, kui selle pilt muutub või kui see pärast jaama vahetust uuesti ilmub, "
+"selle asemel et esile tõusta"
 
 #: src/windows/MainWindow.vala:1025
 msgid "Shrink title dynamically with the text"
@@ -472,9 +467,8 @@ msgid "Copied to clipboard"
 msgstr "Kopeeritud lõikelauale"
 
 #: src/windows/MainWindow.vala:1693
-#, fuzzy
 msgid "No saved searches yet..."
-msgstr "No saved searches yet..."
+msgstr "Ühtegi salvestatud otsingut veel ei ole..."
 
 #. TRANSLATORS: Follows a heading, as in "Search Results:  No Stations"
 #: src/windows/MainWindow.vala:1929
@@ -488,9 +482,9 @@ msgstr "kataloog ei vastanud päringule"
 
 #. TRANSLATORS: %d is the longest note allowed
 #: src/windows/NoteWindow.vala:39
-#, c-format, fuzzy
+#, c-format
 msgid "Up to %d characters. Empty removes the note."
-msgstr "Up to %d characters. Empty removes the note."
+msgstr "Kuni %d tähemärki. Tühjaks jättes märge eemaldatakse."
 
 #. TRANSLATORS: Buttons of the confirmation dialog
 #: src/windows/NoteWindow.vala:43 src/widgets/HistoryButton.vala:265
@@ -512,64 +506,53 @@ msgid "Start on the starred stations"
 msgstr "Alustamisel kuva lemmikjaamad"
 
 #: src/windows/PreferencesWindow.vala:38
-#, fuzzy
 msgid "Keep the computer from suspending while playing"
-msgstr "Keep the computer from suspending while playing"
+msgstr "Väldi arvuti jäämist esitamise ajal ooteolekusse"
 
 #: src/windows/PreferencesWindow.vala:39
 msgid "Restart playback when the network returns"
 msgstr "Võrguühenduse taastumisel käivita esitus uuesti"
 
 #: src/windows/PreferencesWindow.vala:40
-#, fuzzy
 msgid "Do not send listens and votes to the directory"
-msgstr "Do not send listens and votes to the directory"
+msgstr "Ära edasta kuulamisi ja hääletusi välisesse jaamade kataloogi"
 
 #: src/windows/PreferencesWindow.vala:41
-#, fuzzy
 msgid "Keep hearted tracks for All Time"
-msgstr "Keep hearted tracks for All Time"
+msgstr "Säilita lemmikuks märgitud lood läbi aegade"
 
 #: src/windows/PreferencesWindow.vala:67
-#, fuzzy
 msgid "These settings are shared with the GTK3 app."
-msgstr "These settings are shared with the GTK3 app."
+msgstr "Neid seadistusi jagatakse GTK3 rakendusega."
 
 #: src/windows/PreferencesWindow.vala:72
-#, fuzzy
 msgctxt "button"
 msgid "Close"
-msgstr "Close"
+msgstr "Sulge"
 
 #: src/windows/ShareStreamWindow.vala:50 src/widgets/StationRow.vala:359
-#, fuzzy
 msgid "Share stream URI"
-msgstr "Share stream URI"
+msgstr "Jaga voogedastuse võrguaadressi"
 
 #: src/windows/ShareStreamWindow.vala:77
-#, fuzzy
 msgid "Click to copy the QR code image to the clipboard"
-msgstr "Click to copy the QR code image to the clipboard"
+msgstr "Klõpsa ja saad kopeerida QR-koodi pildi lõikelauale"
 
 #: src/windows/ShareStreamWindow.vala:95
-#, fuzzy
 msgid "The stream URI is too long for a QR code"
-msgstr "The stream URI is too long for a QR code"
+msgstr "Voogedastuse võrguaadress on QR-koodi jaoks liiga pikk"
 
 #: src/windows/ShareStreamWindow.vala:112
-#, fuzzy
 msgid "Click to copy the stream URI to the clipboard"
-msgstr "Click to copy the stream URI to the clipboard"
+msgstr "Klõpsa ja saad kopeerida voogedastuse võrguaadressi lõikelauale"
 
 #: src/windows/ShareStreamWindow.vala:373
-#, fuzzy
 msgid "QR code copied to clipboard"
-msgstr "QR code copied to clipboard"
+msgstr "QR-kood on kopeeritud lõikelauale"
 
 #: src/windows/ShareStreamWindow.vala:380
-#, fuzzy
 msgid "Stream URI copied to clipboard"
-msgstr "Stream URI copied to clipboard"
+msgstr "Voogedastuse võrguaadress on kopeeritud lõikelauale"
 
 #: src/widgets/AnimatedIcons.vala:615
 msgid "Data Provider"
@@ -581,9 +564,8 @@ msgstr "Ajalugu"
 
 #. TRANSLATORS: History summary tile: the number of tracks played this session
 #: src/widgets/HistoryButton.vala:127
-#, fuzzy
 msgid "Tracks"
-msgstr "Tracks"
+msgstr "Rajad"
 
 #. TRANSLATORS: History summary tile: the number of stations played this session
 #: src/widgets/HistoryButton.vala:129
@@ -593,99 +575,84 @@ msgstr "Veebiraadiojaamad"
 
 #. TRANSLATORS: History summary tile: the number of tracks marked with a heart this session
 #: src/widgets/HistoryButton.vala:131
-#, fuzzy
 msgid "Hearted"
-msgstr "Hearted"
+msgstr "Lemmik"
 
 #. The same kind of tile as the other three, so it is the same size; a click switches the list
 #. TRANSLATORS: History summary tile that shows the hearted tracks kept for all time
 #: src/widgets/HistoryButton.vala:134
-#, fuzzy
 msgid "All Time ♥"
-msgstr "All Time ♥"
+msgstr "Läbi aegade ♥"
 
 #: src/widgets/HistoryButton.vala:135
-#, fuzzy
 msgid "Hearted tracks saved for All Time"
-msgstr "Hearted tracks saved for All Time"
+msgstr "Lemmikuks märgitud lood läbi aegade"
 
 #: src/widgets/HistoryButton.vala:151 src/widgets/HistoryButton.vala:293
-#, fuzzy
 msgid "Copy history to clipboard"
-msgstr "Copy history to clipboard"
+msgstr "Kopeeri ajalugu lõikelauale"
 
 #: src/widgets/HistoryButton.vala:159 src/widgets/HistoryButton.vala:294
-#, fuzzy
 msgid "Clear history"
-msgstr "Clear history"
+msgstr "Kustuta ajalugu"
 
 #: src/widgets/HistoryButton.vala:169 src/widgets/HistoryButton.vala:295
-#, fuzzy
 msgid "Total play time"
-msgstr "Total play time"
+msgstr "Eetriaeg kokku"
 
 #. The two lists; only the visible one sizes the popover
 #: src/widgets/HistoryButton.vala:180
-#, fuzzy
 msgid ""
 "No tracks yet this session. Click All Time ♥ above to see your hearted "
 "tracks."
 msgstr ""
-"No tracks yet this session. Click All Time ♥ above to see your hearted "
-"tracks."
+"Selles sessioonis pole veel ühtegi lugu. Nägemaks oma lemmikuks märgitud "
+"lugusid klõpsa ülalt „Läbi aegade ♥“ valikut."
 
 #. The All Time list is permanent, so confirm before wiping it
 #: src/widgets/HistoryButton.vala:262
-#, fuzzy
 msgid "Clear the All Time list?"
-msgstr "Clear the All Time list?"
+msgstr "Kas kustutad läbi aegade lemmikute loendi?"
 
 #: src/widgets/HistoryButton.vala:263
-#, fuzzy
 msgid "This permanently removes all hearted tracks saved for All Time."
-msgstr "This permanently removes all hearted tracks saved for All Time."
+msgstr ""
+"Järgnevaga kustutad lõplikult läbi aegade kuulatud lemmikute loendist kogu "
+"sisu."
 
 #: src/widgets/HistoryButton.vala:265
-#, fuzzy
 msgctxt "button"
 msgid "Clear"
-msgstr "Clear"
+msgstr "Tühjenda"
 
 #: src/widgets/HistoryButton.vala:293
-#, fuzzy
 msgid "Copy All Time list to clipboard"
-msgstr "Copy All Time list to clipboard"
+msgstr "Kopeeri läbi aegade lemmikud lõikelauale"
 
 #: src/widgets/HistoryButton.vala:294
-#, fuzzy
 msgid "Clear All Time list"
-msgstr "Clear All Time list"
+msgstr "Kustuta läbi aegade lemmikute loend"
 
 #: src/widgets/HistoryButton.vala:295
-#, fuzzy
 msgid "Total All Time play time"
-msgstr "Total All Time play time"
+msgstr "Läbi aegade lemmikut kuulamisaeg kokku"
 
 #: src/widgets/HistoryButton.vala:458
-#, fuzzy
 msgid "Remove from All Time"
-msgstr "Remove from All Time"
+msgstr "Eemalda läbi aegade lemmikute loendist"
 
 #: src/widgets/HistoryButton.vala:572
-#, fuzzy
 msgid "Search for track on MusicBrainz"
-msgstr "Search for track on MusicBrainz"
+msgstr "Otsi lugu MusicBrainzist"
 
 #. TRANSLATORS: Followed by the reason the station could not be played
 #: src/widgets/StationRow.vala:307
-#, fuzzy
 msgid "Could not play: "
-msgstr "Could not play: "
+msgstr "Esitamine ei õnnestunud: "
 
 #: src/widgets/StationRow.vala:307
-#, fuzzy
 msgid "Could not play"
-msgstr "Could not play"
+msgstr "Esitamine ei õnnestunud"
 
 #: src/widgets/StationRow.vala:342
 msgid "Station info updated Online - View changes"
@@ -700,14 +667,12 @@ msgid "Visit Website"
 msgstr "Vaata veebisaiti"
 
 #: src/widgets/StationRow.vala:367
-#, fuzzy
 msgid "Edit Note"
-msgstr "Edit Note"
+msgstr "Muuda märget"
 
 #: src/widgets/StationRow.vala:367
-#, fuzzy
 msgid "Add Note"
-msgstr "Add Note"
+msgstr "Lisa märge"
 
 #: src/widgets/StationRow.vala:371
 msgid "☆ Unstar this station"
@@ -719,15 +684,13 @@ msgstr "★ Märgi see raadiojaam lemmikuks"
 
 #. TRANSLATORS: Button that removes a saved search from the list
 #: src/widgets/StationRow.vala:500
-#, fuzzy
 msgctxt "saved search"
 msgid "Remove"
-msgstr "Remove"
+msgstr "Eemalda"
 
 #: subprojects/tuner-core/src/Models/History.vala:127
-#, fuzzy
 msgid "Unknown Track"
-msgstr "Unknown Track"
+msgstr "Tundmatu lugu"
 
 #. listen
 #. Count once per day
@@ -742,9 +705,9 @@ msgstr "See veebiraadiojaam pole enam indeksis"
 
 #. TRANSLATORS: Station popularity. The three %d are the number of votes, the number of clicks and the click trend. Keep the tabs
 #: subprojects/tuner-core/src/Models/Station.vala:420
-#, c-format, fuzzy
+#, c-format
 msgid "Votes: %d\t Clicks: %d\t Trend: %d"
-msgstr "Votes: %d\t Clicks: %d\t Trend: %d"
+msgstr "Hääli: %d\t Klikke: %d\t Trend: %d"
 
 #. TRANSLATORS: Station summary. %s is the date the station was last played (or a dash), %d the number of days it was played. Keep the tab
 #: subprojects/tuner-core/src/Models/Station.vala:464
@@ -915,9 +878,8 @@ msgid "Comment"
 msgstr "Komentaar"
 
 #: subprojects/tuner-core/src/Models/StreamMetadata.vala:60
-#, fuzzy
 msgid "Language Code"
-msgstr "Language Code"
+msgstr "Keelekood"
 
 #~ msgid "Error while trying to autoplay, aborting…"
 #~ msgstr "Automaatse esituse alustamisel tekkis viga, katkestan…"
